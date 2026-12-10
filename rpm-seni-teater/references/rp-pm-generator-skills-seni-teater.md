@@ -2,7 +2,7 @@
 
 Panduan database dan logika pembuatan RP PM Seni Teater SMA Fase E (Kelas X) dan Fase F (Kelas XI–XII). Pola mengikuti skill RPM yang sudah ada; isi mengikuti CP Seni Teater Fase E/F (BSKAP 046/H/KR/2025, Lampiran II Bagian XVIII.4 — diverifikasi langsung terhadap teks resmi, 10 Des 2026), Pemetaan Materi Esensial Panduan Mata Pelajaran Seni Teater Fase D dan E (BSKAP 2025, Revisi 3), dan isi penuh Buku Panduan Guru Seni Teater Kelas X–XII.
 
-Sumber data: `references/tp-cache.json` adalah SATU-SATUNYA sumber kebenaran database (materi, sub-materi, cp_target, TP, saran profil, saran asesmen). File ini TIDAK menduplikasi database — hanya berisi aturan pembuatan TP dan RP PM. **Pilihan penyimpanan saran (mengikuti pola skill Matematika SMP):** `suggested_profil`, `suggested_asesmen_formatif`, dan `suggested_asesmen_sumatif` tersimpan di `references/tp-cache.json` per materi — BUKAN di file prompt ini. File ini hanya menjelaskan cara memakainya (§4).
+Sumber data: `references/tp-cache.json` adalah SATU-SATUNYA sumber kebenaran database (materi, sub-materi, cp_target, TP, saran profil, saran asesmen). File ini TIDAK menduplikasi database — hanya berisi aturan pembuatan TP dan RP PM. **Pilihan penyimpanan saran (mengikuti pola skill Matematika SMP):** `suggested_profil`, `suggested_asesmen_formatif`, dan `suggested_asesmen_sumatif` tersimpan di `references/tp-cache.json` per materi — BUKAN di file prompt ini. File ini hanya menjelaskan cara memakainya (§6).
 
 ## 1. DATABASE FASE E/F SENI TEATER & INTEGRASI CP
 
@@ -120,7 +120,70 @@ Catatan:
 - **Bab yang sama memuat beberapa sub-materi.** Buku X Bab I memuat konsep teater, pengamatan/eksperimen genre, eksperimen dua gaya, dan sinopsis lakon; Buku X Bab III memuat teknik keaktoran, interpretasi naskah propaganda, dan analisis tokoh; Buku XI Bab II memuat teknik keaktoran monolog, perancangan produksi, manajemen produksi, penciptaan peran, dan pementasan monolog; Buku XII Bab 4 memuat perancangan tata artistik, produksi kolaboratif digital, dan pementasan teater musikal — karena itu beberapa sub-materi merujuk ke bab yang sama, dengan bagian yang berbeda.
 - **Penomoran Bab mengikuti buku masing-masing:** Buku X dan XI memakai angka Romawi (Bab I–IV); Buku XII memakai angka Arab (Bab 1–4). Jangan menyeragamkan.
 
-## 2. MASTER PROMPT 1: GENERATE TP (TUJUAN PEMBELAJARAN)
+## 3. KERANGKA TEORITIS: LOGIKA PEMILIHAN PRINSIP & PENGALAMAN BELAJAR
+*(Sesuai Modul 3.1 & Modul 3.2)*
+
+AI wajib menggunakan pedoman ilmiah di bawah ini untuk memilih dan membenarkan pencantuman **Prinsip Pembelajaran Mendalam** dan **Aspek Pengalaman Belajar** pada skenario Rencana Pelaksanaan Pembelajaran (RP PM).
+
+### A. TIGA PRINSIP PEMBELAJARAN MENDALAM (MODUL 3.1)
+
+| Prinsip | Deskripsi Operasional (Modul 3.1) | Karakteristik Kunci untuk Penulisan Aktivitas Pembelajaran | Indikator Pemilihan oleh AI |
+| :--- | :--- | :--- | :--- |
+| **Berkesadaran** *(Mindful)* | Pengalaman belajar ketika murid memiliki kesadaran penuh menjadi pembelajar aktif dan mampu meregulasi diri. Murid termotivasi secara intrinsik, memahami tujuan pembelajaran, dan sadar akan proses berfikirnya. | 1. Memprioritaskan kenyamanan emosional & fisik murid dalam belajar.<br>2. Melatih fokus, konsentrasi, dan perhatian mendalam.<br>3. Mendorong kesadaran metakognitif (menyadari proses berpikir sendiri).<br>4. Memberikan kebebasan murid menentukan pilihan belajar & alasannya.<br>5. Melibatkan murid menyusun strategi belajarnya sendiri.<br>6. Menumbuhkan rasa ingin tahu (curiosity). | **Pilihlah prinsip ini ketika aktivitas kelas menuntut:**<br>- Pemanasan teater: latihan konsentrasi, olah pernapasan, dan relaksasi emosi sebelum tampil.<br>- Perumusan pertanyaan tentang tokoh, pesan, dan isu dalam lakon.<br>- Penilaian diri (*self-assessment*) atas latihan pemeranan atau pengisian jurnal refleksi proses berkarya.<br>- Mendengarkan umpan balik teman dengan asertif saat apresiasi pementasan. |
+| **Bermakna** *(Meaningful)* | Pembelajaran terjadi ketika murid dapat menerapkan pengetahuannya secara kontekstual pada isu nyata. Lebih berorientasi pada retensi jangka panjang & pengaplikasian dibanding sekadar menguasai konten. | 1. Mengaitkan materi langsung dengan kehidupan sehari-hari murid.<br>2. Menghubungkan konsep teater dengan isu nyata lokal, nasional, atau global.<br>3. Menghubungkan konsep baru dengan pengetahuan awal murid.<br>4. Mendorong murid memahami peran dirinya di lingkungan masyarakat.<br>5. Melibatkan pendekatan multidisiplin atau kolaborasi dengan komunitas. | **Pilihlah prinsip ini ketika aktivitas kelas menuntut:**<br>- Pementasan tentang isu sosial nyata (misalnya perundungan, bahaya narkoba, kemiskinan, atau bencana alam).<br>- Riset dan observasi masyarakat untuk menyusun sinopsis lakon.<br>- Menjawab tantangan riil dunia pertunjukan (misal: berperan sebagai sutradara, aktor, atau tim artistik dalam produksi pementasan sekolah). |
+| **Menggembirakan** *(Joyful)* | Proses pembelajaran yang melahirkan perasaan positif, keterikatan, dan antusiasme intrinsik murid melalui proses dinamis, interaktif, dan penemuan bermakna. | 1. Menyajikan tantangan belajar yang menantang namun dapat dicapai (*scaffolding*).<br>2. Menciptakan budaya belajar interaktif dan komunikasi dua arah.<br>3. Memberikan ruang kebebasan berekspresi secara kreatif (audio, visual, kinestetik).<br>4. Memfasilitasi kolaborasi kelompok yang menyenangkan.<br>5. Memicu momen penemuan jawaban secara mandiri (*AHA moment*). | **Pilihlah prinsip ini ketika aktivitas kelas menuntut:**<br>- Permainan teater, improvisasi, permainan peran (role-play), atau dramatic reading.<br>- Pembuatan karya kreatif berkelompok (naskah orisinal, poster pertunjukan, video pementasan, pameran kelas *Gallery Walk*).<br>- Pementasan di kelas/sekolah dan apresiasi karya teman secara interaktif. |
+
+---
+
+### B. TIGA PILAR PENGALAMAN BELAJAR MENDALAM (MODUL 3.2)
+
+| Pengalaman Belajar | Gradasi Taksonomi (Modul 3.2) | Karakteristik Aktivitas Murid (Modul 3.2) | Contoh Teks Perintah Guru di Kelas Seni Teater |
+| :--- | :--- | :--- | :--- |
+| **MEMAHAMI** | - **Taksonomi Bloom**: C1 (Mengingat), C2 (Memahami).<br>- **SOLO Taxonomy**: *Unistructural* & *Multistructural*. | 1. Mengaktifkan pengetahuan awal (*prior knowledge*) murid lewat cuplikan pertunjukan atau adegan yang menarik.<br>2. Menstimulasi proses berpikir melalui pertanyaan pemantik kontekstual.<br>3. Murid aktif mengkonstruksi pengetahuan teater dari berbagai sumber (naskah, pertunjukan, buku panduan).<br>4. Murid mengorganisasikan informasi dasar seni teater secara mandiri. | - *"Saksikan cuplikan monolog ini. Apa yang kalian rasakan dari tokohnya? Mengapa ia berbicara seperti itu?"*<br>- *"Mari kita identifikasi unsur luar dan unsur dalam tokoh dalam naskah ini."* |
+| **MENGAPLIKASI** | - **Taksonomi Bloom**: C3 (Menerapkan), C4 (Menganalisis).<br>- **SOLO Taxonomy**: *Relational*. | 1. Menerapkan konsep teater ke dalam situasi pementasan baru atau nyata.<br>2. Melakukan praktik latihan keaktoran, improvisasi, dan penyelidikan pemeranan.<br>3. Berpikir kritis mengolah data pengamatan latihan (tabel observasi, catatan adegan) menjadi pola hubungan sebab-akibat.<br>4. Berkolaborasi membangun solusi inovatif berupa karya teater orisinal (naskah, pementasan). | - *"Gunakan teknik olah tubuh, mimik wajah, dan vokal untuk memainkan tokoh ini dalam adegan latihan kalian!"*<br>- *"Rancanglah tata cahaya dan tata busana untuk adegan ini, lalu ujikan dalam latihan pementasan kelompok kalian!"* |
+| **MEREFLEKSI** | - **Taksonomi Bloom**: C5 (Mengevaluasi), C6 (Mencipta).<br>- **SOLO Taxonomy**: *Extended Abstract*. | 1. Mengevaluasi keefektifan pementasan, naskah, atau jalannya proses kerja kelompok.<br>2. Mengembangkan kemampuan metakognisi (meregulasi dan menyadari cara belajarnya).<br>3. Menghubungkan apa yang dipelajari dengan komitmen moral pribadi/sosial (misalnya empati pada isu sosial dalam lakon).<br>4. Menerima, merespons, dan menindaklanjuti umpan balik spesifik dari rekan sejawat. | - *"Berdasarkan umpan balik temanmu saat apresiasi, perbaikilah kelemahan penokohan dalam adeganmu!"*<br>- *"Tuliskan komitmen berkaryamu: satu hal yang akan kau perbaiki dari aktingmu minggu depan, lalu tempelkan di Papan Refleksi Kelas!"* |
+
+---
+
+### C. DECISION LOGIC MATRIX: PENENTUAN KOMBINASI UNTUK AI
+AI harus mengikuti rumus pemetaan kombinasi ini berdasarkan sintaks pembelajaran (khususnya **Inquiry Learning** dan **Problem-Based Learning**):
+
+```
+┌──────────────────────────────────────────────┐
+│                  SINTAKS 1                   │
+│      Orientasi & Perumusan Masalah           │
+└──────────────────────┬───────────────────────┘
+                       ▼
+         [ MEMAHAMI ] & [ BERKESADARAN ]
+         - Memantik keingintahuan lewat cuplikan pertunjukan
+         - Menghubungkan isu sosial autentik dalam lakon
+         - Membangun fokus emosional awal sebelum berlatih
+
+┌──────────────────────────────────────────────┐
+│                  SINTAKS 2-4                 │
+│    Penyelidikan / Eksperimen / Olah Data     │
+└──────────────────────┬───────────────────────┘
+                       ▼
+     [ MENGAPLIKASI ] & [ BERMAKNA / GEMBIRA ]
+         - Latihan keaktoran: olah tubuh, mimik, vokal
+         - Improvisasi, permainan peran, penulisan naskah
+         - Merancang tata artistik & uji coba pementasan
+         - Menemukan karakter tokoh (Aha! Moment)
+
+┌──────────────────────────────────────────────┐
+│                  SINTAKS 5-6                 │
+│      Evaluasi Solusi / Refleksi Diri         │
+└──────────────────────┬───────────────────────┘
+                       ▼
+     [ MEREFLEKSI ] & [ BERKESADARAN ]
+         - Apresiasi & umpan balik atas pementasan
+         - Penilaian diri & Metakognisi proses berkarya
+         - Menanamkan empati & komitmen berkarya
+```
+
+---
+
+## 4. MASTER PROMPT 1: GENERATE TP (TUJUAN PEMBELAJARAN)
 
 Aturan merumuskan TP Seni Teater (ikuti pola TP di `references/tp-cache.json`):
 
@@ -134,23 +197,24 @@ Aturan merumuskan TP Seni Teater (ikuti pola TP di `references/tp-cache.json`):
 4. Klausa "melalui ..." memakai proses teater, bukan proses sains: diskusi kelompok, pengamatan pertunjukan, latihan pemeranan, latihan pernapasan, latihan permainan peran, improvisasi, observasi dan wawancara di masyarakat, analisis naskah, analisis bahan bacaan, analisis pertunjukan, kerja kelompok, presentasi kelompok, dramatic reading, pertunjukan di kelas atau sekolah, latihan dan revisi kelompok, penulisan tanggapan tertulis, live streaming atau rekaman video, presentasi dan miniatur panggung.
 5. TP tidak memisahkan aspek kognitif dan proses — keduanya menyatu dalam satu kalimat. TP harus sesuai CP elemennya dan kedalaman Buku Panduan Guru Seni Teater Kelas X–XII.
 6. Jangan menulis TP generik tanpa rujukan materi (nama teknik, nama genre, nama unsur tata artistik, nama bentuk teater) bila CP menyebutkannya secara spesifik.
+7. TP harus selaras dengan gradasi taksonomi Pengalaman Belajar (§3): TP 1 berorientasi pada tahap "Memahami" (C2–C4); TP 2 s.d. TP terakhir berorientasi pada "Mengaplikasi" dan "Merefleksi" (C4–C6) melalui pemecahan masalah nyata atau kreasi karya teater, dengan TP terakhir menekankan refleksi dan aksi nyata.
 
-## 3. MASTER PROMPT 2: BUAT RP PM (FULL LESSON PLAN GENERATION)
+## 5. MASTER PROMPT 2: BUAT RP PM (FULL LESSON PLAN GENERATION)
 
-### 3.1 Komponen administrasi & identitas modul
+### 5.1 Komponen administrasi & identitas modul
 
 Ikuti `references/layout-standard.md`: judul "RENCANA PEMBELAJARAN" saja (tanpa topik); tabel identitas 2 kolom TANPA warna (tanpa shading dan tanpa border terlihat) dengan 7 baris berurutan — Satuan Pendidikan: [nama sekolah — jawaban Langkah 0], Mata Pelajaran: Seni Teater, Kelas / Fase ("X / Fase E" atau "XI / Fase F" / "XII / Fase F"), Alokasi Waktu ("[n] Pertemuan ( [JP] JP @ 45 Menit )"), Topik, Sub-Materi Esensial, Rujukan Buku — kolom 1 label (bold), kolom 2 nilai; tanpa baris header; tabel identifikasi 3 kolom × 8 baris — baris 0 header Komponen | Sub-komponen | Uraian — (Dimensi Profil Lulusan; Desain Pembelajaran: Tujuan Pembelajaran, Praktik Pedagogis, Kemitraan Pembelajaran, Lingkungan Pembelajaran, Pemanfaatan Digital; Asesmen Pembelajaran: Detail Asesmen — Asesmen Awal, Formatif, Sumatif).
 
-### 3.2 Struktur utama skenario aktivitas pembelajaran
+### 5.2 Struktur utama skenario aktivitas pembelajaran
 
 - Tabel aktivitas per pertemuan memakai TEPAT 3 kolom: **Tahap | Durasi | Detail Kegiatan** (kolom Tahap di-merge vertikal per kelompok tahap). TIDAK ada kolom "Pengalaman Belajar".
 - Label pengalaman belajar (MEMAHAMI / MENGAPLIKASI / MEREFLEKSI) + prinsip (BERKESADARAN / BERMAKNA / MENGGEMBIRAKAN) ditulis bold-italic inline di awal tiap blok kegiatan, tepat di bawah baris sintaks model.
 - Setiap blok kegiatan: bullet Guru dan Murid yang detail, sertakan contoh dialog instruksi guru, akhiri dengan tag dimensi italic. Bullet memakai list Word asli dengan hanging indent — lihat layout-standard.md.
-- Prinsip Pemetaan Pengalaman (Modul 3.2, generik — sama seperti skill referensi): sintaks awal model → MEMAHAMI + BERKESADARAN; sintaks tengah → MENGAPLIKASI + BERMAKNA/MENGGEMBIRAKAN; sintaks akhir → MEREFLEKSI + BERKESADARAN.
+- Logika wajib pemetaan pengalaman dan prinsip (lihat §3 Kerangka Teoritis untuk penalaran lengkapnya — JANGAN memakai pemetaan lain): Pendahuluan → MEMAHAMI + BERKESADARAN; Penyelidikan/Eksperimen → MENGAPLIKASI + BERMAKNA & MENGGEMBIRAKAN; Penutup/Refleksi → MEREFLEKSI + BERKESADARAN. Terapkan pemetaan ini pada tiap blok kegiatan sesuai sintaks model yang dipakai.
 - Sintaks model yang tidak muat satu pertemuan ditulis eksplisit bersambung ke pertemuan berikutnya; bila sintaks belum tuntas, lanjutkan model yang sama. JANGAN buat bagian/tabel analisa tersendiri sebelum skenario.
 - Contoh konteks Seni Teater SMA untuk kegiatan: pemanasan teater (konsentrasi, olah pernapasan, olah tubuh, olah vokal, permainan), observasi dan wawancara masyarakat untuk riset lakon, dramatic reading, latihan pemeranan (monolog, teater gerak, teater boneka, musikalisasi puisi), perancangan tata artistik (maket panggung, desain cahaya, busana dan rias), pementasan di kelas/sekolah dan secara digital, apresiasi pertunjukan dengan kosakata seni teater.
 
-### 3.3 Lampiran instrumen evaluasi / asesmen utuh
+### 5.3 Lampiran instrumen evaluasi / asesmen utuh
 
 - **Asesmen Awal:** pertanyaan pemantik (mis. pengalaman murid menonton pertunjukan teater, teater tradisional di daerahnya, tokoh yang pernah diperankan).
 - **Asesmen Formatif:** LKPD (analisis naskah, observasi pertunjukan, perancangan tata artistik), rubrik observasi (latihan pemeranan, kerja kelompok, presentasi), rubrik produk kreatif (naskah, poster pertunjukan, video), jurnal refleksi mandiri.
@@ -158,7 +222,7 @@ Ikuti `references/layout-standard.md`: judul "RENCANA PEMBELAJARAN" saja (tanpa 
 - Asumsi yang selalu dicantumkan: ketuntasan 75 dan komposisi nilai 40% produk + 60% tes HOTS (dapat disesuaikan).
 - **Pola asesmen terintegrasi:** formatif di penutup tiap pertemuan; sumatif sebagai segmen penutup pertemuan terakhir, BUKAN pertemuan tersendiri. Aturan kata terlarang: lihat `SKILL.md` bagian Operating Rules — kata itu tidak ditulis di file skill ini dengan sengaja.
 
-## 4. LOGIC SUGGESTION SYSTEM (generik)
+## 6. LOGIC SUGGESTION SYSTEM (generik)
 
 - Rekomendasi model per TP berdasarkan kata kerja (lihat `SKILL.md` langkah 5): menganalisis/menyelidiki → Inquiry; memecahkan masalah nyata → PBL; menghasilkan produk/karya → PjBL; menemukan konsep → Discovery; kerja kelompok/berbagi peran → Cooperative.
 - Saran profil per model: Inquiry → Penalaran Kritis + Kolaborasi; PBL → Penalaran Kritis + Komunikasi + Kewargaan; PjBL → Kreativitas + Kolaborasi + Kemandirian; Cooperative → Kolaborasi + Komunikasi.

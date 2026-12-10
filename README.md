@@ -17,6 +17,8 @@ Satu-satunya pengecualian: di Langkah 0, Muse bertanya dengan santai apakah Anda
 
 **Perbedaan utama dengan paket SMP:** 1 JP SMA = **45 menit** (bukan 40 menit); Fase E (Kelas X) / Fase F (Kelas XI–XII); di Kelas X, IPA dan IPS masih terpadu (bukan Fisika/Kimia/Biologi terpisah); di Fase F, IPA pecah menjadi Fisika, Kimia, Biologi dan IPS pecah menjadi Sosiologi, Ekonomi, Geografi, Antropologi (+ Sejarah sebagai mapel tersendiri).
 
+**Pembelajaran Mendalam (Modul 3.1 + 3.2) — 10 Desember 2026 malam:** ke-21 mapel kini memakai aparatus lengkap yang sama — tabel 3 Prinsip (Berkesadaran, Bermakna, Menggembirakan), tabel 3 Pengalaman Belajar (Memahami, Mengaplikasi, Merefleksi — Bloom C1–C6 + SOLO), Decision Logic Matrix pemetaan sintaks, pentahapan TP, dan Logika wajib per tahap pertemuan. Penjelasan untuk guru ada di PANDUAN-GURU.md bagian "Hal-hal yang perlu diketahui".
+
 ## Isi paket
 
 | Folder | Mata pelajaran | Fase | Materi | Sub-materi | TP |

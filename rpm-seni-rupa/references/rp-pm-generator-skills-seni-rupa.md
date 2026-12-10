@@ -2,7 +2,7 @@
 
 Panduan database dan logika pembuatan RP PM Seni Rupa SMA Fase E (Kelas X) dan Fase F (Kelas XI–XII). Pola mengikuti skill RPM yang sudah ada; isi mengikuti CP Seni Rupa Fase E/F (BSKAP 046/H/KR/2025 — diverifikasi langsung terhadap teks resmi, 10 Des 2026), Pemetaan Materi Esensial Panduan Mata Pelajaran Seni Rupa Fase A–F (BSKAP 2025, Revisi 3), dan Bab Buku Panduan Guru Seni Rupa Kelas X–XII.
 
-Sumber data: `references/tp-cache.json` adalah SATU-SATUNYA sumber kebenaran database (materi, sub-materi, cp_target, TP, saran profil, saran asesmen). File ini TIDAK menduplikasi database — hanya berisi aturan pembuatan TP dan RP PM. **Pilihan penyimpanan saran (mengikuti pola skill Matematika SMP):** `suggested_profil`, `suggested_asesmen_formatif`, dan `suggested_asesmen_sumatif` tersimpan di `references/tp-cache.json` per materi — BUKAN di file prompt ini. File ini hanya menjelaskan cara memakainya (§4).
+Sumber data: `references/tp-cache.json` adalah SATU-SATUNYA sumber kebenaran database (materi, sub-materi, cp_target, TP, saran profil, saran asesmen). File ini TIDAK menduplikasi database — hanya berisi aturan pembuatan TP dan RP PM. **Pilihan penyimpanan saran (mengikuti pola skill Matematika SMP):** `suggested_profil`, `suggested_asesmen_formatif`, dan `suggested_asesmen_sumatif` tersimpan di `references/tp-cache.json` per materi — BUKAN di file prompt ini. File ini hanya menjelaskan cara memakainya (§5).
 
 ## 1. DATABASE FASE E/F SENI RUPA & INTEGRASI CP
 
@@ -139,7 +139,69 @@ Catatan:
 - **Satu sub-materi = satu kelas:** tiap sub-materi hanya punya satu kelas dengan Bab yang sebenarnya (kolom "Kelas" pada tabel di atas) — kecuali RUP-03 "Fungsi karya seni rupa" yang tidak punya bab khusus di kelas mana pun. Di Langkah 2 alur chat, tiap sub-materi ditulis dengan kelas dan Bab-nya, mis. "(Kelas X Bab I — Mendalami Unsur, Prinsip, dan Gaya Seni Rupa dan Desain)" atau "(Kelas XII Bab III — Seni Rupa di Ruang Publik)".
 - **Bab gabungan.** Buku X Bab I memuat unsur rupa, prinsip desain, dan gaya seni rupa sekaligus; Buku X Bab III memuat jenis karya dua dimensi sekaligus teknik lukis, cetak, dan ragam hias; Buku XI Bab III memuat ekspresi personal dua dimensi sekaligus tiga dimensi; Buku XII Bab IV memuat kritik seni sekaligus perancangan pameran — karena itu beberapa sub-materi merujuk ke Bab yang sama, dengan bagian yang berbeda.
 
-## 2. MASTER PROMPT 1: GENERATE TP (TUJUAN PEMBELAJARAN)
+## 2. KERANGKA TEORITIS: LOGIKA PEMILIHAN PRINSIP & PENGALAMAN BELAJAR
+*(Sesuai Modul 3.1 & Modul 3.2)*
+
+AI wajib menggunakan pedoman ilmiah di bawah ini untuk memilih dan membenarkan pencantuman **Prinsip Pembelajaran Mendalam** dan **Aspek Pengalaman Belajar** pada skenario Rencana Pelaksanaan Pembelajaran (RP PM).
+
+### A. TIGA PRINSIP PEMBELAJARAN MENDALAM (MODUL 3.1)
+
+| Prinsip | Deskripsi Operasional (Modul 3.1) | Karakteristik Kunci untuk Penulisan Aktivitas Pembelajaran | Indikator Pemilihan oleh AI |
+| :--- | :--- | :--- | :--- |
+| **Berkesadaran** *(Mindful)* | Pengalaman belajar ketika murid memiliki kesadaran penuh menjadi pembelajar aktif dan mampu meregulasi diri. Murid termotivasi secara intrinsik, memahami tujuan pembelajaran, dan sadar akan proses berfikirnya. | 1. Memprioritaskan kenyamanan emosional & fisik murid dalam belajar.<br>2. Melatih fokus, konsentrasi, dan perhatian mendalam.<br>3. Mendorong kesadaran metakognitif (menyadari proses berpikir sendiri).<br>4. Memberikan kebebasan murid menentukan pilihan belajar & alasannya.<br>5. Melibatkan murid menyusun strategi belajarnya sendiri.<br>6. Menumbuhkan rasa ingin tahu artistik (curiosity). | **Pilihlah prinsip ini ketika aktivitas kelas menuntut:**<br>- Eksplorasi mandiri unsur rupa, perumusan pertanyaan apresiasi, atau penyusunan gagasan berkarya.<br>- Penilaian diri (*self-assessment*) atas karya sendiri, metakognisi, atau pengisian jurnal refleksi proses kreatif.<br>- Kegiatan mengamati karya dengan hening dan penuh perhatian, atau mendengarkan penjelasan teman dengan asertif saat kritik karya. |
+| **Bermakna** *(Meaningful)* | Pembelajaran terjadi ketika murid dapat menerapkan pengetahuannya secara kontekstual pada isu nyata. Lebih berorientasi pada retensi jangka panjang & pengaplikasian dibanding sekadar menguasai konten. | 1. Mengaitkan materi langsung dengan kehidupan sehari-hari murid.<br>2. Menghubungkan konsep seni rupa dengan isu nyata lokal, nasional, atau global.<br>3. Menghubungkan konsep baru dengan pengetahuan awal murid.<br>4. Mendorong murid memahami peran dirinya di lingkungan masyarakat.<br>5. Melibatkan pendekatan multidisiplin atau kolaborasi dengan komunitas. | **Pilihlah prinsip ini ketika aktivitas kelas menuntut:**<br>- Eksperimen dengan alat dan bahan di sekitar, eksplorasi media dan bahan lokal (bambu, tanah liat, kain perca, pewarna alami), atau penyelidikan isu sosial-ekologis lewat karya (misalnya mural kebersihan lingkungan, poster kampanye).<br>- Menjawab tantangan riil dunia profesional (misal: berperan sebagai desainer grafis, kurator pameran, atau ilustrator buku anak). |
+| **Menggembirakan** *(Joyful)* | Proses pembelajaran yang melahirkan perasaan positif, keterikatan, dan antusiasme intrinsik murid melalui proses dinamis, interaktif, dan penemuan bermakna. | 1. Menyajikan tantangan belajar yang menantang namun dapat dicapai (*scaffolding*).<br>2. Menciptakan budaya belajar interaktif dan komunikasi dua arah.<br>3. Memberikan ruang kebebasan berekspresi secara kreatif (audio, visual, kinestetik).<br>4. Memfasilitasi kolaborasi kelompok yang menyenangkan.<br>5. Memicu momen penemuan jawaban secara mandiri (*AHA moment*). | **Pilihlah prinsip ini ketika aktivitas kelas menuntut:**<br>- Menggambar dari alam, eksplorasi media dan bahan lokal, atau permainan peran (role-play sebagai kurator atau seniman).<br>- Pembuatan produk kreatif berkelompok (poster, mural kelas, pameran karya *Gallery Walk*).<br>- Diskusi interaktif dan kritik karya yang menyenangkan menggunakan perangkat digital/aplikasi. |
+
+---
+
+### B. TIGA PILAR PENGALAMAN BELAJAR MENDALAM (MODUL 3.2)
+
+| Pengalaman Belajar | Gradasi Taksonomi (Modul 3.2) | Karakteristik Aktivitas Murid (Modul 3.2) | Contoh Teks Perintah Guru di Kelas Seni Rupa |
+| :--- | :--- | :--- | :--- |
+| **MEMAHAMI** | - **Taksonomi Bloom**: C1 (Mengingat), C2 (Memahami).<br>- **SOLO Taxonomy**: *Unistructural* & *Multistructural*. | 1. Mengaktifkan pengetahuan awal (*prior knowledge*) murid lewat fenomena visual yang unik.<br>2. Menstimulasi proses berpikir melalui pertanyaan pemantik kontekstual.<br>3. Murid aktif mengkonstruksi pengetahuan seni rupa dari berbagai sumber.<br>4. Murid mengorganisasikan informasi dasar tentang unsur rupa dan prinsip desain secara mandiri. | - *"Amati lukisan Affandi ini. Apa yang kalian rasakan? Unsur rupa apa yang paling menonjol dan mengapa?"*<br>- *"Mari kita identifikasi unsur rupa apa saja yang tampak pada kain batik di depan kelas ini."* |
+| **MENGAPLIKASI** | - **Taksonomi Bloom**: C3 (Menerapkan), C4 (Menganalisis).<br>- **SOLO Taxonomy**: *Relational*. | 1. Menerapkan konsep seni rupa ke dalam situasi berkarya yang baru atau nyata.<br>2. Melakukan praktik berkarya / eksperimen teknik dan bahan untuk memecahkan masalah desain.<br>3. Berpikir kritis mengolah hasil pengamatan dan eksperimen (tabel pengamatan, sketsa, dokumentasi foto) menjadi pola hubungan unsur rupa dan kesan visual.<br>4. Berkolaborasi membangun solusi inovatif berupa karya seni rupa orisinal. | - *"Gunakan hasil pengamatan unsur rupa pada benda-benda di sekitar sekolah untuk merancang sketsa poster kampanye kebersihan lingkungan kalian!"*<br>- *"Rancanglah motif ragam hias dari ornamen geometri dan organis untuk kain batik kelompok kalian!"* |
+| **MEREFLEKSI** | - **Taksonomi Bloom**: C5 (Mengevaluasi), C6 (Mencipta).<br>- **SOLO Taxonomy**: *Extended Abstract*. | 1. Mengevaluasi keefektifan karya, solusi desain, atau jalannya proses kerja kelompok.<br>2. Mengembangkan kemampuan metakognisi (meregulasi dan menyadari cara belajarnya).<br>3. Menghubungkan apa yang dipelajari dengan komitmen moral pribadi/sosial.<br>4. Menerima, merespons, dan menindaklanjuti umpan balik spesifik dari rekan sejawat. | - *"Berdasarkan komentar temanmu saat Gallery Walk, perbaikilah kelemahan komposisi pada sketsa kalian!"*<br>- *"Tuliskan komitmen kalian untuk terus mengamati dan mengapresiasi karya seni rupa di sekitar kalian, lalu tempelkan di Papan Komitmen Kelas!"* |
+
+---
+
+### C. DECISION LOGIC MATRIX: PENENTUAN KOMBINASI UNTUK AI
+AI harus mengikuti rumus pemetaan kombinasi ini berdasarkan sintaks pembelajaran (khususnya **Inquiry Learning** dan **Problem-Based Learning**):
+
+```
+┌──────────────────────────────────────────────┐
+│                  SINTAKS 1                   │
+│      Orientasi & Perumusan Masalah           │
+└──────────────────────┬───────────────────────┘
+                       ▼
+         [ MEMAHAMI ] & [ BERKESADARAN ]
+         - Memantik keingintahuan artistik
+         - Menghubungkan isu autentik (mis. karya di ruang publik sekitar)
+         - Membangun fokus emosional awal lewat pengamatan karya
+
+┌──────────────────────────────────────────────┐
+│                  SINTAKS 2-4                 │
+│    Penyelidikan / Eksperimen / Olah Data     │
+└──────────────────────┬───────────────────────┘
+                       ▼
+     [ MENGAPLIKASI ] & [ BERMAKNA / MENGGEMBIRAKAN ]
+         - Praktik berkarya / eksperimen teknik dan bahan lokal
+         - Uji gagasan desain secara kolaboratif
+         - Menemukan pola unsur rupa dan prinsip desain (Aha! Moment)
+
+┌──────────────────────────────────────────────┐
+│                  SINTAKS 5-6                 │
+│      Evaluasi Solusi / Refleksi Diri         │
+└──────────────────────┬───────────────────────┘
+                       ▼
+         [ MEREFLEKSI ] & [ BERKESADARAN ]
+         - Evaluasi proses berkarya dan hasil karya
+         - Penilaian diri & Metakognisi (jurnal proses kreatif)
+         - Menanamkan nilai apresiasi & komitmen berkarya
+```
+
+---
+
+## 3. MASTER PROMPT 1: GENERATE TP (TUJUAN PEMBELAJARAN)
 
 Aturan merumuskan TP Seni Rupa (ikuti pola TP di `references/tp-cache.json`):
 
@@ -153,23 +215,27 @@ Aturan merumuskan TP Seni Rupa (ikuti pola TP di `references/tp-cache.json`):
 4. Klausa "melalui ..." memakai proses berkarya rupa, bukan proses sains: pengamatan dan pendokumentasian foto, analisis contoh karya, diskusi kelompok, presentasi, latihan praktik, pembuatan sketsa, eksplorasi garis/bentuk/warna, pembuatan kolase dari bahan bekas, penyusunan peta klasifikasi, curah pendapat, musyawarah kelompok, pembuatan laporan analisis, praktik menggambar di lapangan, penulisan refleksi, penyusunan proposal proyek.
 5. TP tidak memisahkan aspek kognitif dan proses — keduanya menyatu dalam satu kalimat. TP harus sesuai CP elemennya dan kedalaman Buku Panduan Guru Seni Rupa Kelas X–XII.
 6. Jangan menulis TP generik tanpa rujukan materi (nama unsur rupa, nama prinsip desain, nama teknik, nama ornamen, nama metode kritik, nama jenis karya) bila CP atau buku menyebutkannya secara spesifik.
+7. TP harus selaras dengan gradasi taksonomi Pengalaman Belajar (§2B):
+   - **TP 1:** berorientasi pada tahap "Memahami" (C2–C4) melalui eksplorasi dan pengamatan dasar unsur rupa, prinsip desain, atau karya.
+   - **TP 2 s.d. TP terakhir:** berorientasi pada "Mengaplikasi" dan "Merefleksi" (C4–C6) melalui penyelidikan berkarya, eksperimen teknik dan bahan, serta penciptaan karya nyata — dengan TP terakhir menekankan refleksi dan aksi nyata (mis. merefleksikan karya dan merumuskan tindak lanjut atau karya lanjutan yang berdampak bagi lingkungan sekitar).
 
-## 3. MASTER PROMPT 2: BUAT RP PM (FULL LESSON PLAN GENERATION)
+## 4. MASTER PROMPT 2: BUAT RP PM (FULL LESSON PLAN GENERATION)
 
-### 3.1 Komponen administrasi & identitas modul
+### 4.1 Komponen administrasi & identitas modul
 
 Ikuti `references/layout-standard.md`: judul "RENCANA PEMBELAJARAN" saja (tanpa topik); tabel identitas 2 kolom TANPA warna (tanpa shading dan tanpa border terlihat) dengan 7 baris berurutan — Satuan Pendidikan: [nama sekolah — jawaban Langkah 0], Mata Pelajaran: Seni Rupa, Kelas / Fase ("X / Fase E" atau "XI / Fase F" / "XII / Fase F"), Alokasi Waktu ("[n] Pertemuan ( [JP] JP @ 45 Menit )"), Topik, Sub-Materi Esensial, Rujukan Buku — kolom 1 label (bold), kolom 2 nilai; tanpa baris header; tabel identifikasi 3 kolom × 8 baris — baris 0 header Komponen | Sub-komponen | Uraian — (Dimensi Profil Lulusan; Desain Pembelajaran: Tujuan Pembelajaran, Praktik Pedagogis, Kemitraan Pembelajaran, Lingkungan Pembelajaran, Pemanfaatan Digital; Asesmen Pembelajaran: Detail Asesmen — Asesmen Awal, Formatif, Sumatif).
 
-### 3.2 Struktur utama skenario aktivitas pembelajaran
+### 4.2 Struktur utama skenario aktivitas pembelajaran
 
 - Tabel aktivitas per pertemuan memakai TEPAT 3 kolom: **Tahap | Durasi | Detail Kegiatan** (kolom Tahap di-merge vertikal per kelompok tahap). TIDAK ada kolom "Pengalaman Belajar".
 - Label pengalaman belajar (MEMAHAMI / MENGAPLIKASI / MEREFLEKSI) + prinsip (BERKESADARAN / BERMAKNA / MENGGEMBIRAKAN) ditulis bold-italic inline di awal tiap blok kegiatan, tepat di bawah baris sintaks model.
 - Setiap blok kegiatan: bullet Guru dan Murid yang detail, sertakan contoh dialog instruksi guru, akhiri dengan tag dimensi italic. Bullet memakai list Word asli dengan hanging indent — lihat layout-standard.md.
-- Prinsip Pemetaan Pengalaman (Modul 3.2, generik — sama seperti skill referensi): sintaks awal model → MEMAHAMI + BERKESADARAN; sintaks tengah → MENGAPLIKASI + BERMAKNA/MENGGEMBIRAKAN; sintaks akhir → MEREFLEKSI + BERKESADARAN.
+- **Prinsip Pemetaan Pengalaman (Modul 3.2):** ikuti Kerangka Teoritis §2C — sintaks awal model → MEMAHAMI + BERKESADARAN; sintaks tengah → MENGAPLIKASI + BERMAKNA/MENGGEMBIRAKAN; sintaks akhir → MEREFLEKSI + BERKESADARAN.
+- **Logika wajib (Modul 3.1 & 3.2):** Tahap Pendahuluan / Orientasi wajib memicu Pengalaman "MEMAHAMI" dan Prinsip "BERKESADARAN". Tahap Penyelidikan / Eksperimen / Praktik Berkarya wajib memicu Pengalaman "MENGAPLIKASI" dan Prinsip "BERMAKNA" serta "MENGGEMBIRAKAN" melalui aktivitas berkarya yang interaktif. Tahap Penutup / Evaluasi / Refleksi Diri wajib memicu Pengalaman "MEREFLEKSI" dan Prinsip "BERKESADARAN" melalui evaluasi karya, metakognisi, dan komitmen apresiasi murid.
 - Sintaks model yang tidak muat satu pertemuan ditulis eksplisit bersambung ke pertemuan berikutnya; bila sintaks belum tuntas, lanjutkan model yang sama. JANGAN buat bagian/tabel analisa tersendiri sebelum skenario.
 - Contoh konteks Seni Rupa SMA untuk kegiatan: pengamatan unsur rupa pada benda di sekitar dan dokumentasi foto, eksplorasi garis/bentuk/warna lewat sketsa dan kolase bahan bekas, analisis gaya karya seniman Indonesia dan mancanegara, design thinking untuk menemukan gagasan dari isu lingkungan, eksperimen teknik lukis/cetak/ragam hias dan manipulasi bahan, presentasi karya dengan kosakata seni rupa dan umpan balik, perancangan poster isu sosial, merancang motif ragam hias dan membatik, menggambar dan nirmana, membuat patung dari bahan sekitar, manajemen dan penataan pameran, ekspedisi visual dan sketsa lapangan, ilustrasi naratif berupa buku bergambar dan komik, proyek mural dan karya ruang publik, kritik seni dan ulasan karya.
 
-### 3.3 Lampiran instrumen evaluasi / asesmen utuh
+### 4.3 Lampiran instrumen evaluasi / asesmen utuh
 
 - **Asesmen Awal:** pertanyaan pemantik (mis. benda di sekitar yang paling menarik secara visual, pengalaman membuat karya, karya seni rupa yang pernah dilihat di ruang publik).
 - **Asesmen Formatif:** LKPD (identifikasi unsur rupa, analisis gaya dan fungsi karya, analisis poster dan ilustrasi), rubrik observasi (praktik berkarya, diskusi apresiasi, kerja kelompok), rubrik produk kreatif (sketsa, kolase, poster, batik, patung, buku bergambar, mural), jurnal refleksi mandiri (jurnal proses kreatif dan ekspedisi visual).
@@ -177,7 +243,7 @@ Ikuti `references/layout-standard.md`: judul "RENCANA PEMBELAJARAN" saja (tanpa 
 - Asumsi yang selalu dicantumkan: ketuntasan 75 dan komposisi nilai 40% produk + 60% tes HOTS (dapat disesuaikan).
 - **Pola asesmen terintegrasi:** formatif di penutup tiap pertemuan; sumatif sebagai segmen penutup pertemuan terakhir, BUKAN pertemuan tersendiri. Aturan kata terlarang: lihat `SKILL.md` bagian Operating Rules — kata itu tidak ditulis di file skill ini dengan sengaja.
 
-## 4. LOGIC SUGGESTION SYSTEM (generik)
+## 5. LOGIC SUGGESTION SYSTEM (generik)
 
 - Rekomendasi model per TP berdasarkan kata kerja (lihat `SKILL.md` langkah 5): menganalisis/menyelidiki → Inquiry; memecahkan masalah nyata → PBL; menghasilkan produk/karya → PjBL; menemukan konsep/unsur rupa → Discovery; kerja kelompok/berbagi peran → Cooperative.
 - Saran profil per model: Inquiry → Penalaran Kritis + Kolaborasi; PBL → Penalaran Kritis + Komunikasi + Kewargaan; PjBL → Kreativitas + Kolaborasi + Kemandirian; Cooperative → Kolaborasi + Komunikasi.

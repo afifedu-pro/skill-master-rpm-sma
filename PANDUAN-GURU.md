@@ -564,6 +564,7 @@ meminta mengubah skillnya (lihat Tingkat 3).
 - **Asumsi baku** di setiap dokumen: ketuntasan 75; komposisi nilai 40% produk
   + 60% tes (dapat disesuaikan dengan kebijakan sekolah Anda).
 - **1 JP = 45 menit** (SMA). Alokasi waktu ditulis mis. "4 Pertemuan ( 3 JP @ 45 Menit )".
+- **Label Pembelajaran Mendalam di bawah tiap sintaks.** Setiap langkah model di tabel aktivitas diikuti label pengalaman belajar dan prinsip pembelajaran mendalam, ditulis miring tebal tepat di bawah baris sintaksnya. Tiga pengalaman belajar (Modul 3.2): **MEMAHAMI** (mengingat–memahami, Bloom C1–C2), **MENGAPLIKASI** (menerapkan–menganalisis, C3–C4), **MEREFLEKSI** (mengevaluasi–mencipta, C5–C6). Tiga prinsip (Modul 3.1): **BERKESADARAN** (murid sadar tujuan dan proses berpikirnya sendiri), **BERMAKNA** (materi dikaitkan dengan kehidupan nyata), **MENGGEMBIRAKAN** (belajar interaktif dan ada momen penemuan). Polanya per pertemuan: Pendahuluan → MEMAHAMI + BERKESADARAN; Penyelidikan/Eksperimen → MENGAPLIKASI + BERMAKNA/MENGGEMBIRAKAN; Penutup → MEREFLEKSI + BERKESADARAN. TP pertama berorientasi Memahami, TP berikutnya Mengaplikasi/Merefleksi, TP terakhir menekankan refleksi dan aksi nyata. Bila ada label yang terasa tidak pas dengan aktivitasnya, minta saja perbaikannya di chat seperti biasa.
 
 ---
 

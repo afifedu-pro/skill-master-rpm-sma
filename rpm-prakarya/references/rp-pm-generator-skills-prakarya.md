@@ -128,6 +128,69 @@ Catatan:
 - **MAT-08 terbelah dua semester** (Fungsi dan jenis kemasan + Pembuatan kemasan di Ganjil, Kemasan kreatif di Genap) — lihat `references/semester-map.json` `_tidak_pasti`.
 - **Unit gabungan.** Buku X Unit III memuat perencanaan, praktik, rencana wirausaha, dan evaluasi ternak sekaligus; Buku XI Unit 1 KP 1 memuat seluruh analisis potensi internal dan eksternal; Buku XI Unit 1 KP 2 memuat seluruh komponen proposal usaha; Buku XII Unit 2 KP 1 memuat strategi pemasaran, pengemasan, dan penjualan sekaligus — karena itu beberapa sub-materi merujuk ke Unit/KP yang sama, dengan bagian yang berbeda.
 
+## 1.7 KERANGKA TEORITIS: LOGIKA PEMILIHAN PRINSIP & PENGALAMAN BELAJAR (Modul 3.1 & 3.2)
+
+AI wajib menggunakan pedoman ilmiah di bawah ini untuk memilih dan membenarkan pencantuman **Prinsip Pembelajaran Mendalam** dan **Aspek Pengalaman Belajar** pada skenario Rencana Pelaksanaan Pembelajaran (RP PM) Prakarya dan Kewirausahaan (Budi Daya).
+
+### A. TIGA PRINSIP PEMBELAJARAN MENDALAM (MODUL 3.1)
+
+| Prinsip | Deskripsi Operasional (Modul 3.1) | Karakteristik Kunci untuk Penulisan Aktivitas Pembelajaran | Pilihlah prinsip ini ketika... |
+| :--- | :--- | :--- | :--- |
+| **Berkesadaran** *(Mindful)* | Pengalaman belajar ketika murid memiliki kesadaran penuh menjadi pembelajar aktif dan mampu meregulasi diri. Murid termotivasi secara intrinsik, memahami tujuan pembelajaran, dan sadar akan proses berfikirnya. | 1. Memprioritaskan kenyamanan emosional & fisik murid dalam belajar.<br>2. Melatih fokus, konsentrasi, dan perhatian mendalam.<br>3. Mendorong kesadaran metakognitif (menyadari proses berpikir sendiri).<br>4. Memberikan kebebasan murid menentukan pilihan belajar & alasannya.<br>5. Melibatkan murid menyusun strategi belajarnya sendiri.<br>6. Menumbuhkan rasa ingin tahu tentang cara kerja budi daya (curiosity). | **Aktivitas kelas menuntut:**<br>- Eksplorasi mandiri teknik budi daya, perumusan pertanyaan tentang pertumbuhan tanaman/ternak/ikan, atau penyusunan hipotesis (mis. pengaruh jenis pupuk terhadap pertumbuhan kangkung).<br>- Penilaian diri (*self-assessment*), metakognisi, atau pengisian jurnal refleksi praktik budi daya.<br>- Mendengarkan penjelasan teman dengan asertif saat presentasi hasil pengamatan budi daya. |
+| **Bermakna** *(Meaningful)* | Pembelajaran terjadi ketika murid dapat menerapkan pengetahuannya secara kontekstual pada isu nyata. Lebih berorientasi pada retensi jangka panjang & pengaplikasian dibanding sekadar menguasai konten. | 1. Mengaitkan materi langsung dengan kehidupan sehari-hari murid (berkebun di pekarangan, harga sayur di pasar).<br>2. Menghubungkan konsep budi daya dengan isu nyata lokal, nasional, atau global (ketahanan pangan, limbah pertanian, kemandirian ekonomi keluarga).<br>3. Menghubungkan konsep baru dengan pengetahuan awal murid.<br>4. Mendorong murid memahami peran dirinya di lingkungan masyarakat.<br>5. Melibatkan pendekatan multidisiplin atau kolaborasi dengan komunitas (petani, pedagang, peternak setempat). | **Aktivitas kelas menuntut:**<br>- Praktik budi daya dengan bahan sekitar (budikdamber, mulsa, kompos dari limbah ternak) atau investigasi isu nyata (pengolahan limbah pertanian, fluktuasi harga hasil panen).<br>- Menjawab tantangan riil dunia usaha (misal: berperan sebagai wirausahawan budi daya — menyusun proposal usaha, menghitung HPP dan BEP untuk pasar lokal). |
+| **Menggembirakan** *(Joyful)* | Proses pembelajaran yang melahirkan perasaan positif, keterikatan, dan antusiasme intrinsik murid melalui proses dinamis, interaktif, dan penemuan bermakna. | 1. Menyajikan tantangan belajar yang menantang namun dapat dicapai (*scaffolding*).<br>2. Menciptakan budaya belajar interaktif dan komunikasi dua arah.<br>3. Memberikan ruang kebebasan berekspresi secara kreatif (audio, visual, kinestetik).<br>4. Memfasilitasi kolaborasi kelompok yang menyenangkan.<br>5. Memicu momen penemuan jawaban secara mandiri (*AHA moment*). | **Aktivitas kelas menuntut:**<br>- Praktik langsung menanam, merawat, dan memanen tanaman/ternak/ikan (motorik/kinestetik).<br>- Permainan peran (simulasi layanan pelanggan dan penanganan keluhan, bazar sekolah).<br>- Pembuatan produk kreatif berkelompok (kemasan kreatif dari besek/bioplastik, poster/banner pemasaran, video promosi hasil panen, pameran hasil panen *Gallery Walk*).<br>- Kunjungan ke kebun/peternakan lokal dan diskusi interaktif dengan pelaku budi daya. |
+
+---
+
+### B. TIGA PILAR PENGALAMAN BELAJAR MENDALAM (MODUL 3.2)
+
+| Pengalaman Belajar | Gradasi Taksonomi (Modul 3.2) | Karakteristik Aktivitas Murid (Modul 3.2) | Contoh Teks Perintah Guru di Kelas Prakarya Budi Daya |
+| :--- | :--- | :--- | :--- |
+| **MEMAHAMI** | - **Taksonomi Bloom**: C1 (Mengingat), C2 (Memahami).<br>- **SOLO Taxonomy**: *Unistructural* & *Multistructural*. | 1. Mengaktifkan pengetahuan awal (*prior knowledge*) murid lewat fenomena budi daya di sekitar (tanaman di pekarangan, harga sayur di pasar).<br>2. Menstimulasi proses berpikir melalui pertanyaan pemantik kontekstual.<br>3. Murid aktif mengkonstruksi pengetahuan budi daya dari berbagai sumber (buku, petani, pedagang).<br>4. Murid mengorganisasikan informasi dasar budi daya secara mandiri. | - *"Amati kebun sekolah ini. Tanaman apa saja yang tumbuh subur di sini, dan menurut kalian mengapa?"*<br>- *"Mari kita identifikasi faktor-faktor apa saja yang memengaruhi pertumbuhan kangkung di budikdamber."* |
+| **MENGAPLIKASI** | - **Taksonomi Bloom**: C3 (Menerapkan), C4 (Menganalisis).<br>- **SOLO Taxonomy**: *Relational*. | 1. Menerapkan konsep budi daya ke dalam situasi nyata (lahan sempit, modal terbatas).<br>2. Melakukan praktik budi daya dan penyelidikan (pengamatan pertumbuhan, uji perlakuan pupuk/pakan/media tanam).<br>3. Berpikir kritis mengolah data budi daya (tabel pertumbuhan, data harga pasar, perhitungan HPP dan BEP) menjadi pola hubungan sebab-akibat.<br>4. Berkolaborasi membangun solusi inovatif berupa produk budi daya orisinal (kemasan kreatif, proposal usaha). | - *"Gunakan data harga pasar minggu ini untuk menghitung HPP dan titik impas usaha budikdamber kelompok kalian!"*<br>- *"Rancanglah kemasan kreatif dari bahan ramah lingkungan untuk hasil panen kelompok kalian!"* |
+| **MEREFLEKSI** | - **Taksonomi Bloom**: C5 (Mengevaluasi), C6 (Mencipta).<br>- **SOLO Taxonomy**: *Extended Abstract*. | 1. Mengevaluasi keefektifan produk, solusi, atau jalannya proses produksi kelompok.<br>2. Mengembangkan kemampuan metakognisi (meregulasi dan menyadari cara belajarnya).<br>3. Menghubungkan apa yang dipelajari dengan komitmen moral pribadi/sosial (wirausaha jujur, ramah lingkungan, zero waste).<br>4. Menerima, merespons, dan menindaklanjuti umpan balik spesifik dari rekan sejawat dan pelanggan. | - *"Berdasarkan masukan pelanggan di bazar tadi, perbaikilah desain kemasan dan strategi harga produk kalian!"*<br>- *"Tuliskan komitmen kalian untuk mengelola limbah budi daya di rumah secara berkelanjutan, lalu tempelkan di Papan Komitmen Kelas!"* |
+
+---
+
+### C. DECISION LOGIC MATRIX: PENENTUAN KOMBINASI UNTUK AI
+AI harus mengikuti rumus pemetaan kombinasi ini berdasarkan sintaks pembelajaran (khususnya **Inquiry Learning** dan **Problem-Based Learning**):
+
+```
+┌──────────────────────────────────────────────┐
+│                  SINTAKS 1                   │
+│      Orientasi & Perumusan Masalah           │
+└──────────────────────┬───────────────────────┘
+                       ▼
+         [ MEMAHAMI ] & [ BERKESADARAN ]
+         - Memantik keingintahuan alami (mis. mengapa hasil panen tetangga lebih baik)
+         - Menghubungkan isu autentik (harga sayur di pasar, limbah ternak di lingkungan)
+         - Membangun fokus emosional awal
+
+┌──────────────────────────────────────────────┐
+│                  SINTAKS 2-4                 │
+│  Penyelidikan / Praktik Budi Daya / Olah Data│
+└──────────────────────┬───────────────────────┘
+                       ▼
+     [ MENGAPLIKASI ] & [ BERMAKNA / GEMBIRA ]
+         - Praktik menanam, merawat, dan memanen tanaman/ternak/ikan
+         - Uji perlakuan kolaboratif (pupuk, pakan, media tanam)
+         - Mencatat data pertumbuhan dan menghitung HPP/BEP
+         - Menemukan pola budi daya (Aha! Moment)
+
+┌──────────────────────────────────────────────┐
+│                  SINTAKS 5-6                 │
+│      Evaluasi Solusi / Refleksi Diri         │
+└──────────────────────┬───────────────────────┘
+                       ▼
+     [ MEREFLEKSI ] & [ BERKESADARAN ]
+         - Evaluasi mutu produk budi daya dan kepuasan pelanggan
+         - Analisis 5 Why atas kegagalan budi daya
+         - Penilaian diri & Metakognisi
+         - Menanamkan nilai etika wirausaha & komitmen berkelanjutan
+```
+
+---
+
 ## 2. MASTER PROMPT 1: GENERATE TP (TUJUAN PEMBELAJARAN)
 
 Aturan merumuskan TP Prakarya (Budi Daya) (ikuti pola TP di `references/tp-cache.json`):
@@ -142,6 +205,9 @@ Aturan merumuskan TP Prakarya (Budi Daya) (ikuti pola TP di `references/tp-cache
 4. Klausa "melalui ..." memakai proses budi daya, bukan proses sains murni: pengamatan lingkungan sekitar, pengamatan kegiatan budi daya, studi literatur, analisis contoh kasus, diskusi kelompok, telaah literatur, kerja kelompok, kerja proyek kelompok, praktik langsung, pengamatan dan pengukuran langsung, presentasi kelompok, refleksi atas praktik, wawancara dengan pelaku budi daya, wawancara dengan peternak setempat, survei harga dan kebutuhan konsumen, perhitungan biaya dan harga jual, simulasi skenario, analisis 5 Why.
 5. TP tidak memisahkan aspek kognitif dan proses — keduanya menyatu dalam satu kalimat. TP harus sesuai CP elemennya dan kedalaman Buku Panduan Guru Kelas X–XII.
 6. Jangan menulis TP generik tanpa rujukan materi (nama komoditas, nama teknik, nama komponen proposal, nama kriteria standar) bila CP menyebutkannya secara spesifik.
+7. TP harus selaras dengan gradasi taksonomi Pengalaman Belajar (lihat §1.7):
+   - TP 1: Berorientasi pada tahap "Memahami" (C2–C4) melalui investigasi dasar.
+   - TP 2 s.d. TP terakhir: Berorientasi pada "Mengaplikasi" dan "Merefleksi" (C4–C6) melalui pemecahan masalah budi daya nyata atau kreasi aksi kewirausahaan, dengan TP terakhir menekankan refleksi dan aksi nyata.
 
 ## 3. MASTER PROMPT 2: BUAT RP PM (FULL LESSON PLAN GENERATION)
 
@@ -154,7 +220,7 @@ Ikuti `references/layout-standard.md`: judul "RENCANA PEMBELAJARAN" saja (tanpa 
 - Tabel aktivitas per pertemuan memakai TEPAT 3 kolom: **Tahap | Durasi | Detail Kegiatan** (kolom Tahap di-merge vertikal per kelompok tahap). TIDAK ada kolom "Pengalaman Belajar".
 - Label pengalaman belajar (MEMAHAMI / MENGAPLIKASI / MEREFLEKSI) + prinsip (BERKESADARAN / BERMAKNA / MENGGEMBIRAKAN) ditulis bold-italic inline di awal tiap blok kegiatan, tepat di bawah baris sintaks model.
 - Setiap blok kegiatan: bullet Guru dan Murid yang detail, sertakan contoh dialog instruksi guru, akhiri dengan tag dimensi italic. Bullet memakai list Word asli dengan hanging indent — lihat layout-standard.md.
-- Prinsip Pemetaan Pengalaman (Modul 3.2, generik — sama seperti skill referensi): sintaks awal model → MEMAHAMI + BERKESADARAN; sintaks tengah → MENGAPLIKASI + BERMAKNA/MENGGEMBIRAKAN; sintaks akhir → MEREFLEKSI + BERKESADARAN.
+- Pemetaan pengalaman belajar dan prinsip mengikuti Kerangka Teoritis di §1.7 — **Logika wajib:** Pendahuluan / Orientasi → MEMAHAMI + BERKESADARAN; Penyelidikan / Eksperimen / Praktik budi daya / Olah data → MENGAPLIKASI + BERMAKNA & MENGGEMBIRAKAN; Penutup / Evaluasi / Refleksi → MEREFLEKSI + BERKESADARAN.
 - Sintaks model yang tidak muat satu pertemuan ditulis eksplisit bersambung ke pertemuan berikutnya; bila sintaks belum tuntas, lanjutkan model yang sama. JANGAN buat bagian/tabel analisa tersendiri sebelum skenario. **Catatan khusus Prakarya:** kegiatan produksi budi daya (penanaman, pemeliharaan, panen) berlangsung berminggu-minggu di luar jam pertemuan — skenario tiap pertemuan memakai kegiatan observasi, pencatatan monitoring, dan diskusi atas perkembangan objek budi daya, bukan menunggu panen selesai dalam satu pertemuan; jadwal pemeliharaan dan panen ditulis eksplisit sebagai kegiatan berkelanjutan antarpertemuan.
 - Contoh konteks Prakarya Budi Daya SMA untuk kegiatan: eksplorasi teknik budi daya tanaman/ternak/ikan di lingkungan sekitar, survei pasar dan wawancara pedagang/peternak, penyusunan proposal usaha dan Business Model Canvas, praktik budikdamber dan pemanfaatan limbah ternak, penyusunan tabel monitoring strategi produksi, pembuatan kemasan kreatif dan ramah lingkungan (besek, bioplastik, QR Code), perhitungan HPP dan Break Even Point, simulasi layanan pelanggan dan penanganan keluhan, analisis 5 Why atas kegagalan budi daya.
 

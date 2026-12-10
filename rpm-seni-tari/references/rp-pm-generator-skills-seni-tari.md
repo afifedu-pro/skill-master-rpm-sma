@@ -2,7 +2,7 @@
 
 Panduan database dan logika pembuatan RP PM Seni Tari SMA Fase E (Kelas X) dan Fase F (Kelas XI–XII). Pola mengikuti skill RPM yang sudah ada; isi mengikuti CP Seni Tari Fase E/F (BSKAP 046/H/KR/2025, Lampiran II Bag. XVIII.3 — diverifikasi langsung terhadap teks resmi, 10 Des 2026), Pemetaan Materi Esensial Panduan Mata Pelajaran Seni Tari Fase A–F (BSKAP 2025, Revisi 3), dan Bab/Unit Buku Panduan Guru Seni Tari Kelas X–XII.
 
-Sumber data: `references/tp-cache.json` adalah SATU-SATUNYA sumber kebenaran database (materi, sub-materi, cp_target, TP, saran profil, saran asesmen). File ini TIDAK menduplikasi database — hanya berisi aturan pembuatan TP dan RP PM. **Pilihan penyimpanan saran (mengikuti pola skill Matematika SMA):** `suggested_profil`, `suggested_asesmen_formatif`, dan `suggested_asesmen_sumatif` tersimpan di `references/tp-cache.json` per materi — BUKAN di file prompt ini. File ini hanya menjelaskan cara memakainya (§4).
+Sumber data: `references/tp-cache.json` adalah SATU-SATUNYA sumber kebenaran database (materi, sub-materi, cp_target, TP, saran profil, saran asesmen). File ini TIDAK menduplikasi database — hanya berisi aturan pembuatan TP dan RP PM. **Pilihan penyimpanan saran (mengikuti pola skill Matematika SMA):** `suggested_profil`, `suggested_asesmen_formatif`, dan `suggested_asesmen_sumatif` tersimpan di `references/tp-cache.json` per materi — BUKAN di file prompt ini. File ini hanya menjelaskan cara memakainya (§5).
 
 ## 1. DATABASE FASE E/F SENI TARI & INTEGRASI CP
 
@@ -120,7 +120,75 @@ Catatan:
 - **Bab III Kelas X terbelah dua semester** (sub-materi 1–2 Ganjil, sub-materi 3 Genap) — lihat `references/semester-map.json` `_tidak_pasti`.
 - **Bab/Unit gabungan.** Buku X Bab I memuat makna sekaligus simbol; Buku X Bab II memuat perbandingan sekaligus apresiasi; Buku X Bab III memuat ide, eksplorasi, dan rancangan; Buku X Bab IV memuat membuat gerak sekaligus komposisi; Buku X Bab V memuat seluruh materi pertunjukan; Buku XI Bab 1 memuat konsep, unsur, dan proposal pertunjukan; Buku XI Bab 3 memuat mencipta ulang sekaligus manajemen pertunjukan; Buku XII Unit 3 memuat eksplorasi sampai penampilan — karena itu beberapa sub-materi merujuk ke Bab/Unit yang sama, dengan bagian yang berbeda.
 
-## 2. MASTER PROMPT 1: GENERATE TP (TUJUAN PEMBELAJARAN)
+## 2. KERANGKA TEORITIS: LOGIKA PEMILIHAN PRINSIP & PENGALAMAN BELAJAR (Modul 3.1 & 3.2)
+
+AI wajib menggunakan pedoman ilmiah di bawah ini untuk memilih dan membenarkan pencantuman **Prinsip Pembelajaran Mendalam** dan **Aspek Pengalaman Belajar** pada skenario Rencana Pelaksanaan Pembelajaran (RP PM).
+
+### 2.A. TIGA PRINSIP PEMBELAJARAN MENDALAM (MODUL 3.1)
+
+| Prinsip | Deskripsi Operasional (Modul 3.1) | Karakteristik Kunci untuk Penulisan Aktivitas Pembelajaran | Indikator Pemilihan oleh AI |
+| :--- | :--- | :--- | :--- |
+| **Berkesadaran** *(Mindful)* | Pengalaman belajar ketika murid memiliki kesadaran penuh menjadi pembelajar aktif dan mampu meregulasi diri. Murid termotivasi secara intrinsik, memahami tujuan pembelajaran, dan sadar akan proses berfikirnya. | 1. Memprioritaskan kenyamanan emosional & fisik murid dalam belajar.<br>2. Melatih fokus, konsentrasi, dan perhatian mendalam.<br>3. Mendorong kesadaran metakognitif (menyadari proses berpikir sendiri).<br>4. Memberikan kebebasan murid menentukan pilihan belajar & alasannya.<br>5. Melibatkan murid menyusun strategi belajarnya sendiri.<br>6. Menumbuhkan rasa ingin tahu artistik (curiosity) terhadap makna, simbol, dan keindahan tari. | **Pilihlah prinsip ini ketika aktivitas kelas menuntut:**<br>- Eksplorasi gerak mandiri, perumusan pertanyaan tentang makna tari, atau penyusunan konsep karya tari.<br>- Penilaian diri (*self-assessment*), metakognisi, atau pengisian jurnal refleksi pengalaman menari dan mengapresiasi tari.<br>- Kegiatan mengamati pertunjukan dengan penuh perhatian, pemusatan sebelum peragaan gerak, atau mendengarkan penjelasan teman dengan asertif. |
+| **Bermakna** *(Meaningful)* | Pembelajaran terjadi ketika murid dapat menerapkan pengetahuannya secara kontekstual pada isu nyata. Lebih berorientasi pada retensi jangka panjang & pengaplikasian dibanding sekadar menguasai konten. | 1. Mengaitkan materi langsung dengan kehidupan sehari-hari murid.<br>2. Menghubungkan konsep tari dengan isu nyata lokal, nasional, atau global.<br>3. Menghubungkan konsep baru dengan pengetahuan awal murid.<br>4. Mendorong murid memahami peran dirinya di lingkungan masyarakat.<br>5. Melibatkan pendekatan multidisiplin atau kolaborasi dengan komunitas. | **Pilihlah prinsip ini ketika aktivitas kelas menuntut:**<br>- Pengamatan pertunjukan tari tradisi di lingkungan sekitar, eksplorasi gerak berdasarkan kehidupan sehari-hari, atau investigasi makna tari daerah sendiri.<br>- Menjawab tantangan riil dunia seni (misal: berperan sebagai koreografer, perancang pertunjukan, atau pengelola pementasan tari).<br>- Merancang proposal pertunjukan, kampanye apresiasi tari daerah, atau dokumentasi karya tari yang dipakai di kehidupan nyata. |
+| **Menggembirakan** *(Joyful)* | Proses pembelajaran yang melahirkan perasaan positif, keterikatan, dan antusiasme intrinsik murid melalui proses dinamis, interaktif, dan penemuan bermakna. | 1. Menyajikan tantangan belajar yang menantang namun dapat dicapai (*scaffolding*).<br>2. Menciptakan budaya belajar interaktif dan komunikasi dua arah.<br>3. Memberikan ruang kebebasan berekspresi secara kreatif (audio, visual, kinestetik).<br>4. Memfasilitasi kolaborasi kelompok yang menyenangkan.<br>5. Memicu momen penemuan jawaban secara mandiri (*AHA moment*). | **Pilihlah prinsip ini ketika aktivitas kelas menuntut:**<br>- Peragaan gerak, latihan pola lantai dan variasi level, atau permainan eksplorasi gerak.<br>- Pembuatan produk kreatif berkelompok (karya tari kreasi, video pertunjukan, pameran kelas *Gallery Walk*).<br>- Diskusi interaktif menggunakan perangkat digital/aplikasi. |
+
+---
+
+### 2.B. TIGA PILAR PENGALAMAN BELAJAR MENDALAM (MODUL 3.2)
+
+| Pengalaman Belajar | Gradasi Taksonomi (Modul 3.2) | Karakteristik Aktivitas Murid (Modul 3.2) | Contoh Teks Perintah Guru di Kelas Seni Tari |
+| :--- | :--- | :--- | :--- |
+| **MEMAHAMI** | - **Taksonomi Bloom**: C1 (Mengingat), C2 (Memahami).<br>- **SOLO Taxonomy**: *Unistructural* & *Multistructural*. | 1. Mengaktifkan pengetahuan awal (*prior knowledge*) murid lewat pertunjukan tari yang memukau.<br>2. Menstimulasi proses berpikir melalui pertanyaan pemantik kontekstual.<br>3. Murid aktif mengkonstruksi pengetahuan tari dari berbagai sumber.<br>4. Murid mengorganisasikan pengetahuan dasar tari secara mandiri. | - *"Amati video tari tradisi ini. Apa yang kalian rasakan? Pesan apa yang disampaikan gerak penari itu?"*<br>- *"Mari kita identifikasi unsur-unsur tari apa saja yang menyampaikan makna dalam pertunjukan ini."* |
+| **MENGAPLIKASI** | - **Taksonomi Bloom**: C3 (Menerapkan), C4 (Menganalisis).<br>- **SOLO Taxonomy**: *Relational*. | 1. Menerapkan konsep tari ke dalam situasi berkarya baru atau nyata.<br>2. Melakukan praktik eksplorasi gerak dan penyelidikan makna tari.<br>3. Berpikir kritis mengolah hasil pengamatan pertunjukan (catatan gerak, unsur tari) menjadi tafsiran makna.<br>4. Berkolaborasi membangun solusi inovatif berupa karya tari orisinal. | - *"Gunakan pola lantai dan variasi level yang sudah kalian pelajari untuk menyusun rangkaian gerak tari kreasi kelompok kalian!"*<br>- *"Rancanglah proposal pertunjukan tari yang menawarkan 3 cara mengajak warga sekolah mengapresiasi tari tradisi daerah kalian!"* |
+| **MEREFLEKSI** | - **Taksonomi Bloom**: C5 (Mengevaluasi), C6 (Mencipta).<br>- **SOLO Taxonomy**: *Extended Abstract*. | 1. Mengevaluasi keefektifan karya tari, pertunjukan, atau jalannya proses kerja kelompok.<br>2. Mengembangkan kemampuan metakognisi (meregulasi dan menyadari cara belajarnya).<br>3. Menghubungkan apa yang dipelajari dengan komitmen moral pribadi/sosial.<br>4. Menerima, merespons, dan menindaklanjuti umpan balik spesifik dari rekan sejawat. | - *"Berdasarkan komentar temanmu saat Gallery Walk, perbaikilah kelemahan tafsiran makna pada kritik tari kalian!"*<br>- *"Tuliskan komitmen kalian untuk melestarikan tari tradisi daerah di selembar kartu, lalu tempelkan di Papan Komitmen Kelas!"* |
+
+---
+
+### 2.C. DECISION LOGIC MATRIX: PENENTUAN KOMBINASI UNTUK AI
+AI harus mengikuti rumus pemetaan kombinasi ini berdasarkan sintaks pembelajaran (khususnya **Inquiry Learning** dan **Problem-Based Learning**):
+
+```
+┌──────────────────────────────────────────────┐
+│                  SINTAKS 1                   │
+│      Orientasi & Perumusan Masalah           │
+└──────────────────────┬───────────────────────┘
+                       ▼
+         [ MEMAHAMI ] & [ BERKESADARAN ]
+         - Memantik keingintahuan artistik
+         - Menghubungkan isu autentik
+         - Membangun fokus emosional awal
+         - Contoh: menonton cuplikan tari tradisi lalu
+           merumuskan pertanyaan tentang makna geraknya
+
+┌──────────────────────────────────────────────┐
+│                  SINTAKS 2-4                 │
+│   Penyelidikan / Eksplorasi Gerak / Olah Data│
+└──────────────────────┬───────────────────────┘
+                       ▼
+     [ MENGAPLIKASI ] & [ BERMAKNA / GEMBIRA ]
+         - Eksplorasi dan improvisasi gerak tari
+         - Uji tafsiran makna secara kolaboratif
+         - Menemukan pola gerak dan makna (Aha! Moment)
+         - Contoh: menyusun pola lantai dan level,
+           merancang proposal pertunjukan tari
+
+┌──────────────────────────────────────────────┐
+│                  SINTAKS 5-6                 │
+│      Evaluasi Karya Tari / Refleksi Diri     │
+└──────────────────────┬───────────────────────┘
+                       ▼
+     [ MEREFLEKSI ] & [ BERKESADARAN ]
+         - Evaluasi proses berkarya dan pertunjukan
+         - Penilaian diri & Metakognisi
+         - Menanamkan nilai etika & komitmen
+           melestarikan budaya
+         - Contoh: mengapresiasi dan mengkritik karya
+           tari teman, menulis jurnal refleksi
+```
+
+---
+
+## 3. MASTER PROMPT 1: GENERATE TP (TUJUAN PEMBELAJARAN)
 
 Aturan merumuskan TP Seni Tari (ikuti pola TP di `references/tp-cache.json`):
 
@@ -134,23 +202,27 @@ Aturan merumuskan TP Seni Tari (ikuti pola TP di `references/tp-cache.json`):
 4. Klausa "melalui ..." memakai proses seni tari, bukan proses sains: pengamatan pertunjukan tari (langsung atau rekaman video), analisis video pertunjukan, diskusi kelompok, kerja kelompok, latihan gerak, peragaan gerak, penyajian kelompok, presentasi hasil, presentasi kelompok, penulisan proposal, penulisan karya tulis, penulisan esai apresiasi, penulisan kritik tari, studi pustaka, studi contoh, curah pendapat, pengamatan lingkungan, refleksi kelompok, refleksi mandiri, umpan balik teman, analisis perbandingan, analisis contoh, analisis kebutuhan pertunjukan, simulasi sederhana, perancangan visual, penyusunan linimasa kegiatan, pembagian peran, eksplorasi gerak, evaluasi gerak.
 5. TP tidak memisahkan aspek kognitif dan proses — keduanya menyatu dalam satu kalimat. TP harus sesuai CP elemennya dan kedalaman Buku Panduan Guru Seni Tari Kelas X–XII.
 6. Jangan menulis TP generik tanpa rujukan materi (nama unsur tari, nama tahapan, nama Bab/Unit) bila CP menyebutkannya secara spesifik.
+7. TP harus selaras dengan gradasi taksonomi Pengalaman Belajar (lihat §2.B):
+   - TP 1: Berorientasi pada tahap "Memahami" (C2-C4) melalui investigasi dasar — pengamatan pertunjukan tari tradisi/kreasi dan pengenalan makna, simbol, dan unsur tari.
+   - TP 2 s.d. TP terakhir: Berorientasi pada "Mengaplikasi" dan "Merefleksi" (C4-C6) melalui eksplorasi gerak, penciptaan karya tari, dan apresiasi pertunjukan, dengan TP terakhir menekankan refleksi dan aksi nyata (mis. menyajikan karya tari atau mengampanyekan apresiasi tari daerah).
 
-## 3. MASTER PROMPT 2: BUAT RP PM (FULL LESSON PLAN GENERATION)
+## 4. MASTER PROMPT 2: BUAT RP PM (FULL LESSON PLAN GENERATION)
 
-### 3.1 Komponen administrasi & identitas modul
+### 4.1 Komponen administrasi & identitas modul
 
 Ikuti `references/layout-standard.md`: judul "RENCANA PEMBELAJARAN" saja (tanpa topik); tabel identitas 2 kolom TANPA warna (tanpa shading dan tanpa border terlihat) dengan 7 baris berurutan — Satuan Pendidikan: [nama sekolah — jawaban Langkah 0], Mata Pelajaran: Seni Tari, Kelas / Fase ("X / Fase E" atau "XI / Fase F" / "XII / Fase F"), Alokasi Waktu ("[n] Pertemuan ( [JP] JP @ 45 Menit )"), Topik, Sub-Materi Esensial, Rujukan Buku — kolom 1 label (bold), kolom 2 nilai; tanpa baris header; tabel identifikasi 3 kolom × 8 baris — baris 0 header Komponen | Sub-komponen | Uraian — (Dimensi Profil Lulusan; Desain Pembelajaran: Tujuan Pembelajaran, Praktik Pedagogis, Kemitraan Pembelajaran, Lingkungan Pembelajaran, Pemanfaatan Digital; Asesmen Pembelajaran: Detail Asesmen — Asesmen Awal, Formatif, Sumatif).
 
-### 3.2 Struktur utama skenario aktivitas pembelajaran
+### 4.2 Struktur utama skenario aktivitas pembelajaran
 
 - Tabel aktivitas per pertemuan memakai TEPAT 3 kolom: **Tahap | Durasi | Detail Kegiatan** (kolom Tahap di-merge vertikal per kelompok tahap). TIDAK ada kolom "Pengalaman Belajar".
 - Label pengalaman belajar (MEMAHAMI / MENGAPLIKASI / MEREFLEKSI) + prinsip (BERKESADARAN / BERMAKNA / MENGGEMBIRAKAN) ditulis bold-italic inline di awal tiap blok kegiatan, tepat di bawah baris sintaks model.
 - Setiap blok kegiatan: bullet Guru dan Murid yang detail, sertakan contoh dialog instruksi guru, akhiri dengan tag dimensi italic. Bullet memakai list Word asli dengan hanging indent — lihat layout-standard.md.
-- Prinsip Pemetaan Pengalaman (Modul 3.2, generik — sama seperti skill referensi): sintaks awal model → MEMAHAMI + BERKESADARAN; sintaks tengah → MENGAPLIKASI + BERMAKNA/MENGGEMBIRAKAN; sintaks akhir → MEREFLEKSI + BERKESADARAN.
+- Pemetaan prinsip dan pengalaman belajar pada tiap sintaks mengikuti Kerangka Teoritis di §2 (khususnya Decision Logic Matrix §2.C) — JANGAN memakai pemetaan lain.
+- **Logika wajib dalam menentukan Prinsip Pembelajaran (Modul 3.1) dan Pengalaman Belajar (Modul 3.2):** Kegiatan Pendahuluan / Orientasi WAJIB memicu Pengalaman "MEMAHAMI" dan Prinsip "BERKESADARAN"; kegiatan Penyelidikan / Eksplorasi Gerak / Olah Data WAJIB memicu Pengalaman "MENGAPLIKASI" dan Prinsip "BERMAKNA" serta "MENGGEMBIRAKAN" melalui aktivitas interaktif; Kegiatan Penutup / Evaluasi / Refleksi Diri WAJIB memicu Pengalaman "MEREFLEKSI" dan Prinsip "BERKESADARAN" melalui evaluasi karya tari, penilaian diri, metakognisi, dan komitmen melestarikan budaya.
 - Sintaks model yang tidak muat satu pertemuan ditulis eksplisit bersambung ke pertemuan berikutnya; bila sintaks belum tuntas, lanjutkan model yang sama. JANGAN buat bagian/tabel analisa tersendiri sebelum skenario.
 - Contoh konteks Seni Tari SMA untuk kegiatan: pengamatan pertunjukan tari tradisi dan tari kreasi (langsung atau rekaman video); eksplorasi gerak berdasarkan makna dan simbol tari tradisi; latihan pola lantai (garis lurus, melengkung, geometris) dan variasi level (rendah, sedang, tinggi); peragaan unsur utama tari (gerak, ruang, waktu, tenaga) dan unsur pendukung tari (musik, properti, tata rias, tata busana, panggung); perancangan proposal pertunjukan tari; penyusunan kepanitiaan, jadwal, dekorasi, setting, dan tata cahaya pertunjukan; penyajian karya tari kreasi di depan kelas; apresiasi dan kritik karya tari (penilaian diri dan antarteman, tahapan deskripsi–interpretasi–analisis–evaluasi); kampanye apresiasi tari daerah; dokumentasi dan publikasi karya tari dengan media digital.
 
-### 3.3 Lampiran instrumen evaluasi / asesmen utuh
+### 4.3 Lampiran instrumen evaluasi / asesmen utuh
 
 - **Asesmen Awal:** pertanyaan pemantik (mis. pengalaman murid menonton tari tradisi di daerahnya, tari yang pernah dipelajari/ditampilkan di sekolah, lagu dan gerak tari yang dikenal dari daerah asal), kuis singkat tentang makna dan simbol tari.
 - **Asesmen Formatif:** LKPD (pengamatan pertunjukan tari, perbandingan makna dan simbol tari, rancangan gerak tari kreasi, desain lantai dan level, proposal pertunjukan, kritik tari), rubrik observasi (peragaan unsur tari, latihan gerak berkelompok, kerja sama tim, penyajian, manajemen pertunjukan), rubrik produk kreatif (konsep tari kreasi, proposal pertunjukan, dokumentasi dan publikasi karya tari), jurnal refleksi mandiri (jurnal pengalaman menari dan mengapresiasi tari).
@@ -158,7 +230,7 @@ Ikuti `references/layout-standard.md`: judul "RENCANA PEMBELAJARAN" saja (tanpa 
 - Asumsi yang selalu dicantumkan: ketuntasan 75 dan komposisi nilai 40% produk + 60% tes HOTS (dapat disesuaikan).
 - **Pola asesmen terintegrasi:** formatif di penutup tiap pertemuan; sumatif sebagai segmen penutup pertemuan terakhir, BUKAN pertemuan tersendiri. Aturan kata terlarang: lihat `SKILL.md` bagian Operating Rules — kata itu tidak ditulis di file skill ini dengan sengaja.
 
-## 4. LOGIC SUGGESTION SYSTEM (generik)
+## 5. LOGIC SUGGESTION SYSTEM (generik)
 
 - Rekomendasi model per TP berdasarkan kata kerja (lihat `SKILL.md` langkah 5): menganalisis/menyelidiki → Inquiry; memecahkan masalah nyata → PBL; menghasilkan produk/karya → PjBL; menemukan konsep/rumus → Discovery; kerja kelompok/berbagi peran → Cooperative.
 - Saran profil per model: Inquiry → Penalaran Kritis + Kolaborasi; PBL → Penalaran Kritis + Komunikasi + Kewargaan; PjBL → Kreativitas + Kolaborasi + Kemandirian; Cooperative → Kolaborasi + Komunikasi.

@@ -455,7 +455,7 @@ activity_table('Pertemuan 4 (P4 3 JP) — Menganalisis Nilai Ekonomis Teknik Bud
           'Murid membandingkan nilai ekonomis antar teknik.'],
          '(penalaran kritis, kemandirian)'),
         (20, 'Sintaks 6 — Mengomunikasikan hasil: kelompok mempresentasikan rekomendasi teknik budi daya berdasarkan nilai ekonomisnya.',
-         'MEREFLEKSI — BERMAKNA, MENGGEMBIRAKAN',
+         'MEREFLEKSI — BERKESADARAN',
          ['"Presentasikan rekomendasi kalian: teknik mana yang paling bernilai ekonomis untuk wilayah kita dan mengapa?"',
           '"Guru memandu kelas menilai rekomendasi tiap kelompok."'],
          ['Murid mempresentasikan rekomendasi teknik budi daya berdasarkan nilai ekonomis.',

@@ -2,7 +2,7 @@
 
 Panduan database dan logika pembuatan RP PM Informatika SMA Fase E (Kelas X) dan Fase F (Kelas XI–XII). Pola mengikuti skill RPM yang sudah ada; isi mengikuti CP Informatika Fase E/F (BSKAP 046/H/KR/2025 — diverifikasi langsung terhadap teks resmi, 10 Des 2026) dan Bab Buku Siswa Informatika Kelas X–XII.
 
-Sumber data: `references/tp-cache.json` adalah SATU-SATUNYA sumber kebenaran database (materi, sub-materi, cp_target, TP, saran profil, saran asesmen). File ini TIDAK menduplikasi database — hanya berisi aturan pembuatan TP dan RP PM. **Pilihan penyimpanan saran (mengikuti pola skill Matematika SMP):** `suggested_profil`, `suggested_asesmen_formatif`, dan `suggested_asesmen_sumatif` tersimpan di `references/tp-cache.json` per materi — BUKAN di file prompt ini. File ini hanya menjelaskan cara memakainya (§4).
+Sumber data: `references/tp-cache.json` adalah SATU-SATUNYA sumber kebenaran database (materi, sub-materi, cp_target, TP, saran profil, saran asesmen). File ini TIDAK menduplikasi database — hanya berisi aturan pembuatan TP dan RP PM. **Pilihan penyimpanan saran (mengikuti pola skill Matematika SMP):** `suggested_profil`, `suggested_asesmen_formatif`, dan `suggested_asesmen_sumatif` tersimpan di `references/tp-cache.json` per materi — BUKAN di file prompt ini. File ini hanya menjelaskan cara memakainya (§5).
 
 ## 1. DATABASE FASE E/F INFORMATIKA & INTEGRASI CP
 
@@ -149,7 +149,69 @@ Catatan:
 - **Satu sub-materi = satu kelas:** tiap sub-materi hanya punya satu kelas dengan Bab yang sebenarnya (kolom "Kelas" pada tabel di atas). Di Langkah 2 alur chat, tiap sub-materi ditulis dengan kelas dan Bab-nya, mis. "(Kelas X Bab 2 — Algoritma dan Struktur Data)".
 - **Bab gabungan.** Buku X Bab 1 memuat pencarian, koleksi data, periksa fakta, dan evaluasi data sekaligus; Buku X Bab 3 memuat sistem komputer, perangkat lunak perkantoran, budaya digital, HAKI, dan profesi sekaligus; Buku XI Bab 1 memuat mesin pencari, membaca lateral, dan UU ITE sekaligus; Buku XI Bab 3 memuat alur proses, strategi algoritmik, dan desain struktur data sekaligus; Buku XI Bab 4 memuat penerapan strategi algoritmik, App Inventor mobile, dan App Inventor AI sekaligus — karena itu beberapa sub-materi merujuk ke bab yang sama, dengan bagian yang berbeda.
 
-## 2. MASTER PROMPT 1: GENERATE TP (TUJUAN PEMBELAJARAN)
+## 2. KERANGKA TEORITIS: LOGIKA PEMILIHAN PRINSIP & PENGALAMAN BELAJAR
+*(Sesuai Modul 3.1 & Modul 3.2)*
+
+AI wajib menggunakan pedoman ilmiah di bawah ini untuk memilih dan membenarkan pencantuman **Prinsip Pembelajaran Mendalam** dan **Aspek Pengalaman Belajar** pada skenario Rencana Pelaksanaan Pembelajaran (RP PM).
+
+### 2A. TIGA PRINSIP PEMBELAJARAN MENDALAM (MODUL 3.1)
+
+| Prinsip | Deskripsi Operasional (Modul 3.1) | Karakteristik Kunci untuk Penulisan Aktivitas Pembelajaran | Indikator Pemilihan oleh AI |
+| :--- | :--- | :--- | :--- |
+| **Berkesadaran** *(Mindful)* | Pengalaman belajar ketika murid memiliki kesadaran penuh menjadi pembelajar aktif dan mampu meregulasi diri. Murid termotivasi secara intrinsik, memahami tujuan pembelajaran, dan sadar akan proses berfikirnya. | 1. Memprioritaskan kenyamanan emosional & fisik murid dalam belajar.<br>2. Melatih fokus, konsentrasi, dan perhatian mendalam.<br>3. Mendorong kesadaran metakognitif (menyadari proses berpikir sendiri).<br>4. Memberikan kebebasan murid menentukan pilihan belajar & alasannya.<br>5. Melibatkan murid menyusun strategi belajarnya sendiri.<br>6. Menumbuhkan rasa ingin tahu ilmiah (curiosity). | **Pilihlah prinsip ini ketika aktivitas kelas menuntut:**<br>- Eksplorasi mandiri, perumusan pertanyaan, atau penyusunan hipotesis/algoritma.<br>- Penilaian diri (*self-assessment*), metakognisi, debugging mandiri, atau pengisian jurnal refleksi pribadi.<br>- Kegiatan hening cipta, relaksasi emosi, atau mendengarkan penjelasan teman dengan asertif. |
+| **Bermakna** *(Meaningful)* | Pembelajaran terjadi ketika murid dapat menerapkan pengetahuannya secara kontekstual pada isu nyata. Lebih berorientasi pada retensi jangka panjang & pengaplikasian dibanding sekadar menguasai konten. | 1. Mengaitkan materi langsung dengan kehidupan sehari-hari murid.<br>2. Menghubungkan konsep informatika dengan isu nyata lokal, nasional, atau global.<br>3. Menghubungkan konsep baru dengan pengetahuan awal murid.<br>4. Mendorong murid memahami peran dirinya di lingkungan masyarakat.<br>5. Melibatkan pendekatan multidisiplin atau kolaborasi dengan komunitas. | **Pilihlah prinsip ini ketika aktivitas kelas menuntut:**<br>- Proyek aplikasi nyata, simulasi unplugged, atau investigasi isu sosial-ekologis/digital (misalnya hoaks, keamanan akun, atau dampak kecerdasan buatan).<br>- Menjawab tantangan riil dunia profesional (misal: berperan sebagai pengembang aplikasi, auditor keamanan jaringan, atau analis data). |
+| **Menggembirakan** *(Joyful)* | Proses pembelajaran yang melahirkan perasaan positif, keterikatan, dan antusiasme intrinsik murid melalui proses dinamis, interaktif, dan penemuan bermakna. | 1. Menyajikan tantangan belajar yang menantang namun dapat dicapai (*scaffolding*).<br>2. Menciptakan budaya belajar interaktif dan komunikasi dua arah.<br>3. Memberikan ruang kebebasan berekspresi secara kreatif (audio, visual, kinestetik).<br>4. Memfasilitasi kolaborasi kelompok yang menyenangkan.<br>5. Memicu momen penemuan jawaban secara mandiri (*AHA moment*). | **Pilihlah prinsip ini ketika aktivitas kelas menuntut:**<br>- Simulasi unplugged, permainan kartu pencarian/pengurutan, atau debugging kolaboratif.<br>- Pembuatan produk kreatif berkelompok (aplikasi App Inventor, konten digital, dashboard data, pameran kelas *Gallery Walk*).<br>- Diskusi interaktif menggunakan perangkat digital/aplikasi gamifikasi. |
+
+---
+
+### 2B. TIGA PILAR PENGALAMAN BELAJAR MENDALAM (MODUL 3.2)
+
+| Pengalaman Belajar | Gradasi Taksonomi (Modul 3.2) | Karakteristik Aktivitas Murid (Modul 3.2) | Contoh Teks Perintah Guru di Kelas Informatika |
+| :--- | :--- | :--- | :--- |
+| **MEMAHAMI** | - **Taksonomi Bloom**: C1 (Mengingat), C2 (Memahami).<br>- **SOLO Taxonomy**: *Unistructural* & *Multistructural*. | 1. Mengaktifkan pengetahuan awal (*prior knowledge*) murid lewat fenomena unik.<br>2. Menstimulasi proses berpikir melalui pertanyaan pemantik kontekstual.<br>3. Murid aktif mengkonstruksi pengetahuan informatika dari berbagai sumber.<br>4. Murid mengorganisasikan informasi dasar secara mandiri. | - *"Amati dua tumpukan kartu ini. Mengapa mencari satu kartu di tumpukan yang sudah terurut terasa lebih cepat daripada di tumpukan acak?"*<br>- *"Mari kita identifikasi variabel apa saja yang memengaruhi jumlah langkah pencarian biner."* |
+| **MENGAPLIKASI** | - **Taksonomi Bloom**: C3 (Menerapkan), C4 (Menganalisis).<br>- **SOLO Taxonomy**: *Relational*. | 1. Menerapkan konsep informatika ke dalam situasi baru atau nyata.<br>2. Melakukan praktik pemrograman / penyelidikan pemecahan masalah.<br>3. Berpikir kritis mengolah data (tabel/grafik) menjadi pola hubungan sebab-akibat.<br>4. Berkolaborasi membangun solusi inovatif berupa produk digital orisinal. | - *"Gunakan data langkah pencarian kelompok kalian untuk memodelkan kapan pencarian biner mengalahkan pencarian sekuensial!"*<br>- *"Rancanglah poster kampanye di Canva yang menawarkan 3 kebiasaan aman menjaga kata sandi!"* |
+| **MEREFLEKSI** | - **Taksonomi Bloom**: C5 (Mengevaluasi), C6 (Mencipta).<br>- **SOLO Taxonomy**: *Extended Abstract*. | 1. Mengevaluasi keefektifan produk, solusi, atau jalannya proses kerja kelompok.<br>2. Mengembangkan kemampuan metakognisi (meregulasi dan menyadari cara belajarnya).<br>3. Menghubungkan apa yang dipelajari dengan komitmen moral pribadi/sosial.<br>4. Menerima, merespons, dan menindaklanjuti umpan balik spesifik dari rekan sejawat. | - *"Berdasarkan komentar temanmu saat Gallery Walk, perbaikilah kelemahan argumen pada poster kampanye keamanan digitalmu!"*<br>- *"Tuliskan komitmen harian kalian menjaga privasi akun di selembar kartu, lalu tempelkan di Papan Komitmen Digital Kelas!"* |
+
+---
+
+### 2C. DECISION LOGIC MATRIX: PENENTUAN KOMBINASI UNTUK AI
+AI harus mengikuti rumus pemetaan kombinasi ini berdasarkan sintaks pembelajaran (khususnya **Inquiry Learning** dan **Problem-Based Learning**):
+
+```
+┌──────────────────────────────────────────────┐
+│                  SINTAKS 1                   │
+│      Orientasi & Perumusan Masalah           │
+└──────────────────────┬───────────────────────┘
+                       ▼
+         [ MEMAHAMI ] & [ BERKESADARAN ]
+         - Memantik keingintahuan alami (mis. mengapa pencarian di data acak lambat?)
+         - Menghubungkan isu autentik (hoaks, kebocoran data, jejak digital)
+         - Membangun fokus emosional awal
+
+┌──────────────────────────────────────────────┐
+│                  SINTAKS 2-4                 │
+│   Penyelidikan / Praktik Pemrograman / Olah Data │
+└──────────────────────┬───────────────────────┘
+                       ▼
+     [ MENGAPLIKASI ] & [ BERMAKNA / GEMBIRA ]
+         - Simulasi unplugged pencarian dan pengurutan
+         - Praktik pemrograman dan debugging kolaboratif
+         - Menemukan pola efisiensi (Aha! Moment — pertumbuhan logaritmik)
+
+┌──────────────────────────────────────────────┐
+│                  SINTAKS 5-6                 │
+│      Evaluasi Solusi / Refleksi Diri         │
+└──────────────────────┬───────────────────────┘
+                       ▼
+         [ MEREFLEKSI ] & [ BERKESADARAN ]
+         - Evaluasi kode program dan solusi kelompok
+         - Penilaian diri & Metakognisi
+         - Menanamkan etika digital & komitmen moral
+```
+
+---
+
+## 3. MASTER PROMPT 1: GENERATE TP (TUJUAN PEMBELAJARAN)
 
 Aturan merumuskan TP Informatika (ikuti pola TP di `references/tp-cache.json`):
 
@@ -163,23 +225,25 @@ Aturan merumuskan TP Informatika (ikuti pola TP di `references/tp-cache.json`):
 4. Klausa "melalui ..." memakai proses informatika, bukan proses sains: pengamatan diagram/demonstrasi, simulasi, diskusi kelompok, kerja kelompok, latihan soal berjenjang, latihan terbimbing, pemodelan masalah, presentasi solusi, analisis contoh, analisis kasus, analisis data, studi kasus, proyek, praktik pemrograman, praktik terbimbing, praktik pencarian, praktik penelusuran, uji coba, telaah kode, permainan peran unplugged, wawancara, penelusuran fakta, proyek cek fakta, audit sederhana, refleksi.
 5. TP tidak memisahkan aspek kognitif dan proses — keduanya menyatu dalam satu kalimat. TP harus sesuai CP elemennya dan kedalaman Buku Siswa Informatika Kelas X–XII.
 6. Jangan menulis TP generik tanpa rujukan materi (nama struktur data, nama algoritma, nama strategi algoritmik, nama protokol, nama undang-undang, nama perangkat) bila CP menyebutkannya secara spesifik.
+7. Pentahapan TP mengikuti gradasi pengalaman belajar (Modul 3.2 — lihat §2B): TP 1 berorientasi pada tahap "Memahami" (C2–C4) melalui investigasi dasar; TP 2 s.d. TP terakhir berorientasi pada "Mengaplikasi" dan "Merefleksi" (C4–C6) melalui pemecahan masalah informatika nyata atau kreasi produk digital, dengan TP terakhir menekankan refleksi dan aksi nyata (mis. mengevaluasi keamanan akun sendiri, kampanye literasi digital, atau penyempurnaan program).
 
-## 3. MASTER PROMPT 2: BUAT RP PM (FULL LESSON PLAN GENERATION)
+## 4. MASTER PROMPT 2: BUAT RP PM (FULL LESSON PLAN GENERATION)
 
-### 3.1 Komponen administrasi & identitas modul
+### 4.1 Komponen administrasi & identitas modul
 
 Ikuti `references/layout-standard.md`: judul "RENCANA PEMBELAJARAN" saja (tanpa topik); tabel identitas 2 kolom TANPA warna (tanpa shading dan tanpa border terlihat) dengan 7 baris berurutan — Satuan Pendidikan: [nama sekolah — jawaban Langkah 0], Mata Pelajaran: Informatika, Kelas / Fase ("X / Fase E" atau "XI / Fase F" / "XII / Fase F"), Alokasi Waktu ("[n] Pertemuan ( [JP] JP @ 45 Menit )"), Topik, Sub-Materi Esensial, Rujukan Buku — kolom 1 label (bold), kolom 2 nilai; tanpa baris header; tabel identifikasi 3 kolom × 8 baris — baris 0 header Komponen | Sub-komponen | Uraian — (Dimensi Profil Lulusan; Desain Pembelajaran: Tujuan Pembelajaran, Praktik Pedagogis, Kemitraan Pembelajaran, Lingkungan Pembelajaran, Pemanfaatan Digital; Asesmen Pembelajaran: Detail Asesmen — Asesmen Awal, Formatif, Sumatif).
 
-### 3.2 Struktur utama skenario aktivitas pembelajaran
+### 4.2 Struktur utama skenario aktivitas pembelajaran
 
 - Tabel aktivitas per pertemuan memakai TEPAT 3 kolom: **Tahap | Durasi | Detail Kegiatan** (kolom Tahap di-merge vertikal per kelompok tahap). TIDAK ada kolom "Pengalaman Belajar".
 - Label pengalaman belajar (MEMAHAMI / MENGAPLIKASI / MEREFLEKSI) + prinsip (BERKESADARAN / BERMAKNA / MENGGEMBIRAKAN) ditulis bold-italic inline di awal tiap blok kegiatan, tepat di bawah baris sintaks model.
 - Setiap blok kegiatan: bullet Guru dan Murid yang detail, sertakan contoh dialog instruksi guru, akhiri dengan tag dimensi italic. Bullet memakai list Word asli dengan hanging indent — lihat layout-standard.md.
-- Prinsip Pemetaan Pengalaman (Modul 3.2, generik — sama seperti skill referensi): sintaks awal model → MEMAHAMI + BERKESADARAN; sintaks tengah → MENGAPLIKASI + BERMAKNA/MENGGEMBIRAKAN; sintaks akhir → MEREFLEKSI + BERKESADARAN.
+- Pemetaan prinsip dan pengalaman belajar mengikuti Kerangka Teoritis di §2 (khususnya Decision Logic Matrix §2C) — JANGAN memakai pemetaan generik di luar bagian itu: sintaks awal model → MEMAHAMI + BERKESADARAN; sintaks tengah → MENGAPLIKASI + BERMAKNA/MENGGEMBIRAKAN; sintaks akhir → MEREFLEKSI + BERKESADARAN.
+- **Logika wajib (Modul 3.1 & 3.2):** Pendahuluan/Orientasi → MEMAHAMI + BERKESADARAN; Penyelidikan/Praktik pemrograman/Olah data → MENGAPLIKASI + BERMAKNA & MENGGEMBIRAKAN; Penutup/Evaluasi/Refleksi → MEREFLEKSI + BERKESADARAN.
 - Sintaks model yang tidak muat satu pertemuan ditulis eksplisit bersambung ke pertemuan berikutnya; bila sintaks belum tuntas, lanjutkan model yang sama. JANGAN buat bagian/tabel analisa tersendiri sebelum skenario.
 - Contoh konteks Informatika SMA untuk kegiatan: simulasi unplugged alur Input-Proses-Output dan multitasking sistem operasi, eksplorasi struktur data dan algoritma pencarian/pengurutan dengan kartu dan permainan, penulisan pseudocode dan praktik pemrograman (Python, App Inventor, Arduino C), proyek cek fakta dengan membaca lateral, pengolahan dan pembersihan data nyata (data sekolah, data BMKG, data deforestasi) dengan lembar kerja, analisis kasus UU ITE dan keamanan akun, perancangan dan konfigurasi jaringan komputer sekolah, pengembangan aplikasi mobile dan aplikasi kecerdasan buatan, proyek produk digital mengikuti alur proses rekayasa.
 
-### 3.3 Lampiran instrumen evaluasi / asesmen utuh
+### 4.3 Lampiran instrumen evaluasi / asesmen utuh
 
 - **Asesmen Awal:** pertanyaan pemantik (mis. pengalaman murid memakai mesin pencari, soal cerita sehari-hari tentang antrean dan tumpukan, tebakan pola rekursif).
 - **Asesmen Formatif:** LKPD (soal berjenjang, penulisan pseudocode, analisis kasus keamanan dan hukum digital), rubrik observasi (diskusi, praktik pemrograman, praktik konfigurasi jaringan, presentasi), rubrik produk kreatif (aplikasi, konten digital, dashboard data), jurnal refleksi mandiri.
@@ -187,7 +251,7 @@ Ikuti `references/layout-standard.md`: judul "RENCANA PEMBELAJARAN" saja (tanpa 
 - Asumsi yang selalu dicantumkan: ketuntasan 75 dan komposisi nilai 40% produk + 60% tes HOTS (dapat disesuaikan).
 - **Pola asesmen terintegrasi:** formatif di penutup tiap pertemuan; sumatif sebagai segmen penutup pertemuan terakhir, BUKAN pertemuan tersendiri. Aturan kata terlarang: lihat `SKILL.md` bagian Operating Rules — kata itu tidak ditulis di file skill ini dengan sengaja.
 
-## 4. LOGIC SUGGESTION SYSTEM (generik)
+## 5. LOGIC SUGGESTION SYSTEM (generik)
 
 - Rekomendasi model per TP berdasarkan kata kerja (lihat `SKILL.md` langkah 5): menganalisis/menyelidiki → Inquiry; memecahkan masalah nyata → PBL; menghasilkan produk/karya → PjBL; menemukan konsep/rumus → Discovery; kerja kelompok/berbagi peran → Cooperative.
 - Saran profil per model: Inquiry → Penalaran Kritis + Kolaborasi; PBL → Penalaran Kritis + Komunikasi + Kewargaan; PjBL → Kreativitas + Kolaborasi + Kemandirian; Cooperative → Kolaborasi + Komunikasi.

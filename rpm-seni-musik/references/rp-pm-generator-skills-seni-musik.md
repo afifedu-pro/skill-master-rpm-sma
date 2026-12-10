@@ -2,7 +2,7 @@
 
 Panduan database dan logika pembuatan RP PM Seni Musik SMA Fase E (Kelas X) dan Fase F (Kelas XI–XII). Pola mengikuti skill RPM yang sudah ada; isi mengikuti CP Seni Musik Fase E/F (BSKAP 046/H/KR/2025 — diverifikasi langsung terhadap teks resmi, 10 Des 2026), Pemetaan Materi Esensial Panduan Mata Pelajaran Seni Musik Fase A–F (BSKAP 2025, Revisi 3), dan Bab/Unit Buku Panduan Guru Seni Musik Kelas X–XII.
 
-Sumber data: `references/tp-cache.json` adalah SATU-SATUNYA sumber kebenaran database (materi, sub-materi, cp_target, TP, saran profil, saran asesmen). File ini TIDAK menduplikasi database — hanya berisi aturan pembuatan TP dan RP PM. **Pilihan penyimpanan saran (mengikuti pola skill Matematika SMP):** `suggested_profil`, `suggested_asesmen_formatif`, dan `suggested_asesmen_sumatif` tersimpan di `references/tp-cache.json` per materi — BUKAN di file prompt ini. File ini hanya menjelaskan cara memakainya (§4).
+Sumber data: `references/tp-cache.json` adalah SATU-SATUNYA sumber kebenaran database (materi, sub-materi, cp_target, TP, saran profil, saran asesmen). File ini TIDAK menduplikasi database — hanya berisi aturan pembuatan TP dan RP PM. **Pilihan penyimpanan saran (mengikuti pola skill Matematika SMP):** `suggested_profil`, `suggested_asesmen_formatif`, dan `suggested_asesmen_sumatif` tersimpan di `references/tp-cache.json` per materi — BUKAN di file prompt ini. File ini hanya menjelaskan cara memakainya (§6).
 
 ## 1. DATABASE FASE E/F SENI MUSIK & INTEGRASI CP
 
@@ -140,7 +140,76 @@ Catatan:
 - **Satu sub-materi = satu kelas:** tiap sub-materi hanya punya satu kelas dengan Bab/Unit yang sebenarnya (kolom "Kelas" pada tabel di atas) — kecuali MUS-11 "Mendokumentasikan kebiasaan bermusik" yang tidak punya bab khusus di kelas mana pun. Di Langkah 2 alur chat, tiap sub-materi ditulis dengan kelas dan Bab/Unit-nya, mis. "(Kelas X Bab I — Eksplorasi Bunyi dalam Musik)" atau "(Kelas XII Unit 1 — Apresiasi Musik)".
 - **Bab/Unit gabungan.** Buku X Bab I memuat unsur-unsur musik sekaligus tahapan praktik; Buku X Bab II memuat genre, era, instrumen, analisis karya, musik nusantara, dan musik modern Indonesia; Buku XI Bab III memuat kebiasaan bermusik, ansambel remaja, dan manajemen pergelaran; Buku XII Unit 1 memuat apresiasi, ragam musik Indonesia, dan kritik/ulasan musik — karena itu beberapa sub-materi merujuk ke Bab/Unit yang sama, dengan bagian yang berbeda.
 
-## 2. MASTER PROMPT 1: GENERATE TP (TUJUAN PEMBELAJARAN)
+## 3. KERANGKA TEORITIS: LOGIKA PEMILIHAN PRINSIP & PENGALAMAN BELAJAR
+*(Sesuai Modul 3.1 & Modul 3.2)*
+
+AI wajib menggunakan pedoman ilmiah di bawah ini untuk memilih dan membenarkan pencantuman **Prinsip Pembelajaran Mendalam** dan **Aspek Pengalaman Belajar** pada skenario Rencana Pelaksanaan Pembelajaran (RP PM).
+
+### A. TIGA PRINSIP PEMBELAJARAN MENDALAM (MODUL 3.1)
+
+| Prinsip | Deskripsi Operasional (Modul 3.1) | Karakteristik Kunci untuk Penulisan Aktivitas Pembelajaran | Indikator Pemilihan oleh AI |
+| :--- | :--- | :--- | :--- |
+| **Berkesadaran** *(Mindful)* | Pengalaman belajar ketika murid memiliki kesadaran penuh menjadi pembelajar aktif dan mampu meregulasi diri. Murid termotivasi secara intrinsik, memahami tujuan pembelajaran, dan sadar akan proses berfikirnya. | 1. Memprioritaskan kenyamanan emosional & fisik murid dalam belajar.<br>2. Melatih fokus, konsentrasi, dan perhatian mendalam.<br>3. Mendorong kesadaran metakognitif (menyadari proses berpikir sendiri).<br>4. Memberikan kebebasan murid menentukan pilihan belajar & alasannya.<br>5. Melibatkan murid menyusun strategi belajarnya sendiri.<br>6. Menumbuhkan rasa ingin tahu musikal (curiosity). | **Pilihlah prinsip ini ketika aktivitas kelas menuntut:**<br>- Eksplorasi bunyi mandiri, perumusan pertanyaan tentang unsur musik, atau penyusunan rencana latihan.<br>- Penilaian diri (*self-assessment*) atas permainan alat musik sendiri, metakognisi, atau pengisian jurnal refleksi kemajuan berpraktik musik.<br>- Mendengarkan sajian teman dengan asertif, memilih lagu/repertoar beserta alasannya, atau menyusun strategi latihan sendiri. |
+| **Bermakna** *(Meaningful)* | Pembelajaran terjadi ketika murid dapat menerapkan pengetahuannya secara kontekstual pada isu nyata. Lebih berorientasi pada retensi jangka panjang & pengaplikasian dibanding sekadar menguasai konten. | 1. Mengaitkan materi langsung dengan kehidupan sehari-hari murid.<br>2. Menghubungkan konsep musik dengan isu nyata lokal, nasional, atau global.<br>3. Menghubungkan konsep baru dengan pengetahuan awal murid.<br>4. Mendorong murid memahami peran dirinya di lingkungan masyarakat.<br>5. Melibatkan pendekatan multidisiplin atau kolaborasi dengan komunitas. | **Pilihlah prinsip ini ketika aktivitas kelas menuntut:**<br>- Menyajikan musik nusantara atau lagu daerah pada acara sekolah, mengiringi kegiatan masyarakat, atau memainkan ansambel untuk peringatan hari besar.<br>- Menjawab tantangan riil dunia musik (misal: berperan sebagai arranger lagu daerah, pengelola pementasan kelas, atau komponis lagu bertema sosial).<br>- Mengaitkan pesan lirik lagu dengan persoalan di masyarakat (persatuan bangsa, lingkungan, gotong royong). |
+| **Menggembirakan** *(Joyful)* | Proses pembelajaran yang melahirkan perasaan positif, keterikatan, dan antusiasme intrinsik murid melalui proses dinamis, interaktif, dan penemuan bermakna. | 1. Menyajikan tantangan belajar yang menantang namun dapat dicapai (*scaffolding*).<br>2. Menciptakan budaya belajar interaktif dan komunikasi dua arah.<br>3. Memberikan ruang kebebasan berekspresi secara kreatif (audio, visual, kinestetik).<br>4. Memfasilitasi kolaborasi kelompok yang menyenangkan.<br>5. Memicu momen penemuan jawaban secara mandiri (*AHA moment*). | **Pilihlah prinsip ini ketika aktivitas kelas menuntut:**<br>- Permainan tebak nada, tebak irama, atau tebak genre/era dari potongan lagu.<br>- Latihan ansambel dan paduan suara, penciptaan lagu sederhana, atau aransemen berkelompok.<br>- Pertunjukan kelas (mini konser), apresiasi karya teman secara interaktif, atau pembuatan produk kreatif (rekaman karya, poster pementasan). |
+
+---
+
+### B. TIGA PILAR PENGALAMAN BELAJAR MENDALAM (MODUL 3.2)
+
+| Pengalaman Belajar | Gradasi Taksonomi (Modul 3.2) | Karakteristik Aktivitas Murid (Modul 3.2) | Contoh Teks Perintah Guru di Kelas Seni Musik |
+| :--- | :--- | :--- | :--- |
+| **MEMAHAMI** | - **Taksonomi Bloom**: C1 (Mengingat), C2 (Memahami).<br>- **SOLO Taxonomy**: *Unistructural* & *Multistructural*. | 1. Mengaktifkan pengetahuan awal (*prior knowledge*) murid lewat potongan lagu atau sajian musik yang dikenal.<br>2. Menstimulasi proses berpikir melalui pertanyaan pemantik kontekstual.<br>3. Murid aktif mengkonstruksi pengetahuan musik dari berbagai sumber (rekaman, notasi, sajian langsung).<br>4. Murid mengorganisasikan informasi dasar tentang unsur musik secara mandiri. | - *"Dengarkan potongan lagu daerah ini. Apa yang kalian rasakan? Unsur musik apa yang paling menonjol di telinga kalian?"*<br>- *"Mari kita identifikasi nada-nada apa saja yang membentuk melodi lagu ini."* |
+| **MENGAPLIKASI** | - **Taksonomi Bloom**: C3 (Menerapkan), C4 (Menganalisis).<br>- **SOLO Taxonomy**: *Relational*. | 1. Menerapkan konsep musik ke dalam situasi bermusik baru atau nyata.<br>2. Melakukan praktik bermusik untuk memecahkan masalah / penyelidikan musikal (latihan alat musik, ansambel, aransemen).<br>3. Berpikir kritis mengolah pengamatan atas rekaman atau notasi menjadi pola hubungan antar unsur musik.<br>4. Berkolaborasi membangun karya musik orisinal (lagu, aransemen, sajian ansambel). | - *"Gunakan pola irama lagu ini untuk mengiringi lagu daerah kalian dengan alat musik ritmis yang tersedia!"*<br>- *"Rancanglah aransemen sederhana lagu ini untuk ansambel kelas kalian — siapa memegang melodi, siapa mengiringi?"* |
+| **MEREFLEKSI** | - **Taksonomi Bloom**: C5 (Mengevaluasi), C6 (Mencipta).<br>- **SOLO Taxonomy**: *Extended Abstract*. | 1. Mengevaluasi keefektifan sajian, karya, atau jalannya kerja kelompok (latihan, pertunjukan).<br>2. Mengembangkan kemampuan metakognisi (meregulasi dan menyadari cara berlatihnya).<br>3. Menghubungkan apa yang dipelajari dengan komitmen pribadi/sosial (etika dan estetika bermusik).<br>4. Menerima, merespons, dan menindaklanjuti umpan balik spesifik dari rekan sejawat. | - *"Berdasarkan komentar temanmu saat pertunjukan kelas, perbaikilah bagian aransemen yang masih kurang selaras!"*<br>- *"Tuliskan komitmen latihan mingguan kalian di jurnal kemajuan bermusik, lalu tempelkan di Sudut Musik Kelas!"* |
+
+---
+
+### C. DECISION LOGIC MATRIX: PENENTUAN KOMBINASI UNTUK AI
+AI harus mengikuti rumus pemetaan kombinasi ini berdasarkan sintaks pembelajaran (khususnya **Inquiry Learning** dan **Problem-Based Learning**):
+
+```
+┌──────────────────────────────────────────────┐
+│                  SINTAKS 1                   │
+│      Orientasi & Perumusan Masalah           │
+└──────────────────────┬───────────────────────┘
+                       ▼
+         [ MEMAHAMI ] & [ BERKESADARAN ]
+         - Memantik keingintahuan musikal
+           (mendengarkan potongan lagu daerah/modern,
+            tebak genre/era dari cuplikan lagu)
+         - Menghubungkan lagu autentik dengan
+           pengalaman bermusik murid
+         - Membangun fokus emosional awal
+
+┌──────────────────────────────────────────────┐
+│                  SINTAKS 2-4                 │
+│    Penyelidikan / Eksperimen / Olah Data     │
+└──────────────────────┬───────────────────────┘
+                       ▼
+     [ MENGAPLIKASI ] & [ BERMAKNA / GEMBIRA ]
+         - Latihan alat musik / ansambel / paduan suara
+         - Uji aransemen kolaboratif
+         - Menemukan pola melodi & irama (Aha! Moment)
+           saat mencipta lagu atau mengaransemen
+
+┌──────────────────────────────────────────────┐
+│                  SINTAKS 5-6                 │
+│      Evaluasi Solusi / Refleksi Diri         │
+└──────────────────────┬───────────────────────┘
+                       ▼
+     [ MEREFLEKSI ] & [ BERKESADARAN ]
+         - Evaluasi sajian / pertunjukan kelas
+           (apresiasi & kritik musik teman sejawat)
+         - Penilaian diri & Metakognisi
+           (jurnal kemajuan berpraktik musik)
+         - Menanamkan etika & estetika musik
+           serta komitmen bermusik sehari-hari
+```
+
+---
+
+## 4. MASTER PROMPT 1: GENERATE TP (TUJUAN PEMBELAJARAN)
 
 Aturan merumuskan TP Seni Musik (ikuti pola TP di `references/tp-cache.json`):
 
@@ -149,28 +218,31 @@ Aturan merumuskan TP Seni Musik (ikuti pola TP di `references/tp-cache.json`):
    - **TP2 — Mengaplikasi:** memainkan / menyajikan / menerapkan / mendokumentasikan — murid memakai konsep pada praktik bermusik.
    - **TP3 — Menganalisis/Merefleksi:** menganalisis / membandingkan / mengevaluasi / merefleksikan — murid menilai, membandingkan, dan merefleksikan hasil.
    - **TP4 — Aspek tambahan + penciptaan/penyajian:** aspek kedua sub-materi dan TP penutup berupa penciptaan karya atau penyajian di depan kelas.
+2. Pentahapan TP selaras dengan gradasi taksonomi Pengalaman Belajar (§3.B): TP 1 berorientasi pada tahap "Memahami" (C2–C4) melalui pengenalan dan penjelasan unsur musik; TP 2 s.d. TP terakhir berorientasi pada "Mengaplikasi" dan "Merefleksi" (C4–C6) melalui praktik bermusik nyata, penyajian, atau kreasi karya; TP terakhir menekankan refleksi dan aksi nyata (mis. merefleksikan hasil sajian dan merencanakan latihan lanjutan, atau mengaitkan karya musik dengan kehidupan sehari-hari).
 2. Format baku satu kalimat: `Murid [mampu] + kata kerja operasional + lingkup materi + melalui + keterampilan proses/konteks.` Panjang kisaran 14–25 kata. Semua TP diawali "Murid" dan **wajib mengandung kata "melalui"**.
 3. Kata kerja operasional (KKO) utamakan C4–C6 (menganalisis, mengevaluasi, menciptakan, merancang, mengaransemen) dengan fondasi C2–C3 di TP1; kata kerja baku elemen (lihat §1.3) harus muncul sesuai elemennya.
 4. Klausa "melalui ..." memakai proses bermusik, bukan proses sains: mendengarkan dan menirukan, analisis notasi, latihan alat musik, diskusi kelompok, presentasi, pengamatan penampilan, praktik bernyanyi, latihan ansambel, eksplorasi tangga nada, analisis contoh karya, kajian sumber, refleksi dan evaluasi diri, jurnal latihan, penyusunan rencana proyek, penampilan di depan kelas, musyawarah kelompok.
 5. TP tidak memisahkan aspek kognitif dan proses — keduanya menyatu dalam satu kalimat. TP harus sesuai CP elemennya dan kedalaman Buku Panduan Guru Seni Musik Kelas X–XII.
 6. Jangan menulis TP generik tanpa rujukan materi (nama unsur musik, nama genre/era, nama alat musik, nama komponis, nama bentuk sajian) bila CP atau buku menyebutkannya secara spesifik.
 
-## 3. MASTER PROMPT 2: BUAT RP PM (FULL LESSON PLAN GENERATION)
+## 5. MASTER PROMPT 2: BUAT RP PM (FULL LESSON PLAN GENERATION)
 
-### 3.1 Komponen administrasi & identitas modul
+### 5.1 Komponen administrasi & identitas modul
 
 Ikuti `references/layout-standard.md`: judul "RENCANA PEMBELAJARAN" saja (tanpa topik); tabel identitas 2 kolom TANPA warna (tanpa shading dan tanpa border terlihat) dengan 7 baris berurutan — Satuan Pendidikan: [nama sekolah — jawaban Langkah 0], Mata Pelajaran: Seni Musik, Kelas / Fase ("X / Fase E" atau "XI / Fase F" / "XII / Fase F"), Alokasi Waktu ("[n] Pertemuan ( [JP] JP @ 45 Menit )"), Topik, Sub-Materi Esensial, Rujukan Buku — kolom 1 label (bold), kolom 2 nilai; tanpa baris header; tabel identifikasi 3 kolom × 8 baris — baris 0 header Komponen | Sub-komponen | Uraian — (Dimensi Profil Lulusan; Desain Pembelajaran: Tujuan Pembelajaran, Praktik Pedagogis, Kemitraan Pembelajaran, Lingkungan Pembelajaran, Pemanfaatan Digital; Asesmen Pembelajaran: Detail Asesmen — Asesmen Awal, Formatif, Sumatif).
 
-### 3.2 Struktur utama skenario aktivitas pembelajaran
+### 5.2 Struktur utama skenario aktivitas pembelajaran
 
 - Tabel aktivitas per pertemuan memakai TEPAT 3 kolom: **Tahap | Durasi | Detail Kegiatan** (kolom Tahap di-merge vertikal per kelompok tahap). TIDAK ada kolom "Pengalaman Belajar".
 - Label pengalaman belajar (MEMAHAMI / MENGAPLIKASI / MEREFLEKSI) + prinsip (BERKESADARAN / BERMAKNA / MENGGEMBIRAKAN) ditulis bold-italic inline di awal tiap blok kegiatan, tepat di bawah baris sintaks model.
 - Setiap blok kegiatan: bullet Guru dan Murid yang detail, sertakan contoh dialog instruksi guru, akhiri dengan tag dimensi italic. Bullet memakai list Word asli dengan hanging indent — lihat layout-standard.md.
-- Prinsip Pemetaan Pengalaman (Modul 3.2, generik — sama seperti skill referensi): sintaks awal model → MEMAHAMI + BERKESADARAN; sintaks tengah → MENGAPLIKASI + BERMAKNA/MENGGEMBIRAKAN; sintaks akhir → MEREFLEKSI + BERKESADARAN.
+- Pemetaan prinsip & pengalaman belajar: ikuti Decision Logic Matrix di §3.C — label pada tiap blok kegiatan ditentukan oleh sintaks modelnya, bukan dipilih bebas.
+- Logika wajib (Modul 3.1 & 3.2): Pendahuluan / Orientasi → MEMAHAMI + BERKESADARAN; Penyelidikan / Eksperimen / latihan dan olah karya → MENGAPLIKASI + BERMAKNA & MENGGEMBIRAKAN; Penutup / Evaluasi / Refleksi → MEREFLEKSI + BERKESADARAN.
+- Penerapan prinsip dan pengalaman belajar mendalam harus dimasukkan secara logis, ilmiah, dan kontekstual mengikuti panduan logika pemetaan di Bagian 3.
 - Sintaks model yang tidak muat satu pertemuan ditulis eksplisit bersambung ke pertemuan berikutnya; bila sintaks belum tuntas, lanjutkan model yang sama. JANGAN buat bagian/tabel analisa tersendiri sebelum skenario.
 - Contoh konteks Seni Musik SMA untuk kegiatan: mendengarkan dan menirukan melodi lagu daerah dan lagu modern, eksplorasi unsur-unsur musik dengan alat musik ritmis dan melodis, analisis genre dan era musik dari contoh audio visual, latihan ansambel dan paduan suara, penciptaan lagu sederhana dan aransemen, pergelaran musik dan manajemen pementasan, apresiasi dan kritik musik, dokumentasi karya dalam jurnal dan portofolio.
 
-### 3.3 Lampiran instrumen evaluasi / asesmen utuh
+### 5.3 Lampiran instrumen evaluasi / asesmen utuh
 
 - **Asesmen Awal:** pertanyaan pemantik (mis. lagu yang sering didengar murid, pengalaman bermain alat musik, tebakan genre/era dari potongan lagu).
 - **Asesmen Formatif:** LKPD (identifikasi unsur musik, analisis genre/era, analisis karya), rubrik observasi (latihan ansambel, penyajian musik, diskusi), rubrik produk kreatif (rekaman karya, poster pementasan), jurnal refleksi mandiri (jurnal kemajuan berpraktik musik).
@@ -178,7 +250,7 @@ Ikuti `references/layout-standard.md`: judul "RENCANA PEMBELAJARAN" saja (tanpa 
 - Asumsi yang selalu dicantumkan: ketuntasan 75 dan komposisi nilai 40% produk + 60% tes HOTS (dapat disesuaikan).
 - **Pola asesmen terintegrasi:** formatif di penutup tiap pertemuan; sumatif sebagai segmen penutup pertemuan terakhir, BUKAN pertemuan tersendiri. Aturan kata terlarang: lihat `SKILL.md` bagian Operating Rules — kata itu tidak ditulis di file skill ini dengan sengaja.
 
-## 4. LOGIC SUGGESTION SYSTEM (generik)
+## 6. LOGIC SUGGESTION SYSTEM (generik)
 
 - Rekomendasi model per TP berdasarkan kata kerja (lihat `SKILL.md` langkah 5): menganalisis/menyelidiki → Inquiry; memecahkan masalah nyata → PBL; menghasilkan produk/karya → PjBL; menemukan konsep/rumus → Discovery; kerja kelompok/berbagi peran → Cooperative.
 - Saran profil per model: Inquiry → Penalaran Kritis + Kolaborasi; PBL → Penalaran Kritis + Komunikasi + Kewargaan; PjBL → Kreativitas + Kolaborasi + Kemandirian; Cooperative → Kolaborasi + Komunikasi.

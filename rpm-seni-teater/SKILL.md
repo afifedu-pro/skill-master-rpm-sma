@@ -50,7 +50,7 @@ Mode Instan membuat BANYAK RPM sekaligus untuk satu jenjang dan satu semester â€
 
 ## Output Contract
 - Setelah semua parameter lengkap, buat dokumen Word dengan **python-docx** (bukan alat artifact) â€” syarat daftar Word asli (list `w:numPr` + hanging indent) hanya terpenuhi bila dokumen dibangun dengan python-docx; alat artifact menghasilkan daftar berupa karakter literal, bukan list Word asli.
-- Isi dokumen mengikuti Master Prompt 2 di `references/rp-pm-generator-skills-seni-teater.md` Bagian 3 (struktur komponen administrasi, skenario per pertemuan, lampiran asesmen utuh). Tabel aktivitas memakai TEPAT 3 kolom sesuai `references/layout-standard.md` (Tahap | Durasi | Detail Kegiatan).
+- Isi dokumen mengikuti Master Prompt 2 di `references/rp-pm-generator-skills-seni-teater.md` Bagian 5 (struktur komponen administrasi, skenario per pertemuan, lampiran asesmen utuh). Tabel aktivitas memakai TEPAT 3 kolom sesuai `references/layout-standard.md` (Tahap | Durasi | Detail Kegiatan).
 - Layout WAJIB mengikuti `references/layout-standard.md`.
 - Sebelum penyerahan, jalankan skrip verifikasi layout `references/cek_layout.py` pada docx hasil build dan serahkan HANYA bila semua cek lolos (lihat `references/layout-standard.md` bagian Verifikasi).
 - **Di tabel aktivitas: butir Guru dan Murid memakai BULLET list, JANGAN number list** (penomoran menyambung antar kelompok dan antar pertemuan).

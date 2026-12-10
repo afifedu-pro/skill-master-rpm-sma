@@ -104,6 +104,66 @@ Catatan:
 - **Bab 4 Kelas X terbelah dua semester** (SPLTV Pengayaan Ganjil, pertidaksamaan Genap) — lihat `references/semester-map.json` `_tidak_pasti`.
 - **Bab gabungan.** Buku X Bab 2 memuat barisan/deret sekaligus bunga; Buku XI Bab 4 memuat seluruh materi lingkaran; Buku XI Bab 1 memuat diagram pencar, regresi, korelasi, dan asosiasi sekaligus — karena itu beberapa sub-materi merujuk ke bab yang sama, dengan bagian yang berbeda.
 
+### 1.7 KERANGKA TEORITIS: LOGIKA PEMILIHAN PRINSIP & PENGALAMAN BELAJAR (Modul 3.1 & 3.2)
+*(Sesuai Modul 3.1 & Modul 3.2)*
+
+AI wajib menggunakan pedoman ilmiah di bawah ini untuk memilih dan membenarkan pencantuman **Prinsip Pembelajaran Mendalam** dan **Aspek Pengalaman Belajar** pada skenario Rencana Pelaksanaan Pembelajaran (RP PM).
+
+#### A. TIGA PRINSIP PEMBELAJARAN MENDALAM (MODUL 3.1)
+
+| Prinsip | Deskripsi Operasional (Modul 3.1) | Karakteristik Kunci untuk Penulisan Aktivitas Pembelajaran | Indikator Pemilihan oleh AI |
+| :--- | :--- | :--- | :--- |
+| **Berkesadaran** *(Mindful)* | Pengalaman belajar ketika murid memiliki kesadaran penuh menjadi pembelajar aktif dan mampu meregulasi diri. Murid termotivasi secara intrinsik, memahami tujuan pembelajaran, dan sadar akan proses berfikirnya. | 1. Memprioritaskan kenyamanan emosional & fisik murid dalam belajar.<br>2. Melatih fokus, konsentrasi, dan perhatian mendalam.<br>3. Mendorong kesadaran metakognitif (menyadari proses berpikir sendiri).<br>4. Memberikan kebebasan murid menentukan pilihan belajar & alasannya.<br>5. Melibatkan murid menyusun strategi belajarnya sendiri.<br>6. Menumbuhkan rasa ingin tahu matematis (curiosity). | **Pilihlah prinsip ini ketika aktivitas kelas menuntut:**<br>- Eksplorasi mandiri pola bilangan, perumusan dugaan (konjektur) matematika, atau penyusunan strategi penyelesaian soal.<br>- Penilaian diri (*self-assessment*), metakognisi, atau pengisian jurnal refleksi pribadi.<br>- Kegiatan hening cipta, relaksasi emosi, atau mendengarkan penjelasan teman dengan asertif. |
+| **Bermakna** *(Meaningful)* | Pembelajaran terjadi ketika murid dapat menerapkan pengetahuannya secara kontekstual pada isu nyata. Lebih berorientasi pada retensi jangka panjang & pengaplikasian dibanding sekadar menguasai konten. | 1. Mengaitkan materi langsung dengan kehidupan sehari-hari murid.<br>2. Menghubungkan konsep matematika dengan isu nyata lokal, nasional, atau global.<br>3. Menghubungkan konsep baru dengan pengetahuan awal murid.<br>4. Mendorong murid memahami peran dirinya di lingkungan masyarakat.<br>5. Melibatkan pendekatan multidisiplin atau kolaborasi dengan komunitas. | **Pilihlah prinsip ini ketika aktivitas kelas menuntut:**<br>- Pemodelan soal cerita, literasi finansial (bunga, anuitas, pinjaman), atau penyelidikan data nyata (harga, jarak, suhu).<br>- Menjawab tantangan riil dunia profesional (misal: berperan sebagai analis data, perencana keuangan, atau surveyor yang mengukur tinggi bangunan dengan trigonometri). |
+| **Menggembirakan** *(Joyful)* | Proses pembelajaran yang melahirkan perasaan positif, keterikatan, dan antusiasme intrinsik murid melalui proses dinamis, interaktif, dan penemuan bermakna. | 1. Menyajikan tantangan belajar yang menantang namun dapat dicapai (*scaffolding*).<br>2. Menciptakan budaya belajar interaktif dan komunikasi dua arah.<br>3. Memberikan ruang kebebasan berekspresi secara kreatif (audio, visual, kinestetik).<br>4. Memfasilitasi kolaborasi kelompok yang menyenangkan.<br>5. Memicu momen penemuan jawaban secara mandiri (*AHA moment*). | **Pilihlah prinsip ini ketika aktivitas kelas menuntut:**<br>- Permainan matematika, teka-teki pola bilangan, atau simulasi interaktif.<br>- Pembuatan produk kreatif berkelompok (infografis data, poster literasi finansial, pameran kelas *Gallery Walk*).<br>- Diskusi interaktif menggunakan perangkat digital/aplikasi gamifikasi. |
+
+#### B. TIGA PILAR PENGALAMAN BELAJAR MENDALAM (MODUL 3.2)
+
+| Pengalaman Belajar | Gradasi Taksonomi (Modul 3.2) | Karakteristik Aktivitas Murid (Modul 3.2) | Contoh Teks Perintah Guru di Kelas Matematika |
+| :--- | :--- | :--- | :--- |
+| **MEMAHAMI** | - **Taksonomi Bloom**: C1 (Mengingat), C2 (Memahami).<br>- **SOLO Taxonomy**: *Unistructural* & *Multistructural*. | 1. Mengaktifkan pengetahuan awal (*prior knowledge*) murid lewat fenomena unik.<br>2. Menstimulasi proses berpikir melalui pertanyaan pemantik kontekstual.<br>3. Murid aktif mengkonstruksi pengetahuan matematis dari berbagai sumber.<br>4. Murid mengorganisasikan informasi matematis dasar secara mandiri. | - *"Amati tabel perkalian berulang ini. Pola apa yang kalian lihat? Mengapa 2³ × 2² sama dengan 2⁵?"*<br>- *"Mari kita identifikasi besaran-besaran apa saja yang memengaruhi besar angsuran pinjaman."* |
+| **MENGAPLIKASI** | - **Taksonomi Bloom**: C3 (Menerapkan), C4 (Menganalisis).<br>- **SOLO Taxonomy**: *Relational*. | 1. Menerapkan konsep matematika ke dalam situasi baru atau nyata.<br>2. Melakukan praktik pemecahan masalah / penyelidikan matematis.<br>3. Berpikir kritis mengolah data hasil penyelidikan (tabel/grafik) menjadi pola hubungan sebab-akibat.<br>4. Berkolaborasi membangun solusi inovatif berupa produk orisinal. | - *"Gunakan data harga dan diskon toko ini untuk memodelkan fungsi yang menghitung harga akhir yang harus dibayar!"*<br>- *"Rancanglah infografis yang membandingkan bunga tunggal dan bunga majemuk untuk tabungan kalian!"* |
+| **MEREFLEKSI** | - **Taksonomi Bloom**: C5 (Mengevaluasi), C6 (Mencipta).<br>- **SOLO Taxonomy**: *Extended Abstract*. | 1. Mengevaluasi keefektifan produk, solusi, atau jalannya proses kerja kelompok.<br>2. Mengembangkan kemampuan metakognisi (meregulasi dan menyadari cara belajarnya).<br>3. Menghubungkan apa yang dipelajari dengan komitmen moral pribadi/sosial.<br>4. Menerima, merespons, dan menindaklanjuti umpan balik spesifik dari rekan sejawat. | - *"Berdasarkan komentar temanmu saat Gallery Walk, perbaikilah kelemahan argumen matematis pada infografismu!"*<br>- *"Tuliskan komitmen kalian untuk selalu memeriksa kembali langkah penyelesaian soal sebelum menyerahkannya!"* |
+
+#### C. DECISION LOGIC MATRIX: PENENTUAN KOMBINASI UNTUK AI
+AI harus mengikuti rumus pemetaan kombinasi ini berdasarkan sintaks pembelajaran (khususnya **Inquiry Learning** dan **Problem-Based Learning**):
+
+```
+┌──────────────────────────────────────────────┐
+│                  SINTAKS 1                   │
+│      Orientasi & Perumusan Masalah           │
+└──────────────────────┬───────────────────────┘
+                       ▼
+         [ MEMAHAMI ] & [ BERKESADARAN ]
+         - Memantik keingintahuan alami
+           (tebakan pola, soal cerita sehari-hari)
+         - Menghubungkan isu autentik
+           (harga, pinjaman, data nyata)
+         - Membangun fokus emosional awal
+
+┌──────────────────────────────────────────────┐
+│                  SINTAKS 2-4                 │
+│    Penyelidikan / Eksperimen / Olah Data     │
+└──────────────────────┬───────────────────────┘
+                       ▼
+     [ MENGAPLIKASI ] & [ BERMAKNA / MENGGEMBIRAKAN ]
+         - Penyelidikan pola bilangan,
+           pemodelan soal cerita, pengukuran langsung
+         - Uji dugaan (konjektur) secara kolaboratif
+         - Menemukan pola matematika (Aha! Moment)
+
+┌──────────────────────────────────────────────┐
+│                  SINTAKS 5-6                 │
+│      Evaluasi Solusi / Refleksi Diri         │
+└──────────────────────┬───────────────────────┘
+                       ▼
+         [ MEREFLEKSI ] & [ BERKESADARAN ]
+         - Evaluasi proses penyelesaian soal
+         - Penilaian diri & Metakognisi
+         - Menanamkan nilai etika & komitmen
+           (kejujuran data, tanggung jawab finansial)
+```
+
 ## 2. MASTER PROMPT 1: GENERATE TP (TUJUAN PEMBELAJARAN)
 
 Aturan merumuskan TP Matematika (ikuti pola TP di `references/tp-cache.json`):
@@ -118,6 +178,7 @@ Aturan merumuskan TP Matematika (ikuti pola TP di `references/tp-cache.json`):
 4. Klausa "melalui ..." memakai proses matematika, bukan proses sains: eksplorasi pola, pengukuran, diskusi kelompok, latihan soal berjenjang, pemodelan masalah, presentasi solusi, analisis data, analisis grafik, analisis contoh, analisis kasus, analisis peta, analisis numerik dan grafik, pengamatan pola, pengamatan model, pengamatan tabel data, eksplorasi grafik, penyelidikan data, percobaan acak, penggambaran grafik, penggambaran koordinat, perhitungan koordinat, penalaran deduktif, latihan terbimbing, proyek pengumpulan data, proyek pembuatan model, pengumpulan data.
 5. TP tidak memisahkan aspek kognitif dan proses — keduanya menyatu dalam satu kalimat. TP harus sesuai CP elemennya dan kedalaman Buku Siswa Matematika Kelas X–XII.
 6. Jangan menulis TP generik tanpa rujukan materi (nama teorema, nama bangun, nama ukuran statistik, nama metode) bila CP menyebutkannya secara spesifik.
+7. Pentahapan TP mengikuti gradasi pengalaman belajar di §1.7B: TP 1 berorientasi "Memahami" (C2–C4) melalui eksplorasi dasar; TP 2 s.d. terakhir berorientasi "Mengaplikasi" dan "Merefleksi" (C4–C6) melalui pemecahan masalah kontekstual atau kreasi; TP terakhir menekankan refleksi dan aksi nyata (mis. mengevaluasi keputusan finansial, mengomunikasikan rekomendasi berbasis data, atau merumuskan komitmen tindak lanjut).
 
 ## 3. MASTER PROMPT 2: BUAT RP PM (FULL LESSON PLAN GENERATION)
 
@@ -130,7 +191,8 @@ Ikuti `references/layout-standard.md`: judul "RENCANA PEMBELAJARAN" saja (tanpa 
 - Tabel aktivitas per pertemuan memakai TEPAT 3 kolom: **Tahap | Durasi | Detail Kegiatan** (kolom Tahap di-merge vertikal per kelompok tahap). TIDAK ada kolom "Pengalaman Belajar".
 - Label pengalaman belajar (MEMAHAMI / MENGAPLIKASI / MEREFLEKSI) + prinsip (BERKESADARAN / BERMAKNA / MENGGEMBIRAKAN) ditulis bold-italic inline di awal tiap blok kegiatan, tepat di bawah baris sintaks model.
 - Setiap blok kegiatan: bullet Guru dan Murid yang detail, sertakan contoh dialog instruksi guru, akhiri dengan tag dimensi italic. Bullet memakai list Word asli dengan hanging indent — lihat layout-standard.md.
-- Prinsip Pemetaan Pengalaman (Modul 3.2, generik — sama seperti skill referensi): sintaks awal model → MEMAHAMI + BERKESADARAN; sintaks tengah → MENGAPLIKASI + BERMAKNA/MENGGEMBIRAKAN; sintaks akhir → MEREFLEKSI + BERKESADARAN.
+- Pemetaan prinsip dan pengalaman belajar mengikuti Kerangka Teoritis di §1.7 (khususnya Decision Logic Matrix §1.7C): label pada tiap blok kegiatan dipilih berdasarkan sintaks model yang sedang berjalan — bukan ditempel seragam pada semua blok.
+- Logika wajib pemetaan (Modul 3.1 & 3.2, lihat §1.7): Pendahuluan → MEMAHAMI + BERKESADARAN; Penyelidikan/Eksperimen → MENGAPLIKASI + BERMAKNA & MENGGEMBIRAKAN; Penutup/Refleksi → MEREFLEKSI + BERKESADARAN.
 - Sintaks model yang tidak muat satu pertemuan ditulis eksplisit bersambung ke pertemuan berikutnya; bila sintaks belum tuntas, lanjutkan model yang sama. JANGAN buat bagian/tabel analisa tersendiri sebelum skenario.
 - Contoh konteks Matematika SMA untuk kegiatan: eksplorasi sifat eksponen dan pola barisan, pemodelan soal cerita dan literasi finansial (bunga, anuitas, pinjaman), eksperimen pengukuran sudut elevasi dengan klinometer sederhana, analisis grafik fungsi (eksponen, kuadrat, transformasi), proyek survei dan pengumpulan data bivariat, analisis data nyata (harga, jarak, suhu) dan laporan statistik.
 
