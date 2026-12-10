@@ -1,0 +1,580 @@
+{
+  "PJOK-01": {
+    "buku": {
+      "Evaluasi strategi gerak untuk optimalisasi kinerja dalam situasi menantang": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab II — Menyempurnakan Keterampilan Taktis"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Keterampilan gerak dalam situasi kompleks": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 1 — Keterampilan Gerak"
+        ]
+      },
+      "Mendalami konsep gerak untuk optimalisasi performa gerak": {
+        "X": [
+          "Buku X Bab 2 — Mendalami Konsep Gerak"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Mengevaluasi dampak konsep gerak terhadap penguasaan gerak": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab III — Mengevaluasi Dampak Konsep Gerak"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Penerapan keterampilan gerak spesifik dalam berbagai situasi menantang": {
+        "X": [
+          "Buku X Bab 1 — Menyempurnakan Keterampilan Gerak"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Pengembangan strategi gerak untuk mendapatkan capaian gerak dalam kondisi menantang": {
+        "X": [
+          "Buku X Bab 3 — Keterampilan Taktis"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Pengoptimalan keterampilan gerak spesifik dalam situasi menantang": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab I — Pengoptimalan Keterampilan Gerak"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Strategi gerak adaptif dalam aktivitas jasmani": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 2 — Strategi Gerak Adaptif dalam Aktivitas Jasmani"
+        ]
+      }
+    },
+    "cp_target": "Murid menerapkan dan mengevaluasi keterampilan gerak spesifik serta strategi gerak dalam berbagai situasi gerak yang menantang untuk meningkatkan kinerja gerak.",
+    "nama": "Keterampilan Gerak",
+    "sub_materi": {
+      "Evaluasi strategi gerak untuk optimalisasi kinerja dalam situasi menantang": [
+        "Murid menyempurnakan pengambilan keputusan dalam permainan melalui pemahaman situasi, antisipasi gerakan lawan, dan penyesuaian strategi secara real-time.",
+        "Murid mengeksekusi keterampilan gerak secara tepat dalam situasi permainan melalui latihan pengambilan keputusan di bawah tekanan.",
+        "Murid mengevaluasi transfer keterampilan taktis ke permainan lain melalui analisis kesamaan situasi dan penyesuaian strategi yang diterapkan."
+      ],
+      "Keterampilan gerak dalam situasi kompleks": [
+        "Murid mengevaluasi keterampilan gerak dalam situasi kompleks melalui pengamatan kinerja gerak pada permainan dengan tekanan lawan dan ruang terbatas.",
+        "Murid menggunakan umpan balik untuk perbaikan keterampilan gerak melalui pengelolaan umpan balik dari guru, teman sebaya, dan rekaman video.",
+        "Murid merefleksikan keterampilan gerak berbasis video dan data observasi melalui analisis rekaman penampilan diri sendiri.",
+        "Murid merancang inovasi solusi gerak dalam situasi yang berubah-ubah melalui pemecahan masalah gerak yang menuntut adaptasi cepat."
+      ],
+      "Mendalami konsep gerak untuk optimalisasi performa gerak": [
+        "Murid menganalisis konsep gerak (tubuh, ruang, usaha, keterhubungan) dalam aktivitas jasmani melalui pengamatan dan identifikasi komponen gerak yang efektif.",
+        "Murid menerapkan prinsip permainan dan konsep gerak untuk meningkatkan efisiensi gerak melalui latihan yang dirancang berdasarkan kriteria gerak efektif.",
+        "Murid mengevaluasi performa gerak berdasarkan konsep gerak melalui perbandingan penampilan sebelum dan sesudah perbaikan teknik."
+      ],
+      "Mengevaluasi dampak konsep gerak terhadap penguasaan gerak": [
+        "Murid menerapkan konsep gerak dalam aktivitas jasmani melalui analisis hubungan antara konsep gerak dan kualitas penampilan gerak.",
+        "Murid mengevaluasi efektivitas konsep gerak yang diterapkan melalui pengamatan dan pengukuran peningkatan penguasaan gerak.",
+        "Murid menyempurnakan kemampuan gerak berdasarkan evaluasi konsep gerak melalui perancangan latihan perbaikan yang terukur."
+      ],
+      "Penerapan keterampilan gerak spesifik dalam berbagai situasi menantang": [
+        "Murid menerapkan keterampilan gerak spesifik cabang olahraga pilihan dalam berbagai situasi gerak yang menantang melalui latihan teknik yang disesuaikan dengan kondisi permainan.",
+        "Murid menganalisis kesesuaian keterampilan gerak yang dipilih dengan tuntutan situasi permainan melalui pengamatan dan pencatatan kinerja gerak teman sebaya.",
+        "Murid memodifikasi aktivitas dan permainan agar keterampilan gerak spesifik dapat dilatih secara bertahap melalui perancangan aturan dan ruang gerak yang disesuaikan.",
+        "Murid mengevaluasi hasil penerapan keterampilan gerak spesifik berdasarkan umpan balik melalui refleksi dan penyusunan rencana perbaikan diri."
+      ],
+      "Pengembangan strategi gerak untuk mendapatkan capaian gerak dalam kondisi menantang": [
+        "Murid memahami keterampilan taktis dalam permainan melalui identifikasi situasi permainan dan pilihan tindakan yang tersedia.",
+        "Murid mengembangkan kesadaran taktis dengan membaca situasi permainan melalui latihan permainan kecil yang menuntut keputusan cepat.",
+        "Murid memilih strategi yang sesuai dengan situasi permainan melalui analisis kekuatan dan kelemahan tim sendiri serta tim lawan.",
+        "Murid mengevaluasi efektivitas strategi gerak yang diterapkan melalui refleksi hasil permainan dan penyesuaian strategi pada permainan berikutnya."
+      ],
+      "Pengoptimalan keterampilan gerak spesifik dalam situasi menantang": [
+        "Murid mengobservasi penguasaan keterampilan gerak diri dan teman melalui penggunaan level keterampilan gerak (generic level of skill proficiency).",
+        "Murid menyusun jurnal refleksi latihan untuk mengoptimalkan keterampilan gerak melalui pencatatan target, proses latihan, dan hasil yang dicapai.",
+        "Murid menganalisis hasil evaluasi level keterampilan gerak dan umpan balik melalui pengolahan data observasi dan rekaman latihan.",
+        "Murid merancang rencana perbaikan keterampilan gerak jangka pendek dan jangka panjang melalui penentuan siklus pengoptimalan yang realistis."
+      ],
+      "Strategi gerak adaptif dalam aktivitas jasmani": [
+        "Murid menerapkan strategi lanjutan dalam permainan dinamis melalui perancangan strategi yang merespons perubahan situasi permainan.",
+        "Murid mengevaluasi strategi gerak berdasarkan hasil capaian melalui analisis data penampilan dan penyesuaian strategi berikutnya.",
+        "Murid mentransfer strategi gerak ke permainan atau konteks aktivitas baru melalui identifikasi kesamaan pola situasi gerak.",
+        "Murid merencanakan strategi untuk situasi nyata melalui penyusunan rencana taktis menghadapi pertandingan atau aktivitas yang sesungguhnya."
+      ]
+    },
+    "suggested_asesmen_formatif": [
+      "LKPD",
+      "Rubrik Observasi Kinerja Kelompok"
+    ],
+    "suggested_asesmen_sumatif": [
+      "Pilihan Ganda Kontekstual (HOTS)",
+      "Esai Studi Kasus (SOLO Taxonomy)"
+    ],
+    "suggested_profil": [
+      "Kemandirian",
+      "Penalaran Kritis",
+      "Kolaborasi",
+      "Kesehatan"
+    ]
+  },
+  "PJOK-02": {
+    "buku": {
+      "Evaluasi fair play dan refleksi pengaruh perilaku etis terhadap capaian aktivitas jasmani": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab IV — Fair Play dan Perilaku Etis"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Evaluasi strategi gerak dan taktik (bertahan, menyerang, melindungi area) dalam situasi yang lebih menantang": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab II — Menyempurnakan Keterampilan Taktis"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Evaluasi strategi pengambilan keputusan dalam kerja tim (kepemimpinan dan kolaborasi)": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab II — Menyempurnakan Keterampilan Taktis (§A Menyempurnakan Pengambilan Keputusan)"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Mengembangkan gaya kepemimpinan dan mengambil keputusan strategis dalam tim": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 3 — Mengevaluasi Strategi Pengambilan Keputusan dalam Aktivitas Jasmani (§A–B)"
+        ]
+      },
+      "Mengevaluasi sikap fair play dan kolaborasi efektif dalam aktivitas kelompok": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 3 — Mengevaluasi Strategi Pengambilan Keputusan dalam Aktivitas Jasmani (§C–D)"
+        ]
+      },
+      "Penerapan strategi pengambilan keputusan dalam kerja tim (kepemimpinan dan kolaborasi)": {
+        "X": [
+          "Buku X Bab 5 — Perilaku Etis dalam Olahraga (§C Pengambilan Keputusan dalam Kerja Tim)"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Peragaan fair play dan evaluasi pengaruh perilaku etis terhadap capaian aktivitas jasmani": {
+        "X": [
+          "Buku X Bab 5 — Perilaku Etis dalam Olahraga"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Refleksi transfer strategi gerak dan taktik dalam berbagai situasi berbeda": {
+        "X": [
+          "Buku X Bab 3 — Keterampilan Taktis"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "cp_target": "Murid merefleksikan dan mengevaluasi transfer strategi gerak dan taktik, memperagakan fair play dan mengevaluasi pengaruh perilaku etis terhadap capaian aktivitas jasmani, serta menerapkan dan mengevaluasi strategi pengambilan keputusan dalam kerja tim yang mempertunjukkan keterampilan kepemimpinan dan kolaborasi.",
+    "nama": "Pemahaman dan Keterampilan Personal, Sosial, dan Emosional",
+    "sub_materi": {
+      "Evaluasi fair play dan refleksi pengaruh perilaku etis terhadap capaian aktivitas jasmani": [
+        "Murid menganalisis dampak fair play terhadap perkembangan individu melalui refleksi pengalaman bermain yang sportif dan tidak sportif.",
+        "Murid mengevaluasi dampak fair play dan perilaku etis terhadap capaian aktivitas jasmani melalui kajian kasus pelanggaran aturan dalam olahraga.",
+        "Murid menganalisis manfaat jangka panjang dari fair play dan perilaku etis melalui penyusunan argumen tentang sportivitas dalam kehidupan bermasyarakat."
+      ],
+      "Evaluasi strategi gerak dan taktik (bertahan, menyerang, melindungi area) dalam situasi yang lebih menantang": [
+        "Murid mengevaluasi keterampilan taktis menyerang dalam situasi permainan yang menantang melalui analisis pola serangan dan hasilnya.",
+        "Murid mengevaluasi keterampilan taktis bertahan dan melindungi area melalui analisis posisi, jarak, dan kerja sama pertahanan tim.",
+        "Murid menyempurnakan pemahaman taktis melalui perbandingan strategi menyerang dan bertahan pada berbagai situasi permainan.",
+        "Murid merancang strategi taktis yang adaptif melalui penyusunan rencana menyerang dan bertahan berdasarkan analisis kekuatan lawan."
+      ],
+      "Evaluasi strategi pengambilan keputusan dalam kerja tim (kepemimpinan dan kolaborasi)": [
+        "Murid mengevaluasi strategi pengambilan keputusan dalam tim melalui analisis keputusan yang diambil dalam situasi permainan yang menekan.",
+        "Murid merefleksikan peran kepemimpinan dalam tim melalui penilaian diri tentang cara memimpin dan mengikuti keputusan taktis.",
+        "Murid merancang perbaikan strategi pengambilan keputusan tim melalui penyusunan kesepakatan peran dan komunikasi dalam tim."
+      ],
+      "Mengembangkan gaya kepemimpinan dan mengambil keputusan strategis dalam tim": [
+        "Murid mengembangkan gaya kepemimpinan dalam aktivitas jasmani melalui praktik memimpin tim pada situasi permainan yang berbeda.",
+        "Murid mengambil keputusan strategis dalam tim melalui analisis situasi, pertimbangan risiko, dan musyawarah yang cepat dan tepat.",
+        "Murid mengevaluasi efektivitas kepemimpinan dan keputusan strategis tim melalui refleksi hasil pertandingan dan umpan balik teman satu tim."
+      ],
+      "Mengevaluasi sikap fair play dan kolaborasi efektif dalam aktivitas kelompok": [
+        "Murid mengevaluasi sikap fair play dalam aktivitas jasmani melalui analisis perilaku sportif diri sendiri dan orang lain dalam pertandingan.",
+        "Murid merefleksikan pengaruh perilaku etis terhadap capaian aktivitas jasmani bagi individu dan kelompok melalui kajian kasus nyata.",
+        "Murid mempertunjukkan kolaborasi efektif dan komunikasi dalam aktivitas kelompok melalui pembagian peran, penyampaian gagasan, dan penyelesaian konflik secara santun."
+      ],
+      "Penerapan strategi pengambilan keputusan dalam kerja tim (kepemimpinan dan kolaborasi)": [
+        "Murid menerapkan strategi pengambilan keputusan dalam kerja tim melalui pembagian peran dan musyawarah dalam situasi permainan.",
+        "Murid mempertunjukkan keterampilan kepemimpinan dalam aktivitas jasmani melalui pengambilan inisiatif, pemberian arahan, dan pemberian dukungan kepada teman satu tim.",
+        "Murid mengevaluasi efektivitas kolaborasi dalam tim melalui refleksi proses kerja sama dan penyusunan perbaikan pembagian peran."
+      ],
+      "Peragaan fair play dan evaluasi pengaruh perilaku etis terhadap capaian aktivitas jasmani": [
+        "Murid memperagakan fair play dalam aktivitas jasmani melalui penerapan aturan permainan, penghargaan terhadap lawan, dan penerimaan hasil pertandingan secara sportif.",
+        "Murid menganalisis perilaku etis dalam masyarakat olahraga melalui identifikasi contoh perilaku sportif dan tidak sportif dalam pertandingan.",
+        "Murid mengevaluasi pengaruh perilaku etis terhadap capaian aktivitas jasmani bagi individu dan kelompok melalui refleksi kasus nyata di lingkungan olahraga.",
+        "Murid merancang cara mewujudkan partisipasi yang setara dalam olahraga melalui penyusunan aturan permainan yang inklusif bagi semua murid."
+      ],
+      "Refleksi transfer strategi gerak dan taktik dalam berbagai situasi berbeda": [
+        "Murid merefleksikan transfer strategi gerak yang telah dikuasai ke situasi gerak yang berbeda melalui perbandingan situasi permainan dan penyesuaian strategi.",
+        "Murid menganalisis kesesuaian taktik yang ditransfer dengan tuntutan situasi baru melalui diskusi kelompok dan studi kasus permainan.",
+        "Murid mengevaluasi keberhasilan transfer strategi gerak melalui refleksi hasil penerapan dan penyusunan rekomendasi perbaikan strategi."
+      ]
+    },
+    "suggested_asesmen_formatif": [
+      "Jurnal Refleksi Mandiri",
+      "Rubrik Observasi Kinerja Kelompok"
+    ],
+    "suggested_asesmen_sumatif": [
+      "Esai Studi Kasus (SOLO Taxonomy)",
+      "Pilihan Ganda Kontekstual (HOTS)"
+    ],
+    "suggested_profil": [
+      "Kolaborasi",
+      "Komunikasi",
+      "Penalaran Kritis",
+      "Kewargaan"
+    ]
+  },
+  "PJOK-03": {
+    "buku": {
+      "Evaluasi efektivitas strategi peningkatan kebugaran untuk kesehatan": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab V — Menjaga Kebugaran Jasmani Sehari-hari (§A–B)"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Merancang dan mengevaluasi strategi peningkatan kebugaran berdasarkan data": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 4 — Kebugaran Jasmani untuk Hari Ini dan Nanti (§B–C)"
+        ]
+      },
+      "Merancang strategi peningkatan aktivitas kebugaran untuk kesehatan": {
+        "X": [
+          "Buku X Bab 4 — Meningkatkan dan Menjaga Kebugaran Diri (§A–C)"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Partisipasi aktivitas kebugaran dan evaluasi dampak keteraturannya pada kesehatan": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 4 — Kebugaran Jasmani untuk Hari Ini dan Nanti"
+        ]
+      },
+      "Partisipasi dalam aktivitas kebugaran dan evaluasi dampak keteraturannya pada kesehatan": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab V — Menjaga Kebugaran Jasmani Sehari-hari"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Partisipasi dalam aktivitas kebugaran dan investigasi dampak keteraturannya pada kesehatan": {
+        "X": [
+          "Buku X Bab 4 — Meningkatkan dan Menjaga Kebugaran Diri (Bab 6 §D Gaya Hidup Sehat, Aktif, dan Berkelanjutan sebagai rujukan pendukung)"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "cp_target": "Murid berpartisipasi dalam aktivitas kebugaran, menginvestigasi dan mengevaluasi dampak partisipasi yang teratur terhadap kesehatan, serta merancang dan mengevaluasi strategi peningkatan aktivitas kebugaran untuk kesehatan.",
+    "nama": "Gaya Hidup Sehat dan Aktif secara Jasmani",
+    "sub_materi": {
+      "Evaluasi efektivitas strategi peningkatan kebugaran untuk kesehatan": [
+        "Murid menentukan dan mengevaluasi intensitas zona latihan melalui pengukuran denyut jantung dan penyesuaian beban latihan.",
+        "Murid menyesuaikan program latihan FITT berdasarkan hasil evaluasi kebugaran diri melalui analisis data perkembangan latihan.",
+        "Murid mengevaluasi efektivitas strategi peningkatan kebugaran melalui perbandingan target dan capaian kebugaran dalam jurnal latihan."
+      ],
+      "Merancang dan mengevaluasi strategi peningkatan kebugaran berdasarkan data": [
+        "Murid merancang latihan kebugaran berdasarkan data dan tujuan hidup melalui analisis data kebugaran diri dan penetapan target yang terukur.",
+        "Murid mengevaluasi efektivitas program latihan kebugaran melalui perbandingan capaian dengan target dan analisis faktor penghambat.",
+        "Murid menyesuaikan strategi peningkatan kebugaran berdasarkan hasil evaluasi melalui penyusunan program latihan lanjutan yang lebih tepat sasaran."
+      ],
+      "Merancang strategi peningkatan aktivitas kebugaran untuk kesehatan": [
+        "Murid merancang program latihan kebugaran jasmani dengan prinsip FITT melalui penetapan frekuensi, intensitas, waktu, dan jenis latihan yang sesuai kebutuhan diri.",
+        "Murid menentukan target zona latihan yang sesuai dengan tujuan kebugaran diri melalui analisis data denyut jantung dan tingkat kebugaran awal.",
+        "Murid mengevaluasi kesesuaian program latihan yang dirancang melalui pemantauan kemajuan dan penyesuaian program berdasarkan hasil yang dicapai."
+      ],
+      "Partisipasi aktivitas kebugaran dan evaluasi dampak keteraturannya pada kesehatan": [
+        "Murid berpartisipasi dalam aktivitas kebugaran untuk hari ini dan nanti melalui penyusunan rutinitas latihan yang berkelanjutan.",
+        "Murid mengevaluasi dampak latihan terhadap tubuh dan psikologis melalui analisis perubahan kebugaran, suasana hati, dan kualitas tidur.",
+        "Murid mengevaluasi kebugaran diri dengan teknologi melalui pemanfaatan aplikasi dan perangkat pelacak untuk memantau kemajuan latihan.",
+        "Murid membangun komitmen kebugaran jangka panjang melalui penyusunan rencana latihan yang realistis dan dapat dipertahankan."
+      ],
+      "Partisipasi dalam aktivitas kebugaran dan evaluasi dampak keteraturannya pada kesehatan": [
+        "Murid berpartisipasi dalam latihan kebugaran secara teratur melalui pelaksanaan program latihan di sekolah dan di luar sekolah.",
+        "Murid mengevaluasi jenis-jenis latihan kebugaran melalui analisis kesesuaian latihan dengan komponen kebugaran yang dilatih.",
+        "Murid meningkatkan partisipasi latihan kebugaran di luar ruangan dan bersama komunitas melalui perancangan kegiatan kebugaran yang dapat dilakukan bersama orang lain.",
+        "Murid mengevaluasi pemanfaatan teknologi pendukung kebugaran melalui analisis manfaat dan keterbatasan aplikasi serta perangkat pelacak kebugaran."
+      ],
+      "Partisipasi dalam aktivitas kebugaran dan investigasi dampak keteraturannya pada kesehatan": [
+        "Murid berpartisipasi dalam aktivitas kebugaran secara teratur melalui pelaksanaan program latihan yang direncanakan secara personal.",
+        "Murid menginvestigasi dampak partisipasi yang teratur terhadap kesehatan melalui pengukuran dan pencatatan perubahan kebugaran diri.",
+        "Murid menganalisis reaksi tubuh terhadap berbagai tingkat intensitas latihan melalui pemantauan denyut jantung dan zona latihan.",
+        "Murid mengevaluasi manfaat aktivitas kebugaran bagi kesehatan diri melalui refleksi data kebugaran dan penyusunan kesimpulan berbasis bukti."
+      ]
+    },
+    "suggested_asesmen_formatif": [
+      "Jurnal Refleksi Mandiri",
+      "LKPD"
+    ],
+    "suggested_asesmen_sumatif": [
+      "Pilihan Ganda Kontekstual (HOTS)",
+      "Esai Studi Kasus (SOLO Taxonomy)"
+    ],
+    "suggested_profil": [
+      "Kemandirian",
+      "Kesehatan",
+      "Penalaran Kritis"
+    ]
+  },
+  "PJOK-04": {
+    "buku": {
+      "Evaluasi pola makan sehat berdasarkan analisis kandungan gizi sesuai kebutuhan aktivitas jasmani": {
+        "X": [
+          "Buku X Bab 6 — Kesehatan Pribadi dan Sosial (§C Makanan Sehat dan Bergizi)"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Evaluasi risiko kesehatan akibat gaya hidup dan strategi pencegahan melalui aktivitas jasmani": {
+        "X": [
+          "Buku X Bab 6 — Kesehatan Pribadi dan Sosial (§A Mengevaluasi Resiko Kesehatan)"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Mengadvokasi gaya hidup aktif dan sehat melalui berbagai media": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 5 — Kesehatan dan Keselamatan dalam Aktivitas Jasmani (§A Sehat untuk Diri dan Orang Lain)"
+        ]
+      },
+      "Mengadvokasi gaya hidup aktif dan sehat melalui media dan teknologi": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab VI — Mengadvokasi Gaya Hidup Aktif dan Sehat"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Mengadvokasi pola makan sehat dan bergizi seimbang kepada orang lain": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 5 — Kesehatan dan Keselamatan dalam Aktivitas Jasmani (§A; Proyek 2: Rencana Aktivitas Fisik dan Pola Makan Seimbang)"
+        ]
+      },
+      "Mengadvokasi pola makan sehat dan bergizi seimbang sesuai kebutuhan aktivitas jasmani": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab VI — Mengadvokasi Gaya Hidup Aktif dan Sehat (Tujuan 3: merancang asupan makanan sehat dan bergizi seimbang)"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Praktik pertolongan pertama sesuai prosedur operasional standar (POS)": {
+        "X": [
+          "Buku X Bab 6 — Kesehatan Pribadi dan Sosial (§B Prinsip dan Prosedur Pertolongan Pertama)"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Praktik tindakan penyelamatan hidup sesuai prosedur operasional standar (POS)": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 5 — Kesehatan dan Keselamatan dalam Aktivitas Jasmani (§B–C)"
+        ]
+      }
+    },
+    "cp_target": "Murid mengevaluasi risiko kesehatan akibat gaya hidup dan pola makan sehat berdasarkan analisis kandungan gizi, mengadvokasi gaya hidup aktif dan sehat melalui berbagai media, serta mempraktikkan pertolongan pertama dan tindakan penyelamatan hidup sesuai prosedur operasional standar (POS).",
+    "nama": "Kesehatan dan Keselamatan",
+    "sub_materi": {
+      "Evaluasi pola makan sehat berdasarkan analisis kandungan gizi sesuai kebutuhan aktivitas jasmani": [
+        "Murid menganalisis kandungan gizi makanan sehari-hari melalui pencatatan asupan dan perbandingan dengan kebutuhan gizi aktivitas jasmani.",
+        "Murid mengevaluasi pola makan sehat berdasarkan analisis kandungan gizi melalui identifikasi kelebihan dan kekurangan asupan gizi diri.",
+        "Murid merancang pola makan sehat dan bergizi seimbang sesuai kebutuhan aktivitas jasmani melalui penyusunan menu harian yang realistis."
+      ],
+      "Evaluasi risiko kesehatan akibat gaya hidup dan strategi pencegahan melalui aktivitas jasmani": [
+        "Murid mengevaluasi risiko kesehatan akibat gaya hidup melalui analisis kebiasaan sehari-hari dan data kesehatan diri.",
+        "Murid merancang strategi pencegahan risiko kesehatan melalui aktivitas jasmani berdasarkan rekomendasi otoritas kesehatan.",
+        "Murid mempromosikan strategi pencegahan risiko kesehatan melalui pembuatan karya edukatif yang disebarluaskan dengan berbagai media."
+      ],
+      "Mengadvokasi gaya hidup aktif dan sehat melalui berbagai media": [
+        "Murid mengadvokasi gaya hidup aktif dan sehat melalui berbagai media dengan merancang kampanye yang mengajak orang lain untuk aktif bergerak.",
+        "Murid menganalisis kesiapan diri dalam mengajak orang lain hidup sehat melalui refleksi kemampuan komunikasi dan keteladanan diri.",
+        "Murid mengevaluasi efektivitas advokasi gaya hidup sehat melalui pengukuran respons audiens dan penyusunan perbaikan kampanye."
+      ],
+      "Mengadvokasi gaya hidup aktif dan sehat melalui media dan teknologi": [
+        "Murid memahami manfaat hidup aktif dan sehat melalui analisis pengaruh aktivitas jasmani terhadap kesehatan fisik dan mental.",
+        "Murid memanfaatkan media dan teknologi untuk merancang kampanye gaya hidup aktif dan sehat melalui pembuatan konten edukatif yang menarik.",
+        "Murid menjadi agen perubahan bagi masyarakat agar menerapkan gaya hidup aktif dan sehat melalui pelaksanaan kampanye dan pengukuran responsnya."
+      ],
+      "Mengadvokasi pola makan sehat dan bergizi seimbang kepada orang lain": [
+        "Murid merancang rencana aktivitas fisik dan pola makan seimbang untuk satu minggu melalui penyusunan proyek personal yang terukur.",
+        "Murid mengadvokasi pola makan sehat dan bergizi seimbang kepada orang lain sesuai kebutuhan aktivitas jasmaninya melalui kampanye dan pendampingan sederhana.",
+        "Murid mengevaluasi pelaksanaan rencana aktivitas fisik dan pola makan seimbang melalui pemantauan kemajuan dan penyesuaian rencana."
+      ],
+      "Mengadvokasi pola makan sehat dan bergizi seimbang sesuai kebutuhan aktivitas jasmani": [
+        "Murid merancang asupan makanan sehat dan bergizi seimbang sesuai kebutuhan aktivitas jasmani melalui penyusunan menu berdasarkan analisis gizi.",
+        "Murid mengadvokasi pola makan sehat kepada orang lain melalui pembuatan media kampanye yang menyampaikan pesan gizi seimbang.",
+        "Murid mengevaluasi dampak advokasi pola makan sehat melalui pengamatan perubahan kebiasaan makan diri sendiri dan orang di sekitarnya."
+      ],
+      "Praktik pertolongan pertama sesuai prosedur operasional standar (POS)": [
+        "Murid memahami prinsip dan prosedur pertolongan pertama melalui identifikasi langkah-langkah penanganan kedaruratan yang benar.",
+        "Murid mempraktikkan pertolongan pertama pada situasi yang mengancam kesehatan dan keselamatan melalui simulasi penanganan cedera ringan dan kedaruratan.",
+        "Murid mengevaluasi ketepatan tindakan pertolongan pertama yang dilakukan melalui refleksi simulasi dan umpan balik dari guru dan teman.",
+        "Murid merancang langkah penanganan kedaruratan di lingkungan sekolah melalui penyusunan prosedur pertolongan pertama untuk situasi yang mungkin terjadi."
+      ],
+      "Praktik tindakan penyelamatan hidup sesuai prosedur operasional standar (POS)": [
+        "Murid memahami prosedur penyelamatan hidup dan standar POS melalui identifikasi langkah-langkah penanganan kedaruratan yang mengancam nyawa.",
+        "Murid mempraktikkan tindakan penyelamatan hidup sesuai POS melalui simulasi penanganan darurat dalam aktivitas jasmani.",
+        "Murid mengevaluasi ketepatan tindakan penyelamatan hidup yang dilakukan melalui refleksi simulasi dan perbaikan prosedur berdasarkan umpan balik.",
+        "Murid membangun lingkungan aktivitas yang aman dan inklusif melalui identifikasi bahaya, penyusunan aturan keselamatan, dan penerapan prosedur darurat."
+      ]
+    },
+    "suggested_asesmen_formatif": [
+      "LKPD",
+      "Jurnal Refleksi Mandiri"
+    ],
+    "suggested_asesmen_sumatif": [
+      "Pilihan Ganda Kontekstual (HOTS)",
+      "Esai Studi Kasus (SOLO Taxonomy)"
+    ],
+    "suggested_profil": [
+      "Penalaran Kritis",
+      "Kemandirian",
+      "Kesehatan"
+    ]
+  }
+}

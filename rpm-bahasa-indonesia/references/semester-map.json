@@ -1,0 +1,101 @@
+{
+  "BIN-01": {
+    "Kaidah Kebahasaan Teks Laporan Hasil Observasi": "Ganjil",
+    "Makna Kata dan Informasi Faktual dalam Teks Laporan Hasil Observasi": "Ganjil",
+    "Membandingkan Informasi dalam Teks Laporan Hasil Observasi": "Ganjil",
+    "Menulis dan Mempresentasikan Teks Laporan Hasil Observasi": "Ganjil"
+  },
+  "BIN-02": {
+    "Kritik Sosial dan Kaidah Bahasa dalam Teks Anekdot": "Ganjil",
+    "Mengubah Teks Anekdot menjadi Komik dan Menampilkan Lawakan Tunggal": "Ganjil",
+    "Menulis Teks Eksposisi Hasil Penelitian Sederhana": "Ganjil",
+    "Menyimak dan Mengevaluasi Teks Anekdot": "Ganjil"
+  },
+  "BIN-03": {
+    "Karakterisasi, Plot, dan Nilai dalam Hikayat dan Cerpen": "Ganjil",
+    "Mempresentasikan Cerpen dengan Media yang Tepat": "Ganjil",
+    "Mengidentifikasi Ide dan Makna Kata dalam Teks Hikayat": "Ganjil",
+    "Menulis Cerpen Berdasarkan Nilai dalam Hikayat": "Ganjil"
+  },
+  "BIN-04": {
+    "Menilai Informasi dan Membandingkan Isi Teks Negosiasi": "Genap",
+    "Menulis dan Mempresentasikan Teks Negosiasi": "Genap",
+    "Menyimak Kritis Teks Negosiasi": "Genap",
+    "Unsur Kebahasaan Teks Negosiasi": "Genap"
+  },
+  "BIN-05": {
+    "Menafsirkan Ide Pokok dan Ide Penjelas dalam Teks Biografi": "Genap",
+    "Menginterpretasi Isi Teks Rekon dan Biografi": "Genap",
+    "Menulis dan Mempresentasikan Teks Biografi": "Genap",
+    "Tanda Baca, Kata Serapan, dan Unsur Kebahasaan Teks Biografi": "Genap"
+  },
+  "BIN-06": {
+    "Mengidentifikasi Diksi dalam Teks Puisi": "Genap",
+    "Menulis Resensi dan Menyajikan Puisi": "Genap",
+    "Pendapat Pro/Kontra dalam Teks Diskusi dan Efektivitas Puisi": "Genap",
+    "Tema dan Suasana dalam Teks Puisi": "Genap"
+  },
+  "BIN-07": {
+    "Memublikasikan Teks Berita di Media Sosial": "Ganjil",
+    "Mengevaluasi Isi dan Pesan Teks Berita Media Sosial": "Ganjil",
+    "Menulis Teks Berita": "Ganjil",
+    "Struktur dan Ciri Kebahasaan Teks Berita": "Ganjil"
+  },
+  "BIN-08": {
+    "Menganalisis Struktur dan Gaya Bahasa Puisi": "Ganjil",
+    "Menginterpretasi Makna dan Pesan Puisi": "Ganjil",
+    "Menulis dan Memublikasikan Puisi Reflektif": "Ganjil"
+  },
+  "BIN-09": {
+    "Mengevaluasi Gagasan dalam Teks Argumentasi": "Genap",
+    "Menulis Teks Argumentasi dan Opini": "Genap",
+    "Menulis Ulasan Kritis": "Genap",
+    "Struktur dan Ciri Kebahasaan Teks Argumentasi": "Genap"
+  },
+  "BIN-10": {
+    "Mengevaluasi Gagasan dalam Teks Naratif": "Genap",
+    "Menulis dan Mempresentasikan Teks Naratif Reflektif": "Genap",
+    "Struktur dan Ciri Kebahasaan Teks Naratif": "Genap"
+  },
+  "BIN-11": {
+    "Mengevaluasi Isi Rekaman Surat Resmi yang Disimak": "Ganjil",
+    "Mengevaluasi Pesan Tersurat dan Tersirat dari Surat Resmi": "Ganjil",
+    "Menulis, Membalas, dan Memublikasikan Surat Resmi": "Ganjil",
+    "Struktur dan Penggunaan Bahasa pada Surat Resmi": "Ganjil"
+  },
+  "BIN-12": {
+    "Memahami dan Melakukan Instruksi pada Teks Prosedur Kompleks": "Ganjil",
+    "Mendemonstrasikan dan Memproduksi Video Tutorial": "Ganjil",
+    "Mengungkapkan Kembali Informasi dari Teks Prosedur Kompleks": "Ganjil",
+    "Merefleksi Gagasan dan Pandangan dari Teks Prosedur": "Ganjil"
+  },
+  "BIN-13": {
+    "Memahami Cara Pandang Pengarang dalam Novel": "Genap",
+    "Mendiskusikan Pesan dalam Novel": "Genap",
+    "Menulis dan Menyajikan Novel": "Genap",
+    "Perwatakan Tokoh dan Pengembangan Alur dalam Novel": "Genap"
+  },
+  "BIN-14": {
+    "Memahami Informasi Teks Eksplanasi Kompleks secara Implisit": "Genap",
+    "Mempresentasikan dan Menulis Teks Eksplanasi Kompleks": "Genap",
+    "Mengevaluasi Gagasan dalam Teks Eksplanasi Kompleks": "Genap",
+    "Struktur, Gaya Bahasa, dan Akurasi Data Teks Eksplanasi Kompleks": "Genap"
+  },
+  "BIN-15": {
+    "Mempresentasikan dan Menulis Teks Esai": "Genap",
+    "Mengidentifikasi Fakta, Opini, dan Asumsi dalam Teks Esai": "Genap",
+    "Menyimak Pembacaan Teks Esai tentang Kearifan Lokal": "Genap",
+    "Merefleksi Gagasan dan Pandangan dari Teks Esai": "Genap"
+  },
+  "_catatan": "Pemetaan semester mengikuti urutan bab Buku Siswa: Kelas X Bab I–III Ganjil (BIN-01, BIN-02, BIN-03), Bab IV–VI Genap (BIN-04, BIN-05, BIN-06); Kelas XII Bab 1–2 Ganjil (BIN-11, BIN-12), Bab 3–5 Genap (BIN-13, BIN-14, BIN-15). Kelas XI (BIN-07, BIN-08 Ganjil; BIN-09, BIN-10 Genap) mengikuti urutan Pemetaan Materi Esensial Panduan Fase F (berita, puisi, lalu argumentasi/naratif dari contoh ATP Fase F). Tidak satu pun buku menyatakan pembagian semester secara eksplisit.",
+  "_tidak_pasti": [
+    "BIN-01 s.d. BIN-06 | seluruh sub-materi Kelas X | pembagian semester X (Bab I–III Ganjil / Bab IV–VI Genap) — prakata Buku Siswa X tidak menyatakan pembagian semester secara eksplisit; pemetaan mengikuti urutan bab; konfirmasi ke ATP sekolah",
+    "BIN-11 s.d. BIN-15 | seluruh sub-materi Kelas XII | pembagian semester XII (Bab 1–2 Ganjil / Bab 3–5 Genap) — prakata Buku Siswa XII tidak menyatakan pembagian semester secara eksplisit; pemetaan mengikuti urutan bab; konfirmasi ke ATP sekolah",
+    "BIN-07 s.d. BIN-10 | seluruh sub-materi Kelas XI | TIDAK ADA Buku Siswa Kelas XI (tidak ada di katalog SIBI; dicek ulang 10 Des 2026 di seluruh 1.669 entri katalog) — seluruh materi XI dari CP + Panduan; pembagian semester XI (BIN-07, BIN-08 Ganjil; BIN-09, BIN-10 Genap) hanya asumsi mengikuti urutan Pemetaan Fase F; konfirmasi ke ATP sekolah",
+    "BIN-07 | Teks Berita | kelas XI ditetapkan dari contoh perencanaan Pembelajaran Mendalam Panduan (hlm. 129, 'Fase F/Kelas XI — Menulis Takarir: Mengupas Isu dan Menumbuhkan Empati', 7 Pertemuan x 2 JP, teks berita media sosial) dan Pemetaan Materi Esensial Fase F butir a",
+    "BIN-08 | Puisi | kelas XI ditetapkan dari Pemetaan Materi Esensial Fase F butir b (setelah berita) dan eliminasi: Buku XII tidak memuat puisi dan Buku X Bab VI sudah mengajarkan puisi di Fase E; bila ATP sekolah menempatkan puisi Fase F di Kelas XII, pindahkan sub-materi ini ke XII",
+    "BIN-09 | Teks Argumentasi, Opini, dan Ulasan Kritis | kelas XI ditetapkan dari contoh ATP Fase F Panduan (butir 2, 4, 5 pada daftar Kelas XI): 'teks argumentatif', 'ulasan kritis', 'opini'; bila ATP sekolah menempatkannya di XII, pindahkan",
+    "BIN-10 | Teks Naratif | kelas XI ditetapkan dari contoh ATP Fase F Panduan (butir 5 pada daftar Kelas XI): 'teks naratif'; cakupan dibatasi teks naratif reflektif dari pengalaman pribadi agar tidak beririsan dengan cerpen (BIN-03, Kelas X) dan novel (BIN-13, Kelas XII); bila ATP sekolah tidak memakai materi ini, lewati",
+    "BIN-02 | Menulis Teks Eksposisi Hasil Penelitian Sederhana | teks eksposisi hanya satu bagian (§E) dalam Bab II Buku X — tidak ada materi eksposisi tersendiri di Pemetaan Fase E; sub-materi ini tetap dipakai karena Bab II mengajarkannya sebagai bahan kritik sosial"
+  ]
+}

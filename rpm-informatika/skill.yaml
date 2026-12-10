@@ -1,0 +1,8 @@
+name: sma_rpm_generator_informatika
+title: RPM Generator Informatika SMA (Fase E/F)
+description: Panduan pembuatan Rencana Pembelajaran Mendalam (RPM) Informatika SMA Fase E (Kelas X) dan Fase F (Kelas XI-XII) lewat chat, mengikuti pola skill RPM yang sudah ada — 13 materi (Pemetaan Materi Esensial Panduan Informatika), 55 sub-materi esensial, 171 TP (3–4 TP per sub-materi).
+category: Work and knowledge
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false

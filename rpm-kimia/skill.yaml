@@ -1,0 +1,8 @@
+name: local_rpm_generator_kimia_sma
+title: Local RPM Generator Kimia SMA
+description: Panduan pembuatan Rencana Pembelajaran Mendalam (RPM) Kimia SMA Fase F (Kelas XI–XII) lewat chat, mengikuti pola skill RPM yang sudah ada — 8 materi CP Fase F, 27 sub-materi esensial, 95 TP (3–5 TP per sub-materi).
+category: Work and knowledge
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false

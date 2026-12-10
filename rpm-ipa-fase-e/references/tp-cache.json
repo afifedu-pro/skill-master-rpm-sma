@@ -1,0 +1,468 @@
+{
+  "IPA-01": {
+    "buku": {
+      "Peranan dan Pelestarian Keanekaragaman Hayati": {
+        "X": [
+          "Buku X Bab 6 — Keanekaragaman Makhluk Hidup, Interaksi dan Peranannya di Alam (§A Keanekaragaman Hayati)"
+        ]
+      },
+      "Sistem Pengklasifikasian dan Sistem Takson": {
+        "X": [
+          "Buku X Bab 6 — Keanekaragaman Makhluk Hidup, Interaksi dan Peranannya di Alam (§B Klasifikasi Makhluk Hidup)"
+        ]
+      }
+    },
+    "cp_target": "Murid menerapkan prinsip klasifikasi dan strategi pelestarian keanekaragaman hayati.",
+    "nama": "Keanekaragaman Hayati",
+    "sub_materi": {
+      "Peranan dan Pelestarian Keanekaragaman Hayati": [
+        "Murid menganalisis peranan keanekaragaman hayati bagi keseimbangan ekologis dan kehidupan manusia melalui kajian kasus pertanian multikultur dan jasa ekosistem.",
+        "Murid merancang strategi pelestarian spesies yang terancam punah di wilayahnya melalui projek pengumpulan data populasi dan wawancara dengan masyarakat.",
+        "Murid mengomunikasikan aksi pelestarian keanekaragaman hayati melalui penyajian grafik populasi dan kampanye pelestarian di lingkungan sekolah."
+      ],
+      "Sistem Pengklasifikasian dan Sistem Takson": [
+        "Murid mengidentifikasi sistem pengklasifikasian makhluk hidup berdasarkan persamaan dan perbedaan ciri melalui pengamatan langsung keanekaragaman hayati di lingkungan sekitar.",
+        "Murid menentukan tingkatan takson suatu spesies melalui penelusuran ciri morfologi dan pengelompokan hierarkis dalam kerja kelompok.",
+        "Murid mengevaluasi ketepatan pengklasifikasian makhluk hidup melalui perbandingan sistem takson hasil observasi dengan rujukan ilmiah."
+      ]
+    }
+  },
+  "IPA-02": {
+    "buku": {
+      "Karakteristik Virus": {
+        "X": [
+          "Buku X Bab 2 — Virus dan Peranannya (§A Apakah Itu Virus?)"
+        ]
+      },
+      "Pencegahan Penyebaran Virus": {
+        "X": [
+          "Buku X Bab 2 — Virus dan Peranannya (§D Cara Mencegah Penyebaran Virus)"
+        ]
+      },
+      "Peranan Virus dalam Kehidupan": {
+        "X": [
+          "Buku X Bab 2 — Virus dan Peranannya (§C Peranan Virus)"
+        ]
+      },
+      "Reproduksi Virus": {
+        "X": [
+          "Buku X Bab 2 — Virus dan Peranannya (§B Bagaimana Virus Bereproduksi?)"
+        ]
+      }
+    },
+    "cp_target": "Murid mendeskripsikan peranan virus dalam kehidupan.",
+    "nama": "Virus",
+    "sub_materi": {
+      "Karakteristik Virus": [
+        "Murid mengidentifikasi karakteristik virus sebagai agen infeksius melalui pengamatan gambar dan simulasi struktur virus.",
+        "Murid membedakan virus dari sel hidup berdasarkan struktur dan cara hidupnya melalui analisis perbandingan dengan bakteri dan sel tubuh.",
+        "Murid menjelaskan struktur tubuh virus dan fungsinya melalui pembuatan model tiga dimensi virus."
+      ],
+      "Pencegahan Penyebaran Virus": [
+        "Murid merumuskan cara pencegahan penyebaran virus berdasarkan karakteristik virus penyebabnya melalui penyelidikan dan diskusi kelompok.",
+        "Murid merancang poster kampanye pencegahan penyakit virus melalui pembuatan media kampanye untuk masyarakat sekitar sekolah.",
+        "Murid mengevaluasi efektivitas perilaku hidup bersih dan sehat dalam mencegah penyebaran virus melalui simulasi dan refleksi kebiasaan sehari-hari."
+      ],
+      "Peranan Virus dalam Kehidupan": [
+        "Murid mendeskripsikan peranan virus yang merugikan manusia, hewan, dan tumbuhan melalui penelusuran informasi penyakit yang disebabkan virus.",
+        "Murid menganalisis peranan virus yang menguntungkan, misalnya dalam pembuatan vaksin, melalui kajian literatur dan diskusi kelompok.",
+        "Murid mengevaluasi dampak pandemi virus terhadap perilaku dan kehidupan masyarakat melalui studi kasus pandemi Covid-19."
+      ],
+      "Reproduksi Virus": [
+        "Murid mendeskripsikan tahapan reproduksi virus (siklus litik dan lisogenik) melalui penelusuran animasi dan diskusi kelompok.",
+        "Murid menganalisis hubungan cara reproduksi virus dengan kecepatan penyebarannya melalui kajian kasus wabah penyakit virus.",
+        "Murid memprediksi dampak mutasi virus terhadap efektivitas vaksin melalui analisis data dan presentasi argumentasi ilmiah."
+      ]
+    }
+  },
+  "IPA-03": {
+    "buku": {
+      "Karakteristik Bakteri": {
+        "X": [
+          "Buku X Bab 6 — Keanekaragaman Makhluk Hidup, Interaksi dan Peranannya di Alam (§C Bakteri)"
+        ]
+      },
+      "Peranan Bakteri dalam Kehidupan": {
+        "X": [
+          "Buku X Bab 6 — Keanekaragaman Makhluk Hidup, Interaksi dan Peranannya di Alam (§C Bakteri)"
+        ]
+      }
+    },
+    "cp_target": "Murid mendeskripsikan peranan bakteri dalam kehidupan.",
+    "nama": "Bakteri",
+    "sub_materi": {
+      "Karakteristik Bakteri": [
+        "Murid mengidentifikasi karakteristik bakteri berdasarkan bentuk dan strukturnya melalui pengamatan mikroskopis atau tayangan gambar dan video.",
+        "Murid membedakan kelompok bakteri berdasarkan ciri dan habitatnya melalui pengamatan koloni bakteri pada media agar.",
+        "Murid menjelaskan struktur sel bakteri dan fungsinya melalui pembuatan skema dan presentasi kelompok."
+      ],
+      "Peranan Bakteri dalam Kehidupan": [
+        "Murid mendeskripsikan peranan bakteri yang menguntungkan dalam pembuatan makanan melalui projek pembuatan nata de coco atau yogurt.",
+        "Murid menganalisis peranan bakteri yang merugikan kesehatan manusia melalui wawancara dengan tenaga kesehatan dan penelusuran informasi penyakit.",
+        "Murid mengevaluasi penggunaan antibiotik yang bijak untuk mencegah resistensi bakteri melalui analisis kasus dan pembuatan infografis."
+      ]
+    }
+  },
+  "IPA-04": {
+    "buku": {
+      "Karakteristik Jamur": {
+        "X": [
+          "Buku X Bab 6 — Keanekaragaman Makhluk Hidup, Interaksi dan Peranannya di Alam (§D Fungi)"
+        ]
+      },
+      "Peranan Jamur dalam Kehidupan": {
+        "X": [
+          "Buku X Bab 6 — Keanekaragaman Makhluk Hidup, Interaksi dan Peranannya di Alam (§D Fungi)"
+        ]
+      }
+    },
+    "cp_target": "Murid mendeskripsikan karakteristik dan peranan jamur dalam kehidupan.",
+    "nama": "Jamur",
+    "sub_materi": {
+      "Karakteristik Jamur": [
+        "Murid mengidentifikasi karakteristik jamur berdasarkan bentuk, warna, dan struktur tubuhnya melalui pengamatan jamur di lingkungan sekitar dengan lup atau mikroskop.",
+        "Murid mengklasifikasikan jamur berdasarkan ciri dan cara hidupnya melalui pengamatan dan perbandingan dengan rujukan ilmiah.",
+        "Murid menjelaskan struktur tubuh jamur dan cara perkembangbiakannya melalui pembuatan skema dan diskusi kelompok."
+      ],
+      "Peranan Jamur dalam Kehidupan": [
+        "Murid mendeskripsikan peranan jamur yang menguntungkan dalam pembuatan makanan dan minuman melalui projek pembuatan tapai atau tempe.",
+        "Murid menganalisis peranan jamur yang merugikan, misalnya penyebab penyakit kulit dan pembusukan makanan, melalui pengamatan dan penelusuran informasi.",
+        "Murid merancang penyelidikan faktor yang memengaruhi pertumbuhan jamur melalui eksperimen dengan manipulasi variabel dan penyajian data."
+      ]
+    }
+  },
+  "IPA-05": {
+    "buku": {
+      "Aliran Energi, Daur Materi, dan Piramida Ekologi": {
+        "X": [
+          "Buku X Bab 6 — Keanekaragaman Makhluk Hidup, Interaksi dan Peranannya di Alam (§E Makhluk Hidup dalam Ekosistem; piramida ekologi tidak ada bagian khusus di buku — dari CP/Panduan)"
+        ]
+      },
+      "Interaksi Antar Komponen dan Pengaruhnya terhadap Keseimbangan Ekosistem": {
+        "X": [
+          "Buku X Bab 6 — Keanekaragaman Makhluk Hidup, Interaksi dan Peranannya di Alam (§E Makhluk Hidup dalam Ekosistem)"
+        ]
+      }
+    },
+    "cp_target": "Murid menganalisis interaksi antar komponen ekosistem dan pengaruhnya terhadap keseimbangan ekosistem.",
+    "nama": "Ekosistem",
+    "sub_materi": {
+      "Aliran Energi, Daur Materi, dan Piramida Ekologi": [
+        "Murid mendeskripsikan aliran energi melalui rantai dan jaring-jaring makanan dalam suatu ekosistem melalui pembuatan model rantai makanan.",
+        "Murid menganalisis daur materi dalam ekosistem dan kaitannya dengan keseimbangan lingkungan melalui simulasi dan diskusi kelompok.",
+        "Murid mengevaluasi struktur piramida ekologi berdasarkan data populasi produsen dan konsumen melalui pengolahan data dan penyajian grafik."
+      ],
+      "Interaksi Antar Komponen dan Pengaruhnya terhadap Keseimbangan Ekosistem": [
+        "Murid mengidentifikasi komponen biotik dan abiotik serta interaksinya dalam suatu ekosistem melalui observasi ekosistem di lingkungan sekitar sekolah.",
+        "Murid menganalisis pengaruh ketidakseimbangan ekosistem, misalnya pencemaran sungai, terhadap kelangsungan hidup makhluk hidup melalui projek perbandingan dua wilayah.",
+        "Murid merancang solusi atas masalah ketidakseimbangan ekosistem di lingkungan sekitar melalui pembuatan vlog analisis penyebab dan solusi."
+      ]
+    }
+  },
+  "IPA-06": {
+    "buku": {
+      "Konfigurasi Elektron dan Elektron Valensi": {
+        "X": [
+          "Buku X Bab 3 — Struktur Atom: Fakta di Balik Materi (§E Konfigurasi Elektron, Kulit Atom, dan Elektron Valensi)"
+        ]
+      },
+      "Partikel Subatom dan Lambang Atom": {
+        "X": [
+          "Buku X Bab 3 — Struktur Atom: Fakta di Balik Materi (§C Partikel Subatom dan Sifatnya; §D Lambang Atom, Ion, dan Isotop)"
+        ]
+      },
+      "Perkembangan Model Atom": {
+        "X": [
+          "Buku X Bab 3 — Struktur Atom: Fakta di Balik Materi (§A Konsep Atom Zaman Yunani; §B Rekonseptualisasi Atom oleh John Dalton)"
+        ]
+      },
+      "Sistem Periodik Unsur, Sifat Keperiodikan, dan Tata Nama Senyawa": {
+        "X": [
+          "Buku X Bab 3 — Struktur Atom: Fakta di Balik Materi (§F Sistem Periodik Unsur Modern; §G Sifat Keperiodikan Unsur; tata nama senyawa tidak ada bagian khusus di buku — dari CP/Panduan)"
+        ]
+      }
+    },
+    "cp_target": "Murid menganalisis partikel penyusun materi.",
+    "nama": "Partikel Penyusun Materi",
+    "sub_materi": {
+      "Konfigurasi Elektron dan Elektron Valensi": [
+        "Murid menentukan konfigurasi elektron dan elektron valensi suatu unsur melalui penulisan konfigurasi berdasarkan kulit atom.",
+        "Murid menganalisis hubungan elektron valensi dengan kecenderungan unsur membentuk ikatan melalui diskusi dan pemodelan digital.",
+        "Murid memprediksi sifat kimia unsur berdasarkan konfigurasi elektronnya melalui analisis pola dan presentasi kelompok."
+      ],
+      "Partikel Subatom dan Lambang Atom": [
+        "Murid mengidentifikasi partikel dasar atom (proton, neutron, elektron) dan peranannya dalam menentukan sifat atom melalui pemodelan struktur atom.",
+        "Murid menentukan nomor atom, nomor massa, dan isotop suatu unsur melalui perhitungan dan analisis lambang atom.",
+        "Murid membedakan atom, molekul, dan ion berdasarkan cara terbentuknya melalui analisis contoh senyawa dalam kehidupan sehari-hari."
+      ],
+      "Perkembangan Model Atom": [
+        "Murid mendeskripsikan perkembangan model atom dari Demokritus, Dalton, Thomson, dan Rutherford melalui penelusuran sejarah dan diskusi kelompok.",
+        "Murid membandingkan kelebihan dan kelemahan tiap model atom berdasarkan bukti eksperimen melalui analisis data historis.",
+        "Murid mengevaluasi kontribusi penemuan elektron dan inti atom terhadap pemahaman struktur materi melalui presentasi argumentasi ilmiah."
+      ],
+      "Sistem Periodik Unsur, Sifat Keperiodikan, dan Tata Nama Senyawa": [
+        "Murid menganalisis keteraturan unsur dalam sistem periodik unsur berdasarkan golongan dan periode melalui pengamatan tabel periodik.",
+        "Murid membandingkan sifat keperiodikan unsur (jari-jari atom, energi ionisasi) dalam satu golongan dan periode melalui analisis data tabel periodik.",
+        "Murid memberi nama senyawa anorganik dan organik sederhana berdasarkan aturan tata nama senyawa melalui latihan penamaan dan studi kasus."
+      ]
+    }
+  },
+  "IPA-07": {
+    "buku": {
+      "Ciri dan Jenis Reaksi Kimia": {
+        "X": [
+          "Buku X Bab 4 — Hukum Dasar Kimia di Sekitar Kita (§A Ciri-ciri, Jenis, dan Cara Menuliskan Reaksi Kimia)"
+        ]
+      },
+      "Hukum Dasar Kimia": {
+        "X": [
+          "Buku X Bab 4 — Hukum Dasar Kimia di Sekitar Kita (§B Empat Hukum Dasar Kimia; §C Hukum Dasar Kimia untuk Menyelesaikan Kasus dalam Kehidupan Sehari-Hari)"
+        ]
+      },
+      "Konsep Mol dan Perhitungan Stoikiometri": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Penyetaraan Persamaan Reaksi dan Pereaksi Pembatas": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "cp_target": "Murid menerapkan konsep stoikiometri dalam berbagai aspek kuantitatif reaksi kimia.",
+    "nama": "Stoikiometri",
+    "sub_materi": {
+      "Ciri dan Jenis Reaksi Kimia": [
+        "Murid mengidentifikasi ciri-ciri terjadinya reaksi kimia melalui pengamatan perubahan warna, suhu, gas, dan endapan dalam percobaan.",
+        "Murid mengklasifikasikan jenis reaksi kimia (sintesis, penguraian, penggantian) berdasarkan persamaan reaksi melalui analisis contoh reaksi.",
+        "Murid menuliskan persamaan reaksi kimia dari peristiwa sehari-hari melalui latihan dan diskusi kelompok."
+      ],
+      "Hukum Dasar Kimia": [
+        "Murid menganalisis hukum kekekalan massa (Lavoisier) melalui percobaan reaksi dalam sistem tertutup dan pengolahan data.",
+        "Murid menerapkan hukum perbandingan tetap (Proust) dan hukum perbandingan berganda (Dalton) untuk menentukan komposisi senyawa melalui perhitungan.",
+        "Murid menerapkan hukum perbandingan volume (Gay-Lussac) dan hipotesis Avogadro untuk menentukan volume gas dalam reaksi melalui pemecahan masalah kontekstual."
+      ],
+      "Konsep Mol dan Perhitungan Stoikiometri": [
+        "Murid menjelaskan konsep mol sebagai satuan jumlah zat dan hubungannya dengan massa molar melalui diskusi dan pemodelan.",
+        "Murid menghitung jumlah mol, massa, dan jumlah partikel zat dalam reaksi kimia melalui perhitungan stoikiometri.",
+        "Murid memecahkan masalah kuantitatif reaksi kimia (massa pereaksi dan hasil reaksi) melalui penerapan konsep mol dalam studi kasus industri dan farmasi."
+      ],
+      "Penyetaraan Persamaan Reaksi dan Pereaksi Pembatas": [
+        "Murid menyetarakan persamaan reaksi kimia berdasarkan hukum kekekalan massa melalui latihan penyetaraan bertahap.",
+        "Murid menentukan pereaksi pembatas dalam suatu reaksi kimia melalui perhitungan mol pereaksi dan hasil reaksi.",
+        "Murid mengevaluasi efisiensi reaksi berdasarkan persen hasil melalui perhitungan dan analisis kasus produksi bahan kimia."
+      ]
+    }
+  },
+  "IPA-08": {
+    "buku": {
+      "Alat Ukur dan Penggunaannya": {
+        "X": [
+          "Buku X Bab 1 — Sistem Pengukuran dalam Kerja Ilmiah (§A Macam-Macam Alat Ukur)"
+        ]
+      },
+      "Aturan Angka Penting": {
+        "X": [
+          "Buku X Bab 1 — Sistem Pengukuran dalam Kerja Ilmiah (§C Aturan Angka Penting)"
+        ]
+      },
+      "Besaran, Satuan, dan Dimensi": {
+        "X": [
+          "Buku X Bab 1 — Sistem Pengukuran dalam Kerja Ilmiah (§B Besaran, Satuan, dan Dimensi)"
+        ]
+      },
+      "Ketidakpastian Pengukuran dan Penyajian Hasil Pengukuran": {
+        "X": [
+          "Buku X Bab 1 — Sistem Pengukuran dalam Kerja Ilmiah (§D Nilai Ketidakpastian pada Pengukuran Berulang)"
+        ]
+      }
+    },
+    "cp_target": "Murid menggunakan sistem pengukuran dalam kerja ilmiah.",
+    "nama": "Sistem Pengukuran dalam Kerja Ilmiah",
+    "sub_materi": {
+      "Alat Ukur dan Penggunaannya": [
+        "Murid mengidentifikasi alat ukur panjang, massa, dan waktu beserta ketelitiannya melalui pengamatan dan penggunaan alat ukur di laboratorium.",
+        "Murid menggunakan alat ukur (mistar, jangka sorong, mikrometer sekrup, neraca, stopwatch) secara tepat melalui praktikum pengukuran.",
+        "Murid mengevaluasi ketepatan pemilihan alat ukur berdasarkan ketelitian yang dibutuhkan melalui analisis kasus pengukuran."
+      ],
+      "Aturan Angka Penting": [
+        "Murid menerapkan aturan angka penting dalam penulisan hasil pengukuran melalui latihan penulisan data.",
+        "Murid melakukan operasi hitung dengan memperhatikan aturan angka penting melalui pemecahan masalah pengukuran.",
+        "Murid mengevaluasi ketepatan penulisan hasil pengukuran berdasarkan aturan angka penting melalui analisis data hasil praktikum."
+      ],
+      "Besaran, Satuan, dan Dimensi": [
+        "Murid mengidentifikasi besaran pokok dan besaran turunan beserta satuannya melalui pengamatan besaran fisis dalam kehidupan sehari-hari.",
+        "Murid menganalisis dimensi suatu besaran melalui penurunan satuan besaran turunan dari besaran pokok.",
+        "Murid melakukan konversi satuan besaran fisis melalui perhitungan dan pemecahan masalah kontekstual."
+      ],
+      "Ketidakpastian Pengukuran dan Penyajian Hasil Pengukuran": [
+        "Murid menentukan nilai ketidakpastian pada pengukuran berulang melalui pengolahan data hasil praktikum.",
+        "Murid menyajikan hasil pengukuran dalam bentuk tabel dan grafik yang sesuai melalui pengolahan data eksperimen.",
+        "Murid mengevaluasi kualitas data pengukuran berdasarkan sumber ketidakpastian melalui refleksi dan penyusunan rekomendasi perbaikan."
+      ]
+    }
+  },
+  "IPA-09": {
+    "buku": {
+      "Gerak dengan Kecepatan Tetap": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Gerak dengan Percepatan Tetap": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Gerak Parabola": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "cp_target": "Murid menganalisis gerak dua dimensi.",
+    "nama": "Gerak Dua Dimensi",
+    "sub_materi": {
+      "Gerak dengan Kecepatan Tetap": [
+        "Murid menganalisis gerak benda dengan kecepatan tetap melalui pengamatan grafik posisi-waktu dan penyelidikan gerak.",
+        "Murid menentukan kecepatan benda pada gerak lurus beraturan melalui perhitungan dan analisis data hasil percobaan.",
+        "Murid memprediksi posisi benda pada gerak dengan kecepatan tetap melalui pemodelan matematis kasus sehari-hari."
+      ],
+      "Gerak dengan Percepatan Tetap": [
+        "Murid menganalisis gerak benda dengan percepatan tetap melalui pengamatan grafik kecepatan-waktu dan penyelidikan gerak.",
+        "Murid menerapkan persamaan gerak dengan percepatan tetap untuk memecahkan masalah gerak jatuh bebas melalui perhitungan.",
+        "Murid mengevaluasi ketepatan prediksi gerak berdasarkan data percobaan melalui refleksi dan analisis grafik."
+      ],
+      "Gerak Parabola": [
+        "Murid menganalisis gerak parabola sebagai perpaduan gerak lurus beraturan dan gerak lurus berubah beraturan melalui penyelidikan lintasan peluru.",
+        "Murid menentukan titik tertinggi dan jangkauan gerak parabola melalui perhitungan komponen kecepatan awal dan sudut elevasi.",
+        "Murid merancang percobaan gerak peluru dan mengevaluasi faktor yang memengaruhi jangkauan melalui analisis data dan presentasi kelompok."
+      ]
+    }
+  },
+  "IPA-10": {
+    "buku": {
+      "Pemanfaatan Potensi Sumber Energi Lokal": {
+        "X": [
+          "Buku X Bab 7 — Energi Terbarukan (§G Pemanfaatan Potensi Sumber Energi Lokal sebagai Upaya Pemenuhan Kebutuhan Energi Listrik)"
+        ]
+      },
+      "Perpindahan dan Perubahan Bentuk Energi": {
+        "X": [
+          "Buku X Bab 7 — Energi Terbarukan (§B Berbagai Macam Bentuk Energi; §C Konversi Energi)"
+        ]
+      },
+      "Produksi Biogas Limbah Organik sebagai Energi Alternatif": {
+        "X": [
+          "Buku X Bab 7 — Energi Terbarukan (§2 Energi Biogas)"
+        ]
+      },
+      "Ragam Sumber Energi Alternatif": {
+        "X": [
+          "Buku X Bab 7 — Energi Terbarukan (§D Berbagai Macam Sumber Energi; §E Sumber Energi Terbarukan dan Tak Terbarukan; §F Dampak Eksplorasi dan Penggunaan Energi)"
+        ]
+      }
+    },
+    "cp_target": "Murid menganalisis pemanfaatan energi alternatif untuk mengatasi permasalahan ketersediaan energi.",
+    "nama": "Energi Alternatif",
+    "sub_materi": {
+      "Pemanfaatan Potensi Sumber Energi Lokal": [
+        "Murid mengidentifikasi potensi sumber energi lokal di wilayahnya melalui survei dan wawancara dengan masyarakat.",
+        "Murid merancang pemanfaatan potensi sumber energi lokal sebagai upaya pemenuhan kebutuhan energi listrik melalui projek dan pembuatan proposal.",
+        "Murid mengomunikasikan rancangan pemanfaatan energi lokal melalui presentasi dan kampanye hemat energi di sekolah."
+      ],
+      "Perpindahan dan Perubahan Bentuk Energi": [
+        "Murid mengidentifikasi berbagai macam bentuk energi dalam kehidupan sehari-hari melalui pengamatan fenomena perubahan energi.",
+        "Murid menganalisis perpindahan dan perubahan bentuk energi pada suatu peristiwa melalui pembuatan diagram alir energi.",
+        "Murid mengevaluasi efisiensi perubahan bentuk energi pada peralatan sehari-hari melalui perhitungan dan studi kasus."
+      ],
+      "Produksi Biogas Limbah Organik sebagai Energi Alternatif": [
+        "Murid menganalisis produksi biogas dari limbah organik dalam tinjauan bioteknologi, proses reaksi kimia, dan perubahan energi melalui penyelidikan dan diskusi.",
+        "Murid merancang instalasi biogas sederhana dari limbah organik melalui pembuatan model dan pengujian.",
+        "Murid mengevaluasi pemanfaatan biogas sebagai solusi permasalahan ketersediaan energi dan limbah organik melalui analisis kasus dan presentasi kelompok."
+      ],
+      "Ragam Sumber Energi Alternatif": [
+        "Murid mengidentifikasi ragam sumber energi alternatif (matahari, angin, air, panas bumi, biomassa) melalui penelusuran informasi dan diskusi kelompok.",
+        "Murid membandingkan sumber energi terbarukan dan tak terbarukan berdasarkan ketersediaan dan dampaknya melalui analisis data konsumsi energi.",
+        "Murid mengevaluasi kelayakan suatu sumber energi alternatif untuk wilayahnya melalui studi kasus dan presentasi argumentasi."
+      ]
+    }
+  },
+  "IPA-11": {
+    "buku": {
+      "Dampak Perubahan Iklim": {
+        "X": [
+          "Buku X Bab 8 — Perubahan Iklim (§C Dampak Perubahan Iklim)"
+        ]
+      },
+      "Gejala dan Penyebab Perubahan Iklim": {
+        "X": [
+          "Buku X Bab 8 — Perubahan Iklim (§A Perubahan Iklim; §B Gejala Perubahan Iklim; §D Penyebab Perubahan Iklim)"
+        ]
+      },
+      "Mitigasi dan Adaptasi terhadap Perubahan Iklim": {
+        "X": [
+          "Buku X Bab 8 — Perubahan Iklim (§E Upaya Mitigasi dan Adaptasi terhadap Perubahan Iklim; §F Kerja Sama Global untuk Mengatasi Perubahan Iklim)"
+        ]
+      }
+    },
+    "cp_target": "Murid menerapkan konsep IPA untuk mengatasi permasalahan berkaitan dengan perubahan iklim.",
+    "nama": "Perubahan Iklim",
+    "sub_materi": {
+      "Dampak Perubahan Iklim": [
+        "Murid menganalisis dampak perubahan iklim terhadap lingkungan, kesehatan, dan kehidupan manusia melalui kajian kasus banjir, kekeringan, dan kenaikan muka air laut.",
+        "Murid mengevaluasi kerentanan wilayahnya terhadap dampak perubahan iklim melalui pemetaan risiko dan diskusi.",
+        "Murid memprediksi dampak lanjutan perubahan iklim bila tidak ada upaya mitigasi melalui analisis tren data iklim."
+      ],
+      "Gejala dan Penyebab Perubahan Iklim": [
+        "Murid mengidentifikasi gejala perubahan iklim di lingkungan sekitar melalui pengamatan data cuaca dan suhu.",
+        "Murid menganalisis penyebab perubahan iklim, termasuk peningkatan gas rumah kaca, melalui kajian data dan diskusi kelompok.",
+        "Murid menghubungkan konsep fisika tentang kalor, konsep kimia tentang gas rumah kaca, dan konsep biologi tentang ekosistem dalam menjelaskan perubahan iklim melalui analisis terpadu."
+      ],
+      "Mitigasi dan Adaptasi terhadap Perubahan Iklim": [
+        "Murid merumuskan upaya mitigasi dan adaptasi terhadap perubahan iklim melalui diskusi dan kajian aksi nyata.",
+        "Murid merancang aksi nyata pengurangan emisi dan adaptasi perubahan iklim di sekolah melalui projek unit of inquiry.",
+        "Murid mengomunikasikan komitmen aksi iklim melalui kampanye dan kerja sama dengan komunitas."
+      ]
+    }
+  },
+  "IPA-12": {
+    "buku": {
+      "Menciptakan Kegiatan yang Mendukung Prinsip Kimia Hijau": {
+        "X": [
+          "Buku X Bab 5 — Kimia Hijau dalam Pembangunan Berkelanjutan 2030 (§C Proses Kimia dalam Kehidupan Sehari-hari Terkait Hal-Hal yang Tidak Sesuai dengan Prinsip Kimia Hijau; §D Menciptakan Kegiatan yang Mendukung Prinsip Kimia Hijau)"
+        ]
+      },
+      "Pengertian dan Pentingnya Kimia Hijau": {
+        "X": [
+          "Buku X Bab 5 — Kimia Hijau dalam Pembangunan Berkelanjutan 2030 (§A Pengertian dan Pentingnya Kimia Hijau)"
+        ]
+      },
+      "Prinsip Kimia Hijau dalam Pelestarian Lingkungan": {
+        "X": [
+          "Buku X Bab 5 — Kimia Hijau dalam Pembangunan Berkelanjutan 2030 (§B Prinsip Kimia Hijau dalam Mendukung Upaya Pelestarian Lingkungan)"
+        ]
+      }
+    },
+    "cp_target": "Murid menerapkan prinsip kimia hijau dalam upaya pelestarian lingkungan dan pembangunan berkelanjutan.",
+    "nama": "Kimia Hijau",
+    "sub_materi": {
+      "Menciptakan Kegiatan yang Mendukung Prinsip Kimia Hijau": [
+        "Murid mengidentifikasi proses kimia dalam kehidupan sehari-hari yang tidak sesuai prinsip kimia hijau melalui observasi dan analisis.",
+        "Murid merancang kegiatan yang mendukung prinsip kimia hijau di sekolah melalui projek dan aksi nyata.",
+        "Murid mengevaluasi dampak kegiatan kimia hijau terhadap lingkungan sekolah melalui refleksi dan penyajian hasil projek."
+      ],
+      "Pengertian dan Pentingnya Kimia Hijau": [
+        "Murid mendeskripsikan pengertian kimia hijau dan pentingnya bagi pembangunan berkelanjutan melalui penelusuran informasi dan diskusi.",
+        "Murid menganalisis keterkaitan kimia hijau dengan Tujuan Pembangunan Berkelanjutan 2030 melalui kajian kasus.",
+        "Murid mengevaluasi peran kimia hijau dalam menjaga kelestarian lingkungan melalui studi kasus industri."
+      ],
+      "Prinsip Kimia Hijau dalam Pelestarian Lingkungan": [
+        "Murid mengidentifikasi prinsip-prinsip kimia hijau melalui penelusuran literatur dan diskusi kelompok.",
+        "Murid menganalisis penerapan prinsip kimia hijau pada suatu proses kimia melalui kajian kasus proses industri.",
+        "Murid merancang proses kimia yang sesuai prinsip kimia hijau melalui pembuatan proposal sederhana."
+      ]
+    }
+  }
+}

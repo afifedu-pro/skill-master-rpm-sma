@@ -1,0 +1,1031 @@
+{
+  "MUS-01": {
+    "nama": "Unsur-unsur musik (nada, irama, melodi, harmoni, timbre, tempo, dan dinamika)",
+    "cp_target": "Murid mampu mengidentifikasi dan menjelaskan unsur-unsur musik berupa nada, irama, melodi, harmoni, timbre, tempo, dan dinamika menggunakan alat musik dengan teknologi yang sesuai dengan kondisi setempat.",
+    "suggested_profil": [
+      "Penalaran Kritis",
+      "Kolaborasi",
+      "Kreativitas"
+    ],
+    "suggested_asesmen_formatif": [
+      "LKPD",
+      "Jurnal Refleksi Mandiri"
+    ],
+    "suggested_asesmen_sumatif": [
+      "Pilihan Ganda Kontekstual (HOTS)",
+      "Esai Studi Kasus (SOLO Taxonomy)"
+    ],
+    "buku": {
+      "Nada, irama, dan melodi": {
+        "X": [
+          "Buku X Bab I — Eksplorasi Bunyi dalam Musik"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Harmoni dan akor sederhana": {
+        "X": [
+          "Buku X Bab I — Eksplorasi Bunyi dalam Musik"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Timbre, tempo, dan dinamika": {
+        "X": [
+          "Buku X Bab I — Eksplorasi Bunyi dalam Musik"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "sub_materi": {
+      "Nada, irama, dan melodi": [
+        "Murid mampu mengidentifikasi tinggi-rendah nada dan panjang-pendek irama dalam sebuah lagu melalui kegiatan mendengarkan dan menirukan melodi sederhana.",
+        "Murid mampu menjelaskan hubungan nada dan irama dalam pembentukan melodi melalui analisis notasi dan praktik menyanyikan lagu.",
+        "Murid mampu memainkan pola melodi sederhana dengan irama yang tepat melalui latihan alat musik melodis secara berkelompok.",
+        "Murid mampu menciptakan variasi melodi pendek dari pola nada yang diberikan melalui eksplorasi tangga nada diatonis dan kromatis."
+      ],
+      "Harmoni dan akor sederhana": [
+        "Murid mampu mengidentifikasi interval dan akor mayor, minor, augmented, serta diminished melalui kegiatan mendengarkan perpaduan nada vokal dan instrumental.",
+        "Murid mampu menjelaskan pembentukan akor tri suara berdasarkan jarak antar nada melalui analisis interval dan diskusi kelompok.",
+        "Murid mampu memainkan akor sederhana sebagai iringan lagu melalui latihan alat musik harmonis secara berkelompok.",
+        "Murid mampu menerapkan harmoni yang selaras dalam permainan ansambel sederhana melalui praktik memainkan akor mayor dan minor."
+      ],
+      "Timbre, tempo, dan dinamika": [
+        "Murid mampu mengidentifikasi warna suara vokal dan alat musik berdasarkan timbre melalui kegiatan mendengarkan dan menebak sumber bunyi.",
+        "Murid mampu membedakan tempo dan dinamika dalam sebuah lagu melalui analisis karakter lagu dan praktik bernyanyi.",
+        "Murid mampu menerapkan tempo dan dinamika yang sesuai dengan karakter lagu melalui praktik menyanyikan dan memainkan lagu secara berkelompok.",
+        "Murid mampu mengevaluasi penggunaan tempo dan dinamika dalam sajian musik melalui pengamatan penampilan dan diskusi kelas."
+      ]
+    }
+  },
+  "MUS-02": {
+    "nama": "Genre, era, dan instrumen yang digunakan",
+    "cp_target": "Murid mampu menganalisis musik dari berbagai genre, era, dan instrumen yang digunakan.",
+    "suggested_profil": [
+      "Penalaran Kritis",
+      "Kolaborasi",
+      "Komunikasi"
+    ],
+    "suggested_asesmen_formatif": [
+      "LKPD",
+      "Jurnal Refleksi Mandiri"
+    ],
+    "suggested_asesmen_sumatif": [
+      "Pilihan Ganda Kontekstual (HOTS)",
+      "Esai Studi Kasus (SOLO Taxonomy)"
+    ],
+    "buku": {
+      "Genre musik dan ciri-cirinya": {
+        "X": [
+          "Buku X Bab II — Eksplorasi Bentuk, Struktur, dan Genre Musik"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Era musik: dari Medieval hingga abad ke-21": {
+        "X": [
+          "Buku X Bab II — Eksplorasi Bentuk, Struktur, dan Genre Musik"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Instrumen musik pada tiap genre dan era": {
+        "X": [
+          "Buku X Bab II — Eksplorasi Bentuk, Struktur, dan Genre Musik"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "sub_materi": {
+      "Genre musik dan ciri-cirinya": [
+        "Murid mampu mengidentifikasi ciri-ciri berbagai genre musik melalui kegiatan mendengarkan contoh audio dan diskusi kelompok.",
+        "Murid mampu membandingkan genre musik tradisional, klasik, dan modern melalui analisis unsur musik dan konteks budayanya.",
+        "Murid mampu mengklasifikasikan lagu berdasarkan genre musiknya melalui pengamatan ciri melodi, irama, dan instrumen yang digunakan.",
+        "Murid mampu menjelaskan manfaat mengenal beragam genre musik bagi penghargaan terhadap perbedaan melalui refleksi dan presentasi kelompok."
+      ],
+      "Era musik: dari Medieval hingga abad ke-21": [
+        "Murid mampu mengidentifikasi perkembangan musik dari era Medieval hingga abad ke-21 melalui kajian sejarah singkat dan contoh audio visual tiap era.",
+        "Murid mampu menjelaskan hubungan perkembangan musik dengan perkembangan budaya dan teknologi pada tiap era melalui analisis sumber dan diskusi kelompok.",
+        "Murid mampu membandingkan karya musik dari dua era yang berbeda melalui analisis gaya, instrumen, dan konteks sosialnya."
+      ],
+      "Instrumen musik pada tiap genre dan era": [
+        "Murid mampu mengidentifikasi instrumen musik yang khas pada tiap genre dan era melalui kegiatan mendengarkan dan pengamatan pertunjukan musik.",
+        "Murid mampu menjelaskan fungsi instrumen musik dalam sebuah karya berdasarkan genre dan eranya melalui analisis contoh karya dan diskusi kelompok.",
+        "Murid mampu membandingkan instrumen musik tradisional dan modern melalui pengamatan bentuk, bahan, dan cara memainkannya.",
+        "Murid mampu memilih instrumen yang sesuai untuk menyajikan lagu dari genre tertentu melalui praktik memainkan instrumen secara berkelompok."
+      ]
+    }
+  },
+  "MUS-03": {
+    "nama": "Analisis kemampuan bermain musik dan karya musik",
+    "cp_target": "Murid mampu menjelaskan hasil analisis kemampuan bermain musik dan karya musik diri sendiri atau orang lain, sesuai dengan teknik dan genre menggunakan istilah musik yang tepat.",
+    "suggested_profil": [
+      "Penalaran Kritis",
+      "Kolaborasi",
+      "Komunikasi"
+    ],
+    "suggested_asesmen_formatif": [
+      "Rubrik Observasi Kinerja Kelompok",
+      "Jurnal Refleksi Mandiri"
+    ],
+    "suggested_asesmen_sumatif": [
+      "Esai Studi Kasus (SOLO Taxonomy)",
+      "Pilihan Ganda Kontekstual (HOTS)"
+    ],
+    "buku": {
+      "Analisis kemampuan bermain musik": {
+        "X": [
+          "Buku X Bab II — Eksplorasi Bentuk, Struktur, dan Genre Musik"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Analisis karya musik berdasarkan bentuk, struktur, dan konteks": {
+        "X": [
+          "Buku X Bab II — Eksplorasi Bentuk, Struktur, dan Genre Musik"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Menanggapi sajian musik dengan istilah musik yang tepat": {
+        "X": [
+          "Buku X Bab II — Eksplorasi Bentuk, Struktur, dan Genre Musik"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "sub_materi": {
+      "Analisis kemampuan bermain musik": [
+        "Murid mampu menganalisis kemampuan bermain musik diri sendiri berdasarkan teknik yang digunakan melalui pengamatan rekaman penampilan dan jurnal latihan.",
+        "Murid mampu menjelaskan kekuatan dan kelemahan teknik bermain musik orang lain melalui pengamatan penampilan dan diskusi dengan istilah musik yang tepat.",
+        "Murid mampu memberikan umpan balik terhadap praktik bermain musik teman melalui penilaian teknik, ekspresi, dan ketepatan unsur musiknya."
+      ],
+      "Analisis karya musik berdasarkan bentuk, struktur, dan konteks": [
+        "Murid mampu menganalisis bentuk dan struktur sebuah karya musik melalui kegiatan mendengarkan dan pemetaan bagian-bagian karya.",
+        "Murid mampu menjelaskan hubungan bentuk karya musik dengan konteks budaya dan eranya melalui analisis contoh karya dan diskusi kelompok.",
+        "Murid mampu membandingkan dua karya musik dari genre yang berbeda berdasarkan bentuk, struktur, dan konteksnya melalui analisis dan presentasi."
+      ],
+      "Menanggapi sajian musik dengan istilah musik yang tepat": [
+        "Murid mampu memberikan tanggapan positif terhadap sajian musik yang ditampilkan melalui penggunaan kosakata dan istilah musik yang tepat.",
+        "Murid mampu menjelaskan penilaian terhadap sajian musik secara mandiri maupun berkelompok melalui diskusi dan presentasi hasil analisis.",
+        "Murid mampu merespons tanggapan orang lain terhadap sajian musik dengan sikap terbuka melalui diskusi kelas yang santun dan argumentatif."
+      ]
+    }
+  },
+  "MUS-04": {
+    "nama": "Tahapan proses praktik musik",
+    "cp_target": "Murid mampu menjalani proses praktik musik dengan penuh kesadaran untuk perbaikan dan perkembangan keterampilan bermusik.",
+    "suggested_profil": [
+      "Penalaran Kritis",
+      "Kreativitas",
+      "Kolaborasi",
+      "Komunikasi"
+    ],
+    "suggested_asesmen_formatif": [
+      "Rubrik Observasi Kinerja Kelompok",
+      "Jurnal Refleksi Mandiri"
+    ],
+    "suggested_asesmen_sumatif": [
+      "Esai Studi Kasus (SOLO Taxonomy)",
+      "Pilihan Ganda Kontekstual (HOTS)"
+    ],
+    "buku": {
+      "Mendengarkan dan mengimitasi bunyi musik": {
+        "X": [
+          "Buku X Bab I — Eksplorasi Bunyi dalam Musik"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Menganalisis penerapan unsur musik dalam permainan": {
+        "X": [
+          "Buku X Bab I — Eksplorasi Bunyi dalam Musik"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Memainkan dan mengembangkan bunyi musik": {
+        "X": [
+          "Buku X Bab I — Eksplorasi Bunyi dalam Musik"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "sub_materi": {
+      "Mendengarkan dan mengimitasi bunyi musik": [
+        "Murid mampu mendengarkan bunyi musik dengan saksama melalui kegiatan menyimak pertunjukan musik dan mengidentifikasi unsur-unsurnya.",
+        "Murid mampu mengimitasi pola bunyi dan melodi yang didengar melalui latihan menirukan dengan suara dan alat musik sederhana.",
+        "Murid mampu memainkan bunyi musik hasil imitasi dengan teknik yang benar melalui latihan terbimbing secara berkelompok."
+      ],
+      "Menganalisis penerapan unsur musik dalam permainan": [
+        "Murid mampu menganalisis penerapan unsur-unsur musik dalam permainan yang didengar melalui pengamatan penampilan dan pencatatan unsur yang muncul.",
+        "Murid mampu menjelaskan pengaruh penerapan unsur musik terhadap kualitas permainan melalui diskusi kelompok dan contoh penampilan.",
+        "Murid mampu membandingkan dua penampilan musik berdasarkan penerapan unsur-unsurnya melalui analisis dan presentasi hasil pengamatan."
+      ],
+      "Memainkan dan mengembangkan bunyi musik": [
+        "Murid mampu memainkan bunyi musik dengan menerapkan unsur-unsur musik secara tepat melalui latihan alat musik dan bernyanyi secara berkelompok.",
+        "Murid mampu mengembangkan bunyi musik secara kreatif dan inovatif melalui elaborasi unsur musik dan teknik bermusik yang telah dipelajari.",
+        "Murid mampu mendokumentasikan proses dan hasil pengembangan bunyi musik melalui jurnal kemajuan latihan dan rekaman penampilan.",
+        "Murid mampu merefleksikan perkembangan keterampilan bermusiknya melalui evaluasi diri dan rencana latihan lanjutan."
+      ]
+    }
+  },
+  "MUS-05": {
+    "nama": "Penyajian musik nusantara",
+    "cp_target": "Murid mampu menyajikan musik nusantara dengan penuh ekspresi.",
+    "suggested_profil": [
+      "Penalaran Kritis",
+      "Kreativitas",
+      "Kolaborasi",
+      "Komunikasi"
+    ],
+    "suggested_asesmen_formatif": [
+      "Rubrik Observasi Kinerja Kelompok",
+      "LKPD"
+    ],
+    "suggested_asesmen_sumatif": [
+      "Esai Studi Kasus (SOLO Taxonomy)",
+      "Pilihan Ganda Kontekstual (HOTS)"
+    ],
+    "buku": {
+      "Musik nusantara: keragaman tradisi daerah": {
+        "X": [
+          "Buku X Bab II — Eksplorasi Bentuk, Struktur, dan Genre Musik"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Teknik penyajian musik nusantara sesuai karakteristik daerah": {
+        "X": [
+          "Buku X Bab II — Eksplorasi Bentuk, Struktur, dan Genre Musik"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Mengekspresikan diri melalui penyajian musik nusantara": {
+        "X": [
+          "Buku X Bab II — Eksplorasi Bentuk, Struktur, dan Genre Musik"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "sub_materi": {
+      "Musik nusantara: keragaman tradisi daerah": [
+        "Murid mampu mengidentifikasi keragaman musik tradisi dari berbagai daerah di Indonesia melalui kegiatan mendengarkan contoh lagu daerah dan diskusi kelompok.",
+        "Murid mampu menjelaskan ciri khas musik tradisi suatu daerah berdasarkan alat musik, bahasa, dan konteks budayanya melalui analisis sumber dan presentasi.",
+        "Murid mampu membandingkan musik tradisi dari dua daerah yang berbeda melalui analisis unsur musik dan konteks sosial budayanya."
+      ],
+      "Teknik penyajian musik nusantara sesuai karakteristik daerah": [
+        "Murid mampu menjelaskan teknik permainan alat musik tradisi sesuai karakteristik daerahnya melalui pengamatan pertunjukan dan diskusi kelompok.",
+        "Murid mampu memainkan lagu daerah dengan teknik yang sesuai melalui latihan alat musik tradisi secara berkelompok.",
+        "Murid mampu menyajikan musik nusantara dengan penuh ekspresi melalui latihan rutin dan penampilan di depan kelas."
+      ],
+      "Mengekspresikan diri melalui penyajian musik nusantara": [
+        "Murid mampu mengekspresikan perasaan melalui penyajian musik nusantara melalui pemilihan lagu daerah dan penjiwaan saat tampil.",
+        "Murid mampu menunjukkan kebanggaan terhadap kekayaan musik nusantara melalui penampilan dan refleksi tentang nilai budaya daerah.",
+        "Murid mampu menjelaskan nilai-nilai budaya yang terkandung dalam musik nusantara melalui analisis lirik, konteks, dan diskusi kelompok."
+      ]
+    }
+  },
+  "MUS-06": {
+    "nama": "Penyajian karya musik modern Indonesia",
+    "cp_target": "Murid mampu menyajikan karya-karya musik modern Indonesia dengan interpretasi dan ekspresi yang tepat, baik secara individu maupun berkelompok.",
+    "suggested_profil": [
+      "Kreativitas",
+      "Kolaborasi",
+      "Komunikasi"
+    ],
+    "suggested_asesmen_formatif": [
+      "Rubrik Observasi Kinerja Kelompok",
+      "Jurnal Refleksi Mandiri"
+    ],
+    "suggested_asesmen_sumatif": [
+      "Esai Studi Kasus (SOLO Taxonomy)",
+      "Pilihan Ganda Kontekstual (HOTS)"
+    ],
+    "buku": {
+      "Karya musik modern Indonesia dan pesan dalam liriknya": {
+        "X": [
+          "Buku X Bab II — Eksplorasi Bentuk, Struktur, dan Genre Musik"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Menyajikan karya musik modern Indonesia secara individu dan kelompok": {
+        "X": [
+          "Buku X Bab II — Eksplorasi Bentuk, Struktur, dan Genre Musik"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Interpretasi dan ekspresi dalam penyajian musik modern": {
+        "X": [
+          "Buku X Bab II — Eksplorasi Bentuk, Struktur, dan Genre Musik"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "sub_materi": {
+      "Karya musik modern Indonesia dan pesan dalam liriknya": [
+        "Murid mampu mengidentifikasi karya musik modern Indonesia beserta musisi dan penyanyinya melalui kegiatan mendengarkan dan kajian sumber.",
+        "Murid mampu menjelaskan pesan positif dalam lirik lagu modern Indonesia melalui analisis makna lirik dan diskusi kelompok.",
+        "Murid mampu membandingkan karya musik modern Indonesia dari genre yang berbeda melalui analisis unsur musik dan pesan liriknya."
+      ],
+      "Menyajikan karya musik modern Indonesia secara individu dan kelompok": [
+        "Murid mampu menyajikan lagu modern Indonesia secara individu dengan interpretasi yang tepat melalui latihan dan penampilan di depan kelas.",
+        "Murid mampu menyajikan lagu modern Indonesia secara berkelompok dengan keselarasan bunyi melalui latihan ansambel dan pembagian peran.",
+        "Murid mampu mengevaluasi penampilan penyajian lagu modern Indonesia melalui pengamatan dan umpan balik teman sekelas."
+      ],
+      "Interpretasi dan ekspresi dalam penyajian musik modern": [
+        "Murid mampu menjelaskan interpretasi terhadap lagu modern Indonesia yang dibawakan melalui analisis lirik, unsur musik, dan konteksnya.",
+        "Murid mampu menampilkan ekspresi yang sesuai dengan karakter lagu modern Indonesia melalui latihan penjiwaan dan penampilan di depan kelas.",
+        "Murid mampu merefleksikan kemampuan menyajikan musik modern Indonesia melalui evaluasi diri dan rencana perbaikan latihan."
+      ]
+    }
+  },
+  "MUS-07": {
+    "nama": "Menciptakan karya musik kreasi sendiri",
+    "cp_target": "Murid mampu menciptakan, menyajikan dan mendokumentasikan karya musik kreasi sendiri untuk mengekspresikan pengalaman pribadi maupun persoalan di masyarakat.",
+    "suggested_profil": [
+      "Kreativitas",
+      "Kolaborasi",
+      "Komunikasi"
+    ],
+    "suggested_asesmen_formatif": [
+      "Rubrik Produk Kreatif (Poster/Video)",
+      "Jurnal Refleksi Mandiri"
+    ],
+    "suggested_asesmen_sumatif": [
+      "Esai Studi Kasus (SOLO Taxonomy)",
+      "Pilihan Ganda Kontekstual (HOTS)"
+    ],
+    "buku": {
+      "Merancang konsep karya musik kreasi sendiri": {
+        "X": [
+          "Buku X Bab III — Menciptakan Musik Sederhana"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Menciptakan lagu sederhana dan orkestrasi": {
+        "X": [
+          "Buku X Bab III — Menciptakan Musik Sederhana"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Mendokumentasikan dan menyajikan karya musik kreasi sendiri": {
+        "X": [
+          "Buku X Bab III — Menciptakan Musik Sederhana"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "sub_materi": {
+      "Merancang konsep karya musik kreasi sendiri": [
+        "Murid mampu merumuskan gagasan dan tema karya musik kreasi sendiri melalui diskusi kelompok dan eksplorasi pengalaman pribadi.",
+        "Murid mampu merancang konsep dan teknik karya musik kreasi sendiri melalui penyusunan rencana penciptaan dan penjadwalan proyek.",
+        "Murid mampu menjelaskan langkah-langkah merancang karya musik kreasi sendiri melalui presentasi rencana proyek di depan kelas."
+      ],
+      "Menciptakan lagu sederhana dan orkestrasi": [
+        "Murid mampu menciptakan melodi lagu sederhana berdasarkan tema yang dipilih melalui eksplorasi pola nada dan irama secara berkelompok.",
+        "Murid mampu mengorkestrasi lagu sederhana dengan alat musik yang tersedia melalui latihan pengaturan iringan dan pembagian peran pemain.",
+        "Murid mampu mengelaborasikan karya musik ciptaannya dengan bidang seni dan keilmuan lain melalui diskusi dan penerapan unsur lintas bidang."
+      ],
+      "Mendokumentasikan dan menyajikan karya musik kreasi sendiri": [
+        "Murid mampu mendokumentasikan seluruh proses penciptaan karya musik melalui catatan, audio, dan rekaman visual secara sistematis.",
+        "Murid mampu menyajikan karya musik kreasi sendiri di depan kelas melalui penampilan yang terencana dan penuh ekspresi.",
+        "Murid mampu mengevaluasi karya musik kreasi sendiri berdasarkan tanggapan teman dan pendidik melalui refleksi tertulis dan diskusi kelas."
+      ]
+    }
+  },
+  "MUS-08": {
+    "nama": "Dampak positif kegiatan bermusik dalam kehidupan sehari-hari",
+    "cp_target": "Murid mampu menerapkan dampak positif dari kegiatan bermusik dalam perilaku di kehidupan sehari-hari.",
+    "suggested_profil": [
+      "Keimanan dan Ketakwaan kepada Tuhan Yang Maha Esa",
+      "Kewargaan",
+      "Penalaran Kritis"
+    ],
+    "suggested_asesmen_formatif": [
+      "Jurnal Refleksi Mandiri",
+      "LKPD"
+    ],
+    "suggested_asesmen_sumatif": [
+      "Esai Studi Kasus (SOLO Taxonomy)",
+      "Pilihan Ganda Kontekstual (HOTS)"
+    ],
+    "buku": {
+      "Musik sebagai media olah pikir, olah hati, dan olah rasa": {
+        "X": [
+          "Buku X Bab V — Apresiasi Musik"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Karya musik yang membangun karakter dan persatuan bangsa": {
+        "X": [
+          "Buku X Bab V — Apresiasi Musik"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Menerapkan dampak positif bermusik dalam kehidupan sehari-hari": {
+        "X": [
+          "Buku X Bab V — Apresiasi Musik"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "sub_materi": {
+      "Musik sebagai media olah pikir, olah hati, dan olah rasa": [
+        "Murid mampu menjelaskan musik sebagai media olah pikir, olah hati, dan olah rasa melalui analisis pengalaman bermusik dan diskusi kelompok.",
+        "Murid mampu mengidentifikasi dampak positif kegiatan bermusik bagi diri sendiri melalui refleksi pengalaman dan pencatatan dalam jurnal.",
+        "Murid mampu membandingkan perilaku sebelum dan sesudah terlibat kegiatan bermusik melalui pengamatan diri dan diskusi kelas."
+      ],
+      "Karya musik yang membangun karakter dan persatuan bangsa": [
+        "Murid mampu menganalisis karya musik yang membangun karakter dan nilai-nilai positif melalui kajian lirik dan konteks penciptaannya.",
+        "Murid mampu merancang sajian karya musik yang membangun persatuan dan kesatuan bangsa melalui pemilihan lagu dan penyusunan konsep penampilan.",
+        "Murid mampu mengapresiasi pertunjukan musik yang membawa dampak positif bagi diri sendiri dan orang lain melalui pengamatan dan refleksi tertulis."
+      ],
+      "Menerapkan dampak positif bermusik dalam kehidupan sehari-hari": [
+        "Murid mampu menjelaskan dampak positif kegiatan bermusik yang dapat diterapkan dalam kehidupan sehari-hari melalui diskusi kelompok dan contoh kasus.",
+        "Murid mampu menerapkan nilai-nilai dari kegiatan bermusik dalam perilaku sehari-hari melalui pembiasaan dan pencatatan dalam jurnal sikap.",
+        "Murid mampu mengevaluasi penerapan dampak positif bermusik dalam kehidupannya melalui refleksi diri dan umpan balik teman sekelas."
+      ]
+    }
+  },
+  "MUS-09": {
+    "nama": "Unsur-unsur musik (pendalaman)",
+    "cp_target": "Murid mampu menyimak dan mengeksplorasi unsur-unsur musik (nada, irama, melodi, harmoni, timbre, tempo, dan dinamika) menggunakan alat musik dengan teknologi yang sesuai dengan kondisi setempat.",
+    "suggested_profil": [
+      "Penalaran Kritis",
+      "Kolaborasi",
+      "Kreativitas"
+    ],
+    "suggested_asesmen_formatif": [
+      "LKPD",
+      "Rubrik Observasi Kinerja Kelompok"
+    ],
+    "suggested_asesmen_sumatif": [
+      "Pilihan Ganda Kontekstual (HOTS)",
+      "Esai Studi Kasus (SOLO Taxonomy)"
+    ],
+    "buku": {
+      "Menyimak unsur-unsur bunyi dalam musik tradisi Indonesia": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab I — Eksplorasi Unsur-Unsur Bunyi Musik"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Mengeksplorasi unsur-unsur bunyi dalam musik modern": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab I — Eksplorasi Unsur-Unsur Bunyi Musik"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Kepekaan terhadap unsur-unsur bunyi dalam komposisi musik": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab I — Eksplorasi Unsur-Unsur Bunyi Musik"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "sub_materi": {
+      "Menyimak unsur-unsur bunyi dalam musik tradisi Indonesia": [
+        "Murid mampu menyimak secara aktif permainan alat musik tradisional melalui kegiatan mendengarkan pertunjukan musik tradisi dan pencatatan unsur bunyinya.",
+        "Murid mampu mengidentifikasi unsur-unsur musik dalam musik tradisi melalui analisis nada, irama, melodi, harmoni, timbre, tempo, dan dinamika.",
+        "Murid mampu menjelaskan makna unsur-unsur musik dalam konteks budaya tradisi melalui diskusi kelompok dan presentasi hasil pengamatan."
+      ],
+      "Mengeksplorasi unsur-unsur bunyi dalam musik modern": [
+        "Murid mampu mengeksplorasi perkembangan unsur-unsur musik dalam musik modern melalui kegiatan mendengarkan dan analisis contoh karya modern.",
+        "Murid mampu melibatkan diri secara aktif dalam eksplorasi nuansa dan detail bunyi musik modern melalui praktik memainkan alat musik dengan teknologi yang sesuai.",
+        "Murid mampu membandingkan unsur-unsur bunyi musik tradisi dan musik modern melalui analisis contoh karya dan diskusi kelompok."
+      ],
+      "Kepekaan terhadap unsur-unsur bunyi dalam komposisi musik": [
+        "Murid mampu menunjukkan kepekaan yang tinggi terhadap unsur-unsur bunyi melalui kegiatan memainkan elemen musikal sederhana dengan tepat.",
+        "Murid mampu menjelaskan pengaruh perubahan satu unsur bunyi terhadap komposisi musik melalui analisis contoh dan percobaan memainkan variasi.",
+        "Murid mampu mengevaluasi kualitas bunyi hasil eksplorasi unsur musik melalui pengamatan penampilan dan diskusi dengan istilah musik yang tepat."
+      ]
+    }
+  },
+  "MUS-10": {
+    "nama": "Evaluasi karya-karya musik",
+    "cp_target": "Murid mampu mengevaluasi karya-karya musik secara musikal dan bertanggung jawab, serta menerapkan hasil evaluasi praktik bermain musik baik sendiri maupun kelompok.",
+    "suggested_profil": [
+      "Penalaran Kritis",
+      "Kolaborasi",
+      "Komunikasi"
+    ],
+    "suggested_asesmen_formatif": [
+      "Rubrik Observasi Kinerja Kelompok",
+      "Jurnal Refleksi Mandiri"
+    ],
+    "suggested_asesmen_sumatif": [
+      "Esai Studi Kasus (SOLO Taxonomy)",
+      "Pilihan Ganda Kontekstual (HOTS)"
+    ],
+    "buku": {
+      "Mengapresiasi dan mengevaluasi karya musik": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab II — Mengapresiasi Musik"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Kritik dan ulasan musik tertulis": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Unit 1 — Apresiasi Musik"
+        ]
+      },
+      "Menerapkan hasil evaluasi praktik bermusik": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Unit 1 — Apresiasi Musik"
+        ]
+      }
+    },
+    "sub_materi": {
+      "Mengapresiasi dan mengevaluasi karya musik": [
+        "Murid mampu menyimak dan mengidentifikasi karya-karya musik secara aktif dan kritis melalui kegiatan mendengarkan dan pencatatan unsur karya.",
+        "Murid mampu mengevaluasi karya musik secara musikal dan bertanggung jawab melalui analisis unsur, teknik, dan genre dengan istilah musik yang tepat.",
+        "Murid mampu memberikan kesan atas hasil evaluasi karya musik melalui presentasi dan diskusi kelompok secara santun dan argumentatif."
+      ],
+      "Kritik dan ulasan musik tertulis": [
+        "Murid mampu mengidentifikasi ragam tulisan ulasan musik melalui kajian contoh ulasan di media cetak dan elektronik.",
+        "Murid mampu menjelaskan pengertian dan unsur kritik musik melalui analisis contoh kritik dan diskusi kelompok.",
+        "Murid mampu menulis kritik musik dalam bentuk tulisan melalui penyusunan ulasan atas karya musik pilihan secara sistematis."
+      ],
+      "Menerapkan hasil evaluasi praktik bermusik": [
+        "Murid mampu menjelaskan hasil evaluasi praktik bermain musik diri sendiri maupun kelompok melalui analisis rekaman penampilan dan diskusi.",
+        "Murid mampu menerapkan hasil evaluasi untuk perbaikan praktik bermain musik melalui penyusunan rencana latihan lanjutan secara tertulis.",
+        "Murid mampu menunjukkan perbaikan keterampilan bermusik setelah menerapkan hasil evaluasi melalui penampilan ulang dan refleksi diri."
+      ]
+    }
+  },
+  "MUS-11": {
+    "nama": "Kebiasaan bermusik secara mandiri atau berkolaborasi",
+    "cp_target": "Murid mampu menjalani dan mendokumentasikan kebiasaan bermusik secara mandiri atau berkolaborasi dengan baik dan cermat.",
+    "suggested_profil": [
+      "Kemandirian",
+      "Kolaborasi",
+      "Komunikasi"
+    ],
+    "suggested_asesmen_formatif": [
+      "Jurnal Refleksi Mandiri",
+      "Rubrik Observasi Kinerja Kelompok"
+    ],
+    "suggested_asesmen_sumatif": [
+      "Esai Studi Kasus (SOLO Taxonomy)",
+      "Pilihan Ganda Kontekstual (HOTS)"
+    ],
+    "buku": {
+      "Menjalani kebiasaan bermusik secara mandiri atau berkolaborasi": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab III — Menyajikan Musik"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Mendokumentasikan kebiasaan bermusik": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "sub_materi": {
+      "Menjalani kebiasaan bermusik secara mandiri atau berkolaborasi": [
+        "Murid mampu menjelaskan kebiasaan bermusik yang baik dan cermat melalui diskusi kelompok dan kajian contoh kebiasaan musisi.",
+        "Murid mampu menjalani kebiasaan bermusik secara mandiri melalui latihan rutin dengan persiapan alat, partitur, dan jadwal yang terencana.",
+        "Murid mampu menjalani kebiasaan bermusik secara berkolaborasi melalui latihan bersama dengan pembagian peran dan tanggung jawab yang jelas.",
+        "Murid mampu menunjukkan kedisiplinan dan tanggung jawab dalam kegiatan bermusik melalui pembiasaan latihan rutin dan evaluasi diri."
+      ],
+      "Mendokumentasikan kebiasaan bermusik": [
+        "Murid mampu menjelaskan pentingnya mendokumentasikan kebiasaan bermusik melalui diskusi kelompok dan kajian contoh dokumentasi latihan.",
+        "Murid mampu mendokumentasikan kegiatan bermusik dalam jurnal kemajuan latihan melalui pencatatan persiapan, proses, dan hasil latihan secara rutin.",
+        "Murid mampu menyajikan dokumentasi kebiasaan bermusik sebagai portofolio melalui penyusunan rekaman audio dan visual hasil latihan.",
+        "Murid mampu mengevaluasi kebiasaan bermusiknya berdasarkan dokumentasi yang disusun melalui refleksi dan rencana perbaikan latihan."
+      ]
+    }
+  },
+  "MUS-12": {
+    "nama": "Keberagaman konteks dalam praktik musik",
+    "cp_target": "Murid mampu menunjukkan penguasaan unsur-unsur musik, pemahaman dan keterampilan bermusik, serta keberagaman konteks dalam praktik musik.",
+    "suggested_profil": [
+      "Penalaran Kritis",
+      "Kolaborasi",
+      "Komunikasi"
+    ],
+    "suggested_asesmen_formatif": [
+      "LKPD",
+      "Rubrik Observasi Kinerja Kelompok"
+    ],
+    "suggested_asesmen_sumatif": [
+      "Pilihan Ganda Kontekstual (HOTS)",
+      "Esai Studi Kasus (SOLO Taxonomy)"
+    ],
+    "buku": {
+      "Ragam instrumen musik dan sistem penalaannya": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Unit 2 — Ragam Instrumen Musik"
+        ]
+      },
+      "Ragam musik Indonesia dan konteks budayanya": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Unit 1 — Apresiasi Musik"
+        ]
+      },
+      "Praktik musik dalam beragam konteks": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Unit 2 — Ragam Instrumen Musik"
+        ]
+      }
+    },
+    "sub_materi": {
+      "Ragam instrumen musik dan sistem penalaannya": [
+        "Murid mampu mengidentifikasi jenis-jenis instrumen musik berdasarkan sistem penalaannya melalui pengamatan bentuk dan cara kerja instrumen.",
+        "Murid mampu membedakan sistem penalaan instrumen musik Barat dan instrumen musik tradisi melalui analisis contoh dan diskusi kelompok.",
+        "Murid mampu menjelaskan perkembangan instrumen musik elektrofon seiring perkembangan teknologi melalui kajian sumber dan presentasi."
+      ],
+      "Ragam musik Indonesia dan konteks budayanya": [
+        "Murid mampu mengidentifikasi ragam musik yang ada di Indonesia melalui kegiatan mendengarkan dan kajian perkembangan musik Indonesia.",
+        "Murid mampu menjelaskan era musik Indonesia dan ciri tiap eranya melalui analisis contoh karya dan diskusi kelompok.",
+        "Murid mampu mengategorikan ragam musik Indonesia berdasarkan era dan konteks budayanya melalui penyusunan peta perkembangan musik."
+      ],
+      "Praktik musik dalam beragam konteks": [
+        "Murid mampu memainkan instrumen musik secara individu berdasarkan jenis dan sistem penalaannya melalui latihan gitar dan cajon secara terbimbing.",
+        "Murid mampu mengolaborasikan instrumen musik yang dimainkan dengan instrumen musik lain melalui latihan ansambel kecil secara berkelompok.",
+        "Murid mampu menyesuaikan praktik bermusik dengan konteks dan kebutuhan yang berbeda melalui diskusi dan simulasi situasi penampilan."
+      ]
+    }
+  },
+  "MUS-13": {
+    "nama": "Ansambel musik remaja menggunakan karya musik mancanegara",
+    "cp_target": "Murid mampu menyajikan ansambel musik remaja menggunakan karya musik mancanegara dengan teknologi yang sesuai kondisi setempat.",
+    "suggested_profil": [
+      "Kolaborasi",
+      "Kreativitas",
+      "Komunikasi"
+    ],
+    "suggested_asesmen_formatif": [
+      "Rubrik Observasi Kinerja Kelompok",
+      "Jurnal Refleksi Mandiri"
+    ],
+    "suggested_asesmen_sumatif": [
+      "Esai Studi Kasus (SOLO Taxonomy)",
+      "Pilihan Ganda Kontekstual (HOTS)"
+    ],
+    "buku": {
+      "Mengenal ansambel musik remaja dan karya musik mancanegara": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab III — Menyajikan Musik"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Menyajikan ansambel musik remaja": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab III — Menyajikan Musik"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Ansambel remaja dengan praktik seni lain dan teknologi": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab III — Menyajikan Musik"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "sub_materi": {
+      "Mengenal ansambel musik remaja dan karya musik mancanegara": [
+        "Murid mampu menjelaskan pengertian dan fungsi ansambel musik remaja melalui kajian sumber dan diskusi kelompok.",
+        "Murid mampu mengidentifikasi karya musik mancanegara yang sesuai untuk ansambel remaja melalui kegiatan mendengarkan dan analisis contoh karya.",
+        "Murid mampu membandingkan ansambel musik remaja dengan bentuk penyajian musik lain melalui analisis susunan pemain dan perannya."
+      ],
+      "Menyajikan ansambel musik remaja": [
+        "Murid mampu memainkan perannya dalam ansambel musik remaja melalui latihan instrumen atau vokal sesuai pembagian tugas kelompok.",
+        "Murid mampu menyajikan ansambel musik remaja menggunakan karya musik mancanegara melalui latihan bersama dan penampilan di depan kelas.",
+        "Murid mampu menunjukkan tanggung jawab individu dalam permainan musik bersama melalui pembiasaan latihan dan evaluasi kelompok."
+      ],
+      "Ansambel remaja dengan praktik seni lain dan teknologi": [
+        "Murid mampu menjelaskan keterlibatan praktik seni lain dalam penyajian ansambel musik remaja melalui analisis contoh pergelaran dan diskusi kelompok.",
+        "Murid mampu memanfaatkan teknologi yang sesuai dalam penyajian ansambel musik remaja melalui latihan penggunaan perangkat elektronik sederhana.",
+        "Murid mampu menyajikan ansambel musik remaja dengan memadukan praktik seni lain melalui perencanaan dan penampilan kolaboratif."
+      ]
+    }
+  },
+  "MUS-14": {
+    "nama": "Karya kolaborasi dengan menerapkan manajemen pementasan",
+    "cp_target": "Murid mampu menciptakan, menyajikan dan mendokumentasikan karya kolaborasi dengan menerapkan manajemen pementasan.",
+    "suggested_profil": [
+      "Kreativitas",
+      "Kolaborasi",
+      "Kemandirian"
+    ],
+    "suggested_asesmen_formatif": [
+      "Rubrik Produk Kreatif (Poster/Video)",
+      "Rubrik Observasi Kinerja Kelompok"
+    ],
+    "suggested_asesmen_sumatif": [
+      "Esai Studi Kasus (SOLO Taxonomy)",
+      "Pilihan Ganda Kontekstual (HOTS)"
+    ],
+    "buku": {
+      "Merancang karya kolaborasi": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab IV — Kreasi Musik"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Manajemen pementasan: pengorganisasian dan tim kerja": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab III — Menyajikan Musik"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Menyajikan dan mendokumentasikan karya kolaborasi dalam pergelaran": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab III — Menyajikan Musik"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "sub_materi": {
+      "Merancang karya kolaborasi": [
+        "Murid mampu menjelaskan teknik berkarya musik secara kolaboratif melalui kajian sumber dan diskusi kelompok.",
+        "Murid mampu merancang karya musik kolaborasi yang autentik melalui penyusunan gagasan, notasi, dan aransemen lagu secara berkelompok.",
+        "Murid mampu mengaransemen lagu sederhana untuk sajian kolaboratif melalui latihan pemberian akor dan pembagian peran pemain."
+      ],
+      "Manajemen pementasan: pengorganisasian dan tim kerja": [
+        "Murid mampu menjelaskan tata cara manajemen pergelaran musik melalui kajian contoh pergelaran dan diskusi kelompok.",
+        "Murid mampu mengorganisasi sebuah pergelaran musik melalui pembentukan kepanitiaan dan pembagian tugas pokok dan fungsi tiap anggota.",
+        "Murid mampu menentukan tema dan karya musik yang akan ditampilkan dalam pergelaran melalui musyawarah kelompok dan pertimbangan kemampuan."
+      ],
+      "Menyajikan dan mendokumentasikan karya kolaborasi dalam pergelaran": [
+        "Murid mampu menyajikan karya kolaborasi dalam pergelaran musik melalui penampilan yang terencana sesuai tata cara manajemen pergelaran.",
+        "Murid mampu mendokumentasikan karya kolaborasi dan kinerja panitia melalui pencatatan, foto, dan rekaman selama pergelaran berlangsung.",
+        "Murid mampu mengevaluasi hasil karya kolaborasi dan penerapan manajemen pementasan melalui refleksi kelompok dan umpan balik penonton."
+      ]
+    }
+  },
+  "MUS-15": {
+    "nama": "Penghayatan kegiatan bermusik dalam kehidupan sehari-hari",
+    "cp_target": "Murid mampu menghayati kegiatan bermusik yang kolaboratif dan kompleks, memperluas pengalaman, meningkatkan keterampilan bermain musik, serta penerapannya dalam kehidupan sehari-hari.",
+    "suggested_profil": [
+      "Keimanan dan Ketakwaan kepada Tuhan Yang Maha Esa",
+      "Kewargaan",
+      "Penalaran Kritis"
+    ],
+    "suggested_asesmen_formatif": [
+      "Jurnal Refleksi Mandiri",
+      "LKPD"
+    ],
+    "suggested_asesmen_sumatif": [
+      "Esai Studi Kasus (SOLO Taxonomy)",
+      "Pilihan Ganda Kontekstual (HOTS)"
+    ],
+    "buku": {
+      "Etika dan estetika musik dalam kehidupan": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab II — Mengapresiasi Musik"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Menghayati kegiatan bermusik yang kolaboratif dan kompleks": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Unit 1 — Apresiasi Musik"
+        ]
+      },
+      "Karya komponis Indonesia dan persatuan bangsa": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Unit 3 — Komponis Indonesia"
+        ]
+      }
+    },
+    "sub_materi": {
+      "Etika dan estetika musik dalam kehidupan": [
+        "Murid mampu menjelaskan etika dan estetika musik dalam membentuk identitas dan kesejahteraan emosional melalui analisis contoh dan diskusi kelompok.",
+        "Murid mampu mengidentifikasi dampak positif etika dan estetika musik bagi individu dan masyarakat melalui kajian kasus dan presentasi kelompok.",
+        "Murid mampu menerapkan etika dan estetika dalam praktik bermusik melalui pembiasaan sikap apresiatif dan refleksi pengalaman bermusik."
+      ],
+      "Menghayati kegiatan bermusik yang kolaboratif dan kompleks": [
+        "Murid mampu menjelaskan makna apresiasi musik sebagai bentuk penghayatan melalui analisis definisi dan contoh pengalaman apresiatif.",
+        "Murid mampu mengapresiasi pertunjukan karya seni yang berdampak pada perkembangan karakter diri sendiri dan sesama melalui pengamatan dan refleksi tertulis.",
+        "Murid mampu menunjukkan sikap apresiatif terhadap karya musik orang lain melalui pemberian penilaian yang santun dan membangun."
+      ],
+      "Karya komponis Indonesia dan persatuan bangsa": [
+        "Murid mampu mengidentifikasi komponis Indonesia dari berbagai era melalui kajian sejarah komponis dan karya-karyanya.",
+        "Murid mampu menjelaskan karya komponis Indonesia yang membangun persatuan dan kesatuan bangsa melalui analisis konteks dan pesan karyanya.",
+        "Murid mampu mengapresiasi karya komponis Indonesia sebagai warisan budaya bangsa melalui presentasi dan refleksi tentang nilai karya."
+      ]
+    }
+  }
+}

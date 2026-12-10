@@ -1,0 +1,710 @@
+{
+  "ENG-01": {
+    "buku": {
+      "Mendeskripsikan Atlet": {
+        "X": [
+          "Buku X Bab 1 — Great Athletes"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Mendeskripsikan Tempat": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Unit 2 — Love Your Environment"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "cp_target": "Murid memahami dan menganalisis informasi dari teks deskriptif lisan, tulis, atau multimodal, lalu mengomunikasikan gagasan melalui teks deskriptif dengan struktur dan unsur kebahasaan yang tepat (Fase E); pada Fase F murid mengevaluasi informasi tersurat dan tersirat dari teks deskriptif dan mempresentasikannya secara multimodal.",
+    "nama": "Teks Deskriptif",
+    "sub_materi": {
+      "Mendeskripsikan Atlet": [
+        "Murid mengidentifikasi konteks, gagasan utama, dan informasi rinci dari teks deskriptif lisan dan tulis tentang atlet melalui kegiatan menyimak dan membaca teks multimodal.",
+        "Murid menganalisis struktur organisasi (identification–description) dan unsur kebahasaan teks deskriptif tentang atlet melalui diskusi kelompok dan pemetaan ciri bahasa.",
+        "Murid menulis teks deskriptif tentang atlet pilihannya dengan struktur dan unsur kebahasaan yang tepat melalui penerapan siklus berbasis teks (BKoF–MoT–JCoT–ICoT).",
+        "Murid mempresentasikan teks deskriptif tentang atlet secara lisan melalui presentasi dengan media visual yang menarik."
+      ],
+      "Mendeskripsikan Tempat": [
+        "Murid mengidentifikasi gagasan utama dan tujuan penulis dalam teks deskriptif tentang suatu tempat melalui kegiatan membaca dan memirsa teks multimodal.",
+        "Murid menganalisis penggunaan pancaindra dan adjective clause dalam teks deskriptif tentang tempat melalui kegiatan mengidentifikasi ciri kebahasaan pada model teks.",
+        "Murid menulis teks deskriptif tentang tempat yang menarik dikunjungi dengan kosakata pancaindra dan adjective clause yang tepat melalui kerja kelompok dan revisi berdasarkan umpan balik.",
+        "Murid mempresentasikan teks deskriptif tentang tempat melalui poster digital atau nondigital dengan penyampaian yang jelas dan menarik."
+      ]
+    },
+    "suggested_asesmen_formatif": [
+      "Lembar Kerja Analisis Teks Deskriptif",
+      "Observasi Presentasi Deskripsi"
+    ],
+    "suggested_asesmen_sumatif": [
+      "Tes Menulis Teks Deskriptif",
+      "Rubrik Presentasi Deskripsi"
+    ],
+    "suggested_profil": [
+      "Penalaran Kritis",
+      "Komunikasi",
+      "Kreativitas",
+      "Kemandirian"
+    ]
+  },
+  "ENG-02": {
+    "buku": {
+      "Menceritakan Pengalaman Menonton Acara Olahraga": {
+        "X": [
+          "Buku X Bab 2 — Sports Events"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "cp_target": "Murid memahami alur informasi, gagasan utama, dan informasi rinci dari teks recount lisan dan tulis tentang pengalaman sehari-hari, lalu mengomunikasikan pengalamannya melalui teks recount dengan struktur dan unsur kebahasaan yang tepat (Fase E).",
+    "nama": "Teks Recount",
+    "sub_materi": {
+      "Menceritakan Pengalaman Menonton Acara Olahraga": [
+        "Murid mengidentifikasi konteks, gagasan utama, dan informasi rinci dari teks recount lisan dan tulis tentang acara olahraga melalui kegiatan menyimak dan membaca teks multimodal.",
+        "Murid menganalisis struktur organisasi (orientation–events–reorientation) dan unsur kebahasaan teks recount melalui diskusi dan pemetaan ciri bahasa pada model teks.",
+        "Murid menulis teks recount tentang pengalaman menonton acara olahraga dengan simple past tense dan adverbs of time yang tepat melalui penerapan siklus berbasis teks.",
+        "Murid menceritakan kembali pengalaman menonton acara olahraga secara lisan melalui presentasi dengan urutan peristiwa yang runtut."
+      ]
+    },
+    "suggested_asesmen_formatif": [
+      "Lembar Kerja Analisis Teks Recount",
+      "Jurnal Refleksi Pengalaman"
+    ],
+    "suggested_asesmen_sumatif": [
+      "Tes Menulis Teks Recount",
+      "Rubrik Presentasi Cerita"
+    ],
+    "suggested_profil": [
+      "Penalaran Kritis",
+      "Komunikasi",
+      "Kemandirian",
+      "Kolaborasi"
+    ]
+  },
+  "ENG-03": {
+    "buku": {
+      "Prosedur Makan Sehat": {
+        "X": [
+          "Buku X Bab 4 — Healthy Foods"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Prosedur Mengelola Keuangan Pribadi": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Unit 5 — Personal Money Management"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Prosedur Menjaga Kesehatan": {
+        "X": [
+          "Buku X Bab 3 — Sports and Health"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "cp_target": "Murid memahami dan menganalisis informasi dari teks prosedur lisan, tulis, atau multimodal, lalu mengomunikasikan gagasan melalui teks prosedur dengan struktur dan unsur kebahasaan yang tepat (Fase E); pada Fase F murid mengevaluasi informasi dari teks prosedur dan mempresentasikannya secara multimodal.",
+    "nama": "Teks Prosedur",
+    "sub_materi": {
+      "Prosedur Makan Sehat": [
+        "Murid mengidentifikasi konteks, gagasan utama, dan informasi rinci dari teks prosedur tentang makanan sehat melalui kegiatan menyimak dan membaca teks multimodal.",
+        "Murid menganalisis penggunaan modal (had better, should, must) dan kalimat imperatif dalam teks prosedur tentang makanan sehat melalui kegiatan mengidentifikasi ciri kebahasaan pada model teks.",
+        "Murid menulis teks prosedur tentang cara makan sehat dengan struktur dan unsur kebahasaan yang tepat melalui kerja kelompok dan revisi berdasarkan umpan balik.",
+        "Murid mempresentasikan teks prosedur tentang makan sehat melalui tantangan lima hari makan sehat dengan penyampaian yang meyakinkan."
+      ],
+      "Prosedur Mengelola Keuangan Pribadi": [
+        "Murid mengidentifikasi jenis ungkapan yang digunakan dalam teks prosedur tentang pengelolaan keuangan pribadi melalui kegiatan menyimak percakapan dan teks multimodal.",
+        "Murid menganalisis struktur generik dan unsur kebahasaan teks prosedur tentang keuangan pribadi melalui kegiatan membaca model teks dan pemetaan kalimat imperatif serta degrees of comparison.",
+        "Murid menulis teks prosedur tentang pengelolaan keuangan (misalnya cara menabung atau bertransaksi di ATM) dengan struktur dan unsur kebahasaan yang tepat melalui penerapan siklus berbasis teks.",
+        "Murid mempresentasikan teks prosedur tentang pengelolaan keuangan pribadi melalui poster dengan penyampaian langkah yang jelas dan runtut."
+      ],
+      "Prosedur Menjaga Kesehatan": [
+        "Murid mengidentifikasi konteks, gagasan utama, dan informasi rinci dari teks prosedur lisan dan tulis tentang menjaga kesehatan melalui kegiatan menyimak dan membaca teks multimodal.",
+        "Murid menganalisis struktur organisasi (goal–materials–steps) dan unsur kebahasaan teks prosedur melalui diskusi kelompok dan pemetaan kalimat imperatif.",
+        "Murid menulis teks prosedur berisi kiat menjaga kesehatan dengan kalimat imperatif dan penanda urutan yang tepat melalui penerapan siklus berbasis teks.",
+        "Murid mendemonstrasikan kiat menjaga kesehatan secara lisan melalui presentasi langkah-langkah prosedur yang jelas dan runtut."
+      ]
+    },
+    "suggested_asesmen_formatif": [
+      "Lembar Kerja Analisis Teks Prosedur",
+      "Observasi Demonstrasi Prosedur"
+    ],
+    "suggested_asesmen_sumatif": [
+      "Tes Menulis Teks Prosedur",
+      "Rubrik Demonstrasi Prosedur"
+    ],
+    "suggested_profil": [
+      "Penalaran Kritis",
+      "Kemandirian",
+      "Kolaborasi",
+      "Komunikasi"
+    ]
+  },
+  "ENG-04": {
+    "buku": {
+      "Fractured Stories": {
+        "X": [
+          "Buku X Bab 6 — Fractured Stories"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Narasi tentang Energi Terbarukan": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Unit 1 — Narrative Text: The Story of a Friendly Future"
+        ]
+      },
+      "Narasi tentang Tokoh Lingkungan": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Unit 4 — Indonesian Environmental Figures"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "cp_target": "Murid memahami dan menganalisis informasi dari teks naratif lisan, tulis, atau multimodal, lalu mengomunikasikan gagasan melalui teks naratif dengan struktur dan unsur kebahasaan yang tepat (Fase E); pada Fase F murid mengevaluasi informasi tersurat dan tersirat dari teks naratif dan menceritakannya kembali secara multimodal.",
+    "nama": "Teks Naratif",
+    "sub_materi": {
+      "Fractured Stories": [
+        "Murid mengidentifikasi konteks, gagasan utama, dan informasi rinci dari teks naratif lisan dan tulis tentang fractured stories melalui kegiatan menyimak dan membaca teks multimodal.",
+        "Murid menganalisis unsur naratif (plot, characters, point of view) serta struktur organisasi (orientation–complication–resolution) teks naratif melalui diskusi kelompok dan pemetaan model teks.",
+        "Murid menulis teks naratif fractured story dengan past tense dan conditional sentence yang tepat melalui penerapan siklus berbasis teks.",
+        "Murid menceritakan kembali fractured story secara lisan melalui buku bergambar dengan penyampaian yang ekspresif dan runtut."
+      ],
+      "Narasi tentang Energi Terbarukan": [
+        "Murid mengidentifikasi alur informasi secara keseluruhan dari teks naratif lisan tentang energi terbarukan melalui kegiatan menyimak percakapan dan video.",
+        "Murid mengevaluasi informasi tersurat dan tersirat dari teks naratif tulis tentang energi terbarukan melalui kegiatan membaca dan analisis teks multimodal.",
+        "Murid menulis teks naratif sederhana tentang energi terbarukan dengan past tense dan action verbs yang tepat melalui penerapan siklus berbasis teks.",
+        "Murid menceritakan kembali teks naratif tentang energi terbarukan melalui role play dengan pengucapan dan intonasi yang tepat."
+      ],
+      "Narasi tentang Tokoh Lingkungan": [
+        "Murid mengidentifikasi gagasan utama dan tujuan penulis dalam teks naratif tentang tokoh lingkungan melalui kegiatan membaca teks multimodal.",
+        "Murid menganalisis struktur naratif linear dan penggunaan simple past tense dalam teks naratif tentang tokoh lingkungan melalui kegiatan memetakan model teks dan menyusun pertanyaan WH.",
+        "Murid menulis teks naratif linear tentang tokoh lingkungan dengan simple past tense yang tepat melalui kerja kelompok dan revisi berdasarkan umpan balik.",
+        "Murid mempresentasikan teks naratif tentang tokoh lingkungan melalui poster digital atau nondigital dengan penyampaian yang menarik."
+      ]
+    },
+    "suggested_asesmen_formatif": [
+      "Lembar Kerja Analisis Unsur Naratif",
+      "Jurnal Refleksi Cerita"
+    ],
+    "suggested_asesmen_sumatif": [
+      "Tes Menulis Teks Naratif",
+      "Rubrik Bercerita"
+    ],
+    "suggested_profil": [
+      "Kreativitas",
+      "Komunikasi",
+      "Penalaran Kritis",
+      "Kemandirian"
+    ]
+  },
+  "ENG-05": {
+    "buku": {
+      "Eksposisi Analitis tentang Grafiti": {
+        "X": [
+          "Buku X Bab 5 — Graffiti"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Eksposisi Analitis tentang Hidup Sehat": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Unit 3 — Healthy Life for a Healthy Future"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Eksposisi Hortatori tentang Netiket": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Unit 3 — Hortatory Exposition: Netiquette"
+        ]
+      }
+    },
+    "cp_target": "Murid memahami dan menganalisis informasi dari teks eksposisi lisan, tulis, atau multimodal serta mengungkapkan dan mempertahankan pendapat, lalu mengomunikasikan gagasan melalui teks eksposisi dengan struktur dan unsur kebahasaan yang tepat dan kompleks (Fase E dan F).",
+    "nama": "Teks Eksposisi",
+    "sub_materi": {
+      "Eksposisi Analitis tentang Grafiti": [
+        "Murid mengidentifikasi konteks, gagasan utama, dan informasi rinci dari teks ekspositori lisan dan tulis tentang grafiti melalui kegiatan menyimak dan membaca teks multimodal.",
+        "Murid menganalisis struktur organisasi (thesis–arguments–reiteration) dan unsur kebahasaan teks eksposisi analitis melalui diskusi kelompok dan pemetaan model teks.",
+        "Murid mengungkapkan dan mempertahankan pendapat tentang grafiti melalui diskusi dan survei dengan ungkapan giving opinion yang santun.",
+        "Murid menulis teks eksposisi analitis tentang grafiti dengan struktur dan unsur kebahasaan yang tepat melalui penerapan siklus berbasis teks dan presentasi esai singkat."
+      ],
+      "Eksposisi Analitis tentang Hidup Sehat": [
+        "Murid mengidentifikasi ungkapan giving and defending opinion dalam percakapan transaksional tentang hidup sehat melalui kegiatan menyimak dialog.",
+        "Murid menganalisis gagasan utama dan tujuan penulis dalam teks eksposisi analitis tentang hidup sehat melalui kegiatan membaca dan pemetaan thesis serta argumen.",
+        "Murid menulis teks eksposisi analitis tentang hidup sehat dengan simple present tense dan conjunction yang tepat melalui penerapan siklus berbasis teks.",
+        "Murid mendemonstrasikan teks eksposisi analitis tentang hidup sehat melalui debat kelompok dengan argumen yang logis dan santun."
+      ],
+      "Eksposisi Hortatori tentang Netiket": [
+        "Murid mengidentifikasi alur informasi secara keseluruhan dari teks lisan tentang netiket melalui kegiatan menyimak dialog tentang media sosial.",
+        "Murid mengevaluasi informasi tersurat dan tersirat dari teks eksposisi hortatori tulis tentang netiket melalui kegiatan membaca teks multimodal dan analisis infografik.",
+        "Murid menulis teks eksposisi hortatori tentang netiket dengan present tense dan emotive phrases yang tepat melalui penerapan siklus berbasis teks.",
+        "Murid mempresentasikan teks eksposisi hortatori tentang netiket melalui presentasi kelompok berbasis infografik dengan argumen yang meyakinkan."
+      ]
+    },
+    "suggested_asesmen_formatif": [
+      "Lembar Kerja Analisis Teks Eksposisi",
+      "Observasi Debat"
+    ],
+    "suggested_asesmen_sumatif": [
+      "Tes Menulis Teks Eksposisi",
+      "Rubrik Debat"
+    ],
+    "suggested_profil": [
+      "Penalaran Kritis",
+      "Komunikasi",
+      "Kolaborasi",
+      "Kewargaan"
+    ]
+  },
+  "ENG-06": {
+    "buku": {
+      "Teks Argumentatif tentang Uang Elektronik": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Unit 2 — Argumentative Text: E-Money"
+        ]
+      },
+      "Teks Diskusi tentang Jejak Karbon": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Unit 4 — Discussion Text: Carbon Footprints"
+        ]
+      }
+    },
+    "cp_target": "Murid mengevaluasi informasi tersurat dan tersirat dari teks argumentatif dan diskusi tentang isu terkini, lalu mengungkapkan dan mempertahankan argumen melalui teks argumentatif dan diskusi dengan struktur dan unsur kebahasaan yang tepat dan kompleks (Fase F).",
+    "nama": "Teks Argumentatif dan Diskusi",
+    "sub_materi": {
+      "Teks Argumentatif tentang Uang Elektronik": [
+        "Murid mengidentifikasi alur informasi secara keseluruhan dari podcast tentang uang elektronik melalui kegiatan menyimak teks lisan.",
+        "Murid mengevaluasi informasi tersurat dan tersirat dari teks argumentatif tulis tentang uang elektronik melalui kegiatan membaca dan analisis argumen pro dan kontra.",
+        "Murid menulis teks argumentatif tentang uang elektronik dengan modal auxiliaries, temporal connectives, dan technical terms yang tepat melalui penerapan siklus berbasis teks.",
+        "Murid mempertahankan argumen tentang uang elektronik melalui presentasi dalam media pilihan dengan penyampaian pendapat yang logis dan santun."
+      ],
+      "Teks Diskusi tentang Jejak Karbon": [
+        "Murid mengidentifikasi alur informasi secara keseluruhan dari dialog tentang jejak karbon melalui kegiatan menyimak percakapan.",
+        "Murid mengevaluasi informasi tersurat dan tersirat dari teks diskusi tulis tentang jejak karbon melalui kegiatan membaca teks multimodal dan wawancara teman.",
+        "Murid menulis teks diskusi tentang jejak karbon dengan generic participants, thinking verbs, modality, contrastive conjunction, dan passive voice yang tepat melalui penerapan siklus berbasis teks.",
+        "Murid mempresentasikan teks diskusi tentang jejak karbon melalui presentasi kelompok dengan penyajian dua sisi argumen yang seimbang."
+      ]
+    },
+    "suggested_asesmen_formatif": [
+      "Lembar Kerja Analisis Argumen",
+      "Observasi Diskusi"
+    ],
+    "suggested_asesmen_sumatif": [
+      "Tes Menulis Teks Argumentatif/Diskusi",
+      "Rubrik Presentasi Argumen"
+    ],
+    "suggested_profil": [
+      "Penalaran Kritis",
+      "Komunikasi",
+      "Kewargaan",
+      "Kolaborasi"
+    ]
+  },
+  "ENG-07": {
+    "buku": {
+      "Teks News Item": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Teks Report": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "cp_target": "Murid memahami alur informasi dan menganalisis informasi tersurat dan tersirat dari teks report dan news item lisan, tulis, atau multimodal, lalu mengomunikasikan gagasan melalui teks report dan news item dengan struktur dan unsur kebahasaan yang tepat (Fase E dan F).",
+    "nama": "Teks Report dan News Item",
+    "sub_materi": {
+      "Teks News Item": [
+        "Murid mengidentifikasi alur informasi secara keseluruhan dari teks news item lisan tentang peristiwa terkini melalui kegiatan menyimak berita multimodal.",
+        "Murid mengevaluasi informasi tersurat dan tersirat dari teks news item tulis melalui kegiatan membaca dan analisis struktur newsworthy event, background, dan sources.",
+        "Murid menulis dan mempresentasikan teks news item tentang peristiwa di lingkungan sekolah dengan struktur dan unsur kebahasaan yang tepat melalui penerapan siklus berbasis teks."
+      ],
+      "Teks Report": [
+        "Murid mengidentifikasi konteks, gagasan utama, dan informasi tersurat dari teks report tentang topik sehari-hari melalui kegiatan menyimak dan membaca teks multimodal.",
+        "Murid menganalisis struktur organisasi (general classification–description) dan unsur kebahasaan teks report melalui diskusi kelompok dan pemetaan model teks.",
+        "Murid menulis dan mempresentasikan teks report tentang topik sehari-hari dengan simple present tense yang tepat melalui penerapan siklus berbasis teks."
+      ]
+    },
+    "suggested_asesmen_formatif": [
+      "Lembar Kerja Analisis Teks Report/News Item",
+      "Jurnal Refleksi Berita"
+    ],
+    "suggested_asesmen_sumatif": [
+      "Tes Menulis Teks Report/News Item",
+      "Rubrik Presentasi Berita"
+    ],
+    "suggested_profil": [
+      "Penalaran Kritis",
+      "Komunikasi",
+      "Kewargaan",
+      "Kemandirian"
+    ]
+  },
+  "ENG-08": {
+    "buku": {
+      "Advertisement": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Announcement": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Invitation": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Personal Letter": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Poster Kampanye Kesehatan": {
+        "X": [
+          "Buku X Bab 3 — Sports and Health (proyek poster kampanye kesehatan)"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "cp_target": "Murid memahami alur informasi dari teks fungsional pendek (announcement, letter, advertisement, invitation, poster) lisan, tulis, atau multimodal, lalu mengomunikasikan gagasan melalui teks fungsional pendek dengan struktur dan unsur kebahasaan yang tepat (Fase E).",
+    "nama": "Teks Fungsional Pendek",
+    "sub_materi": {
+      "Advertisement": [
+        "Murid mengidentifikasi konteks, gagasan utama, dan informasi tersurat dan tersirat dari teks advertisement melalui kegiatan membaca dan memirsa teks multimodal.",
+        "Murid menganalisis struktur organisasi dan unsur kebahasaan teks advertisement melalui diskusi kelompok dan pemetaan model teks.",
+        "Murid menulis dan mempresentasikan advertisement tentang produk atau kegiatan sekolah dengan bahasa persuasif yang tepat melalui penerapan siklus berbasis teks."
+      ],
+      "Announcement": [
+        "Murid mengidentifikasi konteks, gagasan utama, dan informasi rinci dari teks announcement tentang kegiatan sekolah melalui kegiatan menyimak dan membaca teks multimodal.",
+        "Murid menganalisis struktur organisasi dan unsur kebahasaan teks announcement melalui diskusi kelompok dan pemetaan model teks.",
+        "Murid menulis dan menyampaikan announcement tentang kegiatan sekolah dengan bahasa yang singkat, jelas, dan tepat melalui penerapan siklus berbasis teks."
+      ],
+      "Invitation": [
+        "Murid mengidentifikasi konteks, gagasan utama, dan informasi rinci dari teks invitation melalui kegiatan menyimak dan membaca teks multimodal.",
+        "Murid menganalisis struktur organisasi dan unsur kebahasaan teks invitation melalui diskusi kelompok dan pemetaan model teks.",
+        "Murid menulis invitation untuk acara sekolah dengan struktur dan unsur kebahasaan yang tepat melalui penerapan siklus berbasis teks."
+      ],
+      "Personal Letter": [
+        "Murid mengidentifikasi konteks, gagasan utama, dan informasi rinci dari personal letter melalui kegiatan membaca teks tulis dan multimodal.",
+        "Murid menganalisis struktur organisasi dan unsur kebahasaan personal letter melalui diskusi kelompok dan pemetaan model teks.",
+        "Murid menulis personal letter kepada teman atau keluarga dengan struktur dan unsur kebahasaan yang tepat melalui penerapan siklus berbasis teks."
+      ],
+      "Poster Kampanye Kesehatan": [
+        "Murid mengidentifikasi konteks, gagasan utama, dan informasi rinci dari poster kampanye kesehatan melalui kegiatan membaca dan memirsa teks multimodal.",
+        "Murid menganalisis unsur visual dan kebahasaan poster kampanye kesehatan melalui diskusi kelompok dan pemetaan model poster.",
+        "Murid membuat dan mempresentasikan poster kampanye kesehatan dengan pesan yang jelas, visual yang menarik, dan bahasa yang tepat melalui kerja kelompok."
+      ]
+    },
+    "suggested_asesmen_formatif": [
+      "Lembar Kerja Analisis Teks Fungsional",
+      "Observasi Presentasi Teks"
+    ],
+    "suggested_asesmen_sumatif": [
+      "Tes Menulis Teks Fungsional",
+      "Rubrik Produk Teks Fungsional"
+    ],
+    "suggested_profil": [
+      "Komunikasi",
+      "Kreativitas",
+      "Kolaborasi",
+      "Kemandirian"
+    ]
+  },
+  "ENG-09": {
+    "buku": {
+      "Agreement & Disagreement": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Unit 1 — Digital Literacies and My Identities"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Asking & Giving Opinion": {
+        "X": [
+          "Buku X Bab 5 — Graffiti (expressions for giving opinions)"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Asking Questions to Clarify Information": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Unit 1 — Digital Literacies and My Identities (subject questions)"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Comparing & Contrasting": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Unit 5 — Personal Money Management"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Congratulating & Complimenting": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Giving & Defending Opinion": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Unit 3 — Healthy Life for a Healthy Future"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Justifying Personal Preferences": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Opening & Closing Conversation": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Starting, Continuing & Ending a Transactional Conversation": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Unit 4 — Indonesian Environmental Figures"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Thanking & Responding": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "cp_target": "Murid memahami alur informasi dari percakapan transaksional dan menggunakan bahasa Inggris untuk mengungkapkan pendapat serta mempertahankan argumen tentang topik sehari-hari atau isu terkini (Fase E); pada Fase F murid mempertahankan argumen tentang isu terkini dengan bahasa Inggris yang tepat dan santun.",
+    "nama": "Ungkapan Interpersonal",
+    "sub_materi": {
+      "Agreement & Disagreement": [
+        "Murid mengategorikan ungkapan stating opinions, agreeing, dan disagreeing dalam percakapan transaksional lisan melalui kegiatan menyimak dialog.",
+        "Murid menganalisis perbedaan ungkapan setuju dan tidak setuju dalam berbagai konteks melalui diskusi kelompok dan pemetaan model percakapan.",
+        "Murid menggunakan ungkapan stating opinions, agreeing, dan disagreeing secara tepat melalui percakapan transaksional dengan teman sebaya."
+      ],
+      "Asking & Giving Opinion": [
+        "Murid mengidentifikasi ungkapan asking dan giving opinion dalam teks lisan dan tulis tentang grafiti melalui kegiatan menyimak dan membaca teks multimodal.",
+        "Murid menganalisis fungsi sosial dan konteks penggunaan ungkapan asking dan giving opinion melalui diskusi kelompok dan survei pendapat teman.",
+        "Murid mengungkapkan dan mempertahankan pendapatnya tentang isu terkini melalui diskusi dengan ungkapan yang santun dan alasan yang logis."
+      ],
+      "Asking Questions to Clarify Information": [
+        "Murid mengidentifikasi pertanyaan klarifikasi (subject questions) dalam teks multimodal media sosial melalui kegiatan membaca dan memirsa.",
+        "Murid menganalisis fungsi subject questions untuk membuat caption media sosial lebih interaktif melalui diskusi kelompok dan pemetaan model teks.",
+        "Murid merumuskan subject questions untuk caption media sosial melalui penulisan caption yang interaktif dan menarik."
+      ],
+      "Comparing & Contrasting": [
+        "Murid mengidentifikasi ungkapan perbandingan (comparative dan superlative) dalam monolog dan dialog tentang pengelolaan keuangan pribadi melalui kegiatan menyimak.",
+        "Murid menganalisis penggunaan comparative dan superlative adjectives serta adverbs melalui kegiatan membandingkan gambar dan situasi.",
+        "Murid menggunakan ungkapan perbandingan secara tepat melalui dialog tentang pilihan keuangan pribadi dengan alasan yang jelas."
+      ],
+      "Congratulating & Complimenting": [
+        "Murid mengidentifikasi ungkapan congratulating dan complimenting dalam dialog sehari-hari melalui kegiatan menyimak percakapan lisan.",
+        "Murid menganalisis perbedaan ungkapan formal dan informal dalam congratulating dan complimenting melalui diskusi kelompok dan pemetaan model dialog.",
+        "Murid mempraktikkan ungkapan congratulating dan complimenting melalui role play dengan intonasi dan ekspresi yang sesuai konteks."
+      ],
+      "Giving & Defending Opinion": [
+        "Murid mengidentifikasi ungkapan giving dan defending opinion dalam percakapan transaksional tentang hidup sehat melalui kegiatan menyimak dialog.",
+        "Murid menganalisis strategi mempertahankan pendapat dengan bukti dan alasan melalui diskusi kelompok dan pemetaan model percakapan.",
+        "Murid mengungkapkan dan mempertahankan pendapatnya tentang hidup sehat melalui percakapan dengan argumen yang logis dan bahasa yang santun."
+      ],
+      "Justifying Personal Preferences": [
+        "Murid mengidentifikasi ungkapan untuk membenarkan preferensi pribadi dalam percakapan sehari-hari melalui kegiatan menyimak dialog lisan.",
+        "Murid menganalisis struktur alasan dan contoh pendukung dalam ungkapan justifying personal preferences melalui diskusi kelompok dan pemetaan model dialog.",
+        "Murid mempraktikkan ungkapan justifying personal preferences melalui percakapan dengan alasan yang logis dan bahasa yang santun."
+      ],
+      "Opening & Closing Conversation": [
+        "Murid mengidentifikasi ungkapan pembuka dan penutup percakapan dalam dialog sehari-hari melalui kegiatan menyimak percakapan lisan.",
+        "Murid menganalisis fungsi sosial dan konteks penggunaan ungkapan pembuka dan penutup percakapan melalui diskusi kelompok dan pemetaan model dialog.",
+        "Murid mempraktikkan ungkapan pembuka dan penutup percakapan melalui role play dengan pengucapan dan intonasi yang tepat."
+      ],
+      "Starting, Continuing & Ending a Transactional Conversation": [
+        "Murid mengidentifikasi ungkapan untuk memulai, melanjutkan, dan mengakhiri percakapan transaksional melalui kegiatan menyimak dialog.",
+        "Murid menganalisis fungsi dan konteks penggunaan ungkapan pembuka, lanjutan, dan penutup percakapan melalui diskusi kelompok dan pemetaan model dialog.",
+        "Murid mempraktikkan percakapan transaksional yang utuh melalui role play dengan ungkapan yang tepat dan intonasi yang sesuai."
+      ],
+      "Thanking & Responding": [
+        "Murid mengidentifikasi ungkapan thanking dan responding dalam dialog sehari-hari melalui kegiatan menyimak percakapan lisan.",
+        "Murid menganalisis fungsi sosial dan konteks penggunaan ungkapan thanking dan responding melalui diskusi kelompok dan pemetaan model dialog.",
+        "Murid mempraktikkan ungkapan thanking dan responding melalui role play dengan kesantunan dan intonasi yang tepat."
+      ]
+    },
+    "suggested_asesmen_formatif": [
+      "Lembar Kerja Analisis Ungkapan",
+      "Observasi Role Play"
+    ],
+    "suggested_asesmen_sumatif": [
+      "Tes Praktik Percakapan",
+      "Rubrik Role Play"
+    ],
+    "suggested_profil": [
+      "Komunikasi",
+      "Kolaborasi",
+      "Keimanan dan Ketakwaan kepada Tuhan Yang Maha Esa",
+      "Kemandirian"
+    ]
+  }
+}

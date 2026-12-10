@@ -1,0 +1,69 @@
+{
+  "IPS-01": {
+    "Atmosfer, Iklim, dan Cuaca": "Genap",
+    "Hidrosfer dan Pemanfaatan Sumber Daya Air": "Genap",
+    "Konsep Dasar, Aspek, dan Prinsip Geografi": "Ganjil",
+    "Litosfer: Tektonisme, Vulkanisme, dan Seisme": "Genap"
+  },
+  "IPS-02": {
+    "Penginderaan Jauh": "Ganjil",
+    "Peta sebagai Alat Kajian Geografi": "Ganjil",
+    "Sistem Informasi Geografis (SIG)": "Ganjil"
+  },
+  "IPS-03": {
+    "Bertindak Ekonomis: Skala Prioritas dan Biaya Peluang": "Ganjil",
+    "Kebutuhan Manusia dan Kelangkaan Sumber Daya": "Ganjil",
+    "Permintaan, Penawaran, dan Terbentuknya Harga Pasar": "Genap",
+    "Sejarah dan Pembagian Ilmu Ekonomi": "Ganjil"
+  },
+  "IPS-04": {
+    "Industri Keuangan Nonbank: Asuransi, Dana Pensiun, dan Lembaga Pembiayaan": "Genap",
+    "Lembaga Jasa Keuangan Khusus, Lembaga Keuangan Mikro, dan Pasar Modal": "Genap",
+    "Peran Bank dalam Kehidupan Masyarakat": "Genap"
+  },
+  "IPS-05": {
+    "Menyusun Laporan Keuangan Pribadi dan Ekonomi Digital": "Genap",
+    "Peran dan Fungsi Otoritas Jasa Keuangan (OJK)": "Genap",
+    "Risiko Keuangan dan Strategi Mitigasi": "Genap"
+  },
+  "IPS-06": {
+    "Definisi, Objek Kajian, dan Fungsi Sosiologi": "Ganjil",
+    "Pengantar Sosiologi: Sejarah Kelahiran dan Perkembangan": "Ganjil",
+    "Sosialisasi, Nilai, dan Norma Sosial": "Ganjil"
+  },
+  "IPS-07": {
+    "Gejala Sosial: Keluarga, Kependudukan, dan Lingkungan Hidup": "Genap",
+    "Ragam Gejala Sosial: Kemiskinan dan Kejahatan": "Genap",
+    "Status dan Peran Sosial": "Genap",
+    "Stratifikasi dan Mobilitas Sosial": "Genap"
+  },
+  "IPS-08": {
+    "Dampak Diferensiasi Sosial Budaya": "Genap",
+    "Diferensiasi Sosial Budaya: Suku Bangsa, Gender, dan Religi": "Genap",
+    "Mata Pencaharian dan Profesi dalam Masyarakat Multikultural": "Genap"
+  },
+  "IPS-09": {
+    "Konsep Dasar Ilmu Sejarah": "Ganjil",
+    "Manfaat Belajar Sejarah": "Ganjil",
+    "Mengenal Ilmu Sejarah": "Ganjil"
+  },
+  "IPS-10": {
+    "Penelitian Sejarah: Heuristik dan Verifikasi": "Ganjil",
+    "Penelitian Sejarah: Interpretasi dan Historiografi": "Ganjil",
+    "Penelitian Sosial: Pengantar, Metode, dan Etika": "Ganjil"
+  },
+  "IPS-11": {
+    "Kehidupan Masyarakat pada Masa Kerajaan Hindu–Buddha": "Genap",
+    "Kehidupan Masyarakat pada Masa Kerajaan Islam": "Genap",
+    "Peninggalan Budaya Masa Kerajaan Hindu–Buddha": "Genap",
+    "Peninggalan Budaya Masa Kerajaan Islam": "Genap"
+  },
+  "_catatan": "Pemetaan semester mengikuti urutan bab Buku Siswa: Bab 1-2 Ganjil (IPS-02, IPS-06, IPS-09, IPS-10, serta sub-materi IPS-01 dan IPS-03 yang bersumber dari Bab 1), Bab 3-4 Genap (IPS-04, IPS-05, IPS-07, IPS-08, IPS-11, serta sub-materi IPS-01 dan IPS-03 yang bersumber dari Bab 3-4). Tidak satu pun buku menyatakan pembagian semester secara eksplisit; pemetaan mengikuti urutan bab. Urutan materi mengikuti 11 butir ATP Panduan IPS Fase E (hlm. 83-85): 1 konsep dasar geografi dan geosfer; 2 teknologi geospasial; 3 hakikat ilmu ekonomi; 4 produk keuangan bank dan nonbank; 5 risiko keuangan dan laporan keuangan pribadi; 6 fungsi sosiologi; 7 status, peran, dan gejala sosial; 8 keragaman manusia dan budaya; 9 konsep dasar ilmu sejarah; 10 penelitian sejarah; 11 peristiwa Hindu-Buddha hingga Islam.",
+  "_tidak_pasti": [
+    "IPS-01 s.d. IPS-11 | seluruh sub-materi Kelas X | pembagian semester (Bab 1-2 Ganjil / Bab 3-4 Genap) — prakata dan isi Buku Siswa X tidak menyatakan pembagian semester secara eksplisit; pemetaan mengikuti urutan bab; konfirmasi ke ATP sekolah",
+    "IPS-01 | Konsep Dasar, Aspek, dan Prinsip Geografi (Bab 1, Ganjil) vs Litosfer / Atmosfer / Hidrosfer (Bab 3, Genap) | materi IPS-01 terbelah antar semester karena Bab 1 memperkenalkan konsep dasar geografi sedangkan Bab 3 membahas geosfer — bila ATP sekolah menempatkan IPS-01 utuh dalam satu semester, pemetaan ini perlu dikoreksi",
+    "IPS-03 | Sejarah dan Pembagian Ilmu Ekonomi; Kebutuhan Manusia dan Kelangkaan; Bertindak Ekonomis (Bab 1, Ganjil) vs Permintaan, Penawaran, dan Terbentuknya Harga Pasar (Bab 4, Genap) | materi IPS-03 terbelah antar semester karena mekanisme pasar dibahas di Bab 4 — bila ATP sekolah menempatkan IPS-03 utuh dalam satu semester, pemetaan ini perlu dikoreksi",
+    "IPS-10 | Penelitian Sosial: Pengantar, Metode, dan Etika | Bab II C 'Kekhasan Penelitian Geografi' terbagi dua materi: bagian metode (jenis penelitian, data, langkah penelitian) di sini (IPS-10), sedangkan bagian alat (§C.1 Peta, §C.2 Penginderaan Jauh, §C.3 SIG) di IPS-02 — jangan klaim Bab II C seluruhnya membahas salah satunya",
+    "IPS-04 | Lembaga Jasa Keuangan Khusus, Lembaga Keuangan Mikro, dan Pasar Modal | buku melompat dari §E.2 (IKNB) langsung ke §E.4 (OJK) lalu §E.5 (Laporan Keuangan Pribadi) — tidak ada §E.3; 'Pasar Modal' muncul sebagai anak-bagian di dalam §E.2; sub-materi ini mengikuti isi, bukan nomor yang hilang"
+  ]
+}

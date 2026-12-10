@@ -1,0 +1,310 @@
+{
+ "BIO-01": {
+  "buku": {
+   "Pembelahan Sel (Mitosis dan Meiosis)": {
+    "XI": [
+     "Tidak ada bab khusus — lihat §1.6"
+    ],
+    "XII": [
+     "Buku XII Bab 2 — Genetik dan Pewarisan Sifat"
+    ]
+   },
+   "Struktur dan Fungsi Organel Sel": {
+    "XI": [
+     "Buku XI Bab 1 — Menjelajah Sel"
+    ],
+    "XII": [
+     "Tidak ada bab khusus — lihat §1.6"
+    ]
+   }
+  },
+  "cp_target": "Murid mengaitkan hubungan antara struktur dan fungsi organel di dalam sel serta menerapkan prinsip tahapan pembelahan sel sebagai dasar pertumbuhan makhluk hidup.",
+  "nama": "Struktur dan Fungsi Organel Sel",
+  "sub_materi": {
+   "Pembelahan Sel (Mitosis dan Meiosis)": [
+    "Murid membedakan tahapan mitosis dan meiosis berdasarkan ciri dan hasil akhirnya melalui pengamatan gambar tahapan pembelahan sel dan diskusi kelompok.",
+    "Murid menganalisis peran pembelahan sel sebagai dasar pertumbuhan, perbaikan jaringan, dan pembentukan gamet melalui pengamatan preparat mitosis akar bawang merah.",
+    "Murid mengevaluasi risiko kesalahan pada proses pembelahan sel terhadap kesehatan, misalnya kanker, melalui analisis data dan studi kasus.",
+    "Murid mengomunikasikan hasil penyelidikan pembelahan sel melalui laporan proyek pengamatan dan presentasi di depan kelas."
+   ],
+   "Struktur dan Fungsi Organel Sel": [
+    "Murid mengidentifikasi struktur dan fungsi organel-organel sel hewan dan sel tumbuhan melalui pengamatan gambar/model sel dan perbandingan hasil pengamatan mikroskop.",
+    "Murid menganalisis keterkaitan antara struktur dan fungsi organel di dalam sel melalui diskusi kasus kerja sama organel dalam proses sekresi zat pelindung tubuh.",
+    "Murid mengevaluasi dampak gangguan fungsi salah satu organel terhadap kerja sel dan kesehatan tubuh melalui analisis studi kasus penyakit terkait organel.",
+    "Murid mengomunikasikan model kerja sama antarorganel dalam sel melalui pembuatan komik edukatif dan presentasi hasil diskusi kelompok."
+   ]
+  }
+ },
+ "BIO-02": {
+  "buku": {
+   "Metabolisme dan Peran Enzim": {
+    "XI": [
+     "Tidak ada bab khusus — lihat §1.6"
+    ],
+    "XII": [
+     "Buku XII Bab 1 — Enzim dan Metabolisme"
+    ]
+   },
+   "Pergerakan Zat melalui Membran Sel": {
+    "XI": [
+     "Buku XI Bab 2 — Pergerakan Zat melalui Membran Sel"
+    ],
+    "XII": [
+     "Tidak ada bab khusus — lihat §1.6"
+    ]
+   }
+  },
+  "cp_target": "Murid menerapkan prinsip-prinsip bioproses yang terjadi di dalam sel, mencakup pergerakan zat melalui membran sel serta metabolisme yang melibatkan enzim.",
+  "nama": "Bioproses pada Sel",
+  "sub_materi": {
+   "Metabolisme dan Peran Enzim": [
+    "Murid menjelaskan karakteristik enzim dan faktor-faktor yang memengaruhi kerja enzim melalui penyelidikan percobaan enzim katalase.",
+    "Murid menganalisis tahapan respirasi aerob dan fermentasi sebagai reaksi enzimatis yang saling berkaitan melalui penyusunan skema reaksi dan pengolahan data percobaan.",
+    "Murid menganalisis proses fotosintesis dan faktor-faktor yang memengaruhinya melalui percobaan Sachs dan Ingenhousz serta diskusi hasil pengamatan.",
+    "Murid mengevaluasi keterkaitan metabolisme sel dengan proses fisiologis tubuh dan isu kesehatan, misalnya diabetes dan obesitas, melalui analisis studi kasus dan pembuatan infografik."
+   ],
+   "Pergerakan Zat melalui Membran Sel": [
+    "Murid membedakan transpor pasif (difusi, osmosis, difusi terfasilitasi) dan transpor aktif melalui percobaan sederhana dan analisis data hasil pengamatan.",
+    "Murid menganalisis peristiwa osmosis pada sel hewan dan sel tumbuhan dalam berbagai konsentrasi larutan melalui penyelidikan dan pengolahan data percobaan.",
+    "Murid menerapkan prinsip transpor zat melalui membran sel dalam kehidupan sehari-hari melalui pemecahan masalah kontekstual, misalnya pemberian cairan infus isotonik.",
+    "Murid mengevaluasi penerapan konsep transpor membran pada bidang kesehatan dan pertanian melalui penyusunan perbandingan dan presentasi hasil diskusi."
+   ]
+  }
+ },
+ "BIO-03": {
+  "buku": {
+   "Hormon dalam Reproduksi Manusia": {
+    "XI": [
+     "Buku XI Bab 7 — Hormon dalam Reproduksi Manusia"
+    ],
+    "XII": [
+     "Tidak ada bab khusus — lihat §1.6"
+    ]
+   },
+   "Mobilitas pada Manusia": {
+    "XI": [
+     "Buku XI Bab 6 — Mobilitas pada Manusia"
+    ],
+    "XII": [
+     "Tidak ada bab khusus — lihat §1.6"
+    ]
+   },
+   "Sistem Organ pada Tumbuhan": {
+    "XI": [
+     "Buku XI Bab 3 — Proses Pengaturan pada Tumbuhan"
+    ],
+    "XII": [
+     "Tidak ada bab khusus — lihat §1.6"
+    ]
+   },
+   "Sistem Pertahanan Tubuh": {
+    "XI": [
+     "Buku XI Bab 5 — Sistem Pertahanan Tubuh terhadap Penyakit"
+    ],
+    "XII": [
+     "Tidak ada bab khusus — lihat §1.6"
+    ]
+   },
+   "Transpor dan Pertukaran Zat pada Manusia": {
+    "XI": [
+     "Buku XI Bab 4 — Transpor dan Pertukaran Zat pada Manusia"
+    ],
+    "XII": [
+     "Tidak ada bab khusus — lihat §1.6"
+    ]
+   }
+  },
+  "cp_target": "Murid menganalisis keterkaitan antar sistem organ dalam tubuh untuk merespons stimulus internal dan eksternal.",
+  "nama": "Sistem Organ",
+  "sub_materi": {
+   "Hormon dalam Reproduksi Manusia": [
+    "Murid mengidentifikasi struktur dan fungsi kelenjar endokrin serta peran hormon dalam reproduksi melalui pengamatan gambar dan diskusi sumber belajar.",
+    "Murid menganalisis keterkaitan struktur organ pada sistem reproduksi dengan peran hormon melalui pemodelan dan analisis data.",
+    "Murid mengevaluasi gangguan pada sistem hormon dan reproduksi serta keterkaitannya dengan sistem organ lain melalui analisis studi kasus.",
+    "Murid mengomunikasikan upaya menjaga kesehatan reproduksi berdasarkan pemahaman peran hormon melalui penyusunan infografik dan presentasi."
+   ],
+   "Mobilitas pada Manusia": [
+    "Murid mengidentifikasi struktur dan fungsi sistem saraf serta sistem gerak pada manusia melalui pengamatan model dan gambar anatomi.",
+    "Murid menganalisis keterkaitan sistem saraf dengan sistem gerak dalam menghasilkan respons gerak terhadap stimulus melalui penyelidikan dan diskusi.",
+    "Murid mengevaluasi kelainan dan gangguan pada sistem saraf dan sistem gerak serta dampaknya terhadap mobilitas melalui analisis studi kasus.",
+    "Murid merancang upaya menjaga kesehatan sistem saraf dan sistem gerak melalui penyusunan rekomendasi aktivitas fisik dan presentasi kelompok."
+   ],
+   "Sistem Organ pada Tumbuhan": [
+    "Murid mengidentifikasi jaringan, organ, dan sistem organ pada tumbuhan serta fungsinya melalui pengamatan struktur tumbuhan dan diskusi kelompok.",
+    "Murid menganalisis proses transpor pada tumbuhan dan kaitannya dengan fotosintesis melalui penyelidikan dan pengolahan data hasil percobaan.",
+    "Murid menganalisis proses reproduksi dan iritabilitas pada tumbuhan sebagai respons terhadap stimulus lingkungan melalui pengamatan dan studi kasus.",
+    "Murid mengevaluasi upaya pemeliharaan dan pemanfaatan tumbuhan berdasarkan pemahaman sistem organ tumbuhan melalui perancangan solusi dan presentasi."
+   ],
+   "Sistem Pertahanan Tubuh": [
+    "Murid mengidentifikasi sistem pertahanan eksternal dan internal tubuh terhadap penyakit melalui pengamatan dan diskusi sumber belajar.",
+    "Murid menganalisis peran komponen sistem pertahanan tubuh dan proses imunitas dalam melawan patogen melalui pemodelan dan analisis data.",
+    "Murid mengevaluasi kelainan pada sistem imunitas tubuh serta keterkaitannya dengan sistem organ lain melalui analisis studi kasus penyakit imun.",
+    "Murid merancang upaya menjaga dan meningkatkan daya tahan tubuh melalui penyusunan rencana pola hidup sehat dan kampanye kesehatan."
+   ],
+   "Transpor dan Pertukaran Zat pada Manusia": [
+    "Murid mengidentifikasi struktur organ yang berperan dalam pertukaran dan transpor zat pada manusia melalui pengamatan gambar dan model sistem peredaran darah.",
+    "Murid menganalisis proses pertukaran dan transpor zat (pernapasan, pencernaan, sirkulasi, ekskresi) serta keterkaitannya melalui penyelidikan dan diskusi data.",
+    "Murid mengevaluasi kelainan pada pertukaran dan transpor zat serta keterkaitannya dengan sistem organ lain melalui analisis studi kasus penyakit.",
+    "Murid merancang upaya pencegahan gangguan sistem transpor dan pertukaran zat melalui kampanye pola hidup sehat dan presentasi hasil kerja kelompok."
+   ]
+  }
+ },
+ "BIO-04": {
+  "buku": {
+   "Hukum Mendel": {
+    "XI": [
+     "Tidak ada bab khusus — lihat §1.6"
+    ],
+    "XII": [
+     "Buku XII Bab 2 — Genetik dan Pewarisan Sifat"
+    ]
+   },
+   "Pola-Pola Hereditas pada Manusia": {
+    "XI": [
+     "Tidak ada bab khusus — lihat §1.6"
+    ],
+    "XII": [
+     "Buku XII Bab 2 — Genetik dan Pewarisan Sifat"
+    ]
+   },
+   "Sintesis Protein": {
+    "XI": [
+     "Tidak ada bab khusus — lihat §1.6"
+    ],
+    "XII": [
+     "Buku XII Bab 2 — Genetik dan Pewarisan Sifat"
+    ]
+   }
+  },
+  "cp_target": "Murid menerapkan prinsip pewarisan sifat, mencakup sintesis protein, hukum Mendel, dan pola-pola hereditas pada manusia.",
+  "nama": "Pewarisan Sifat",
+  "sub_materi": {
+   "Hukum Mendel": [
+    "Murid menjelaskan Hukum Mendel 1 dan 2 berdasarkan hasil percobaan persilangan melalui analisis data dan diskusi kelompok.",
+    "Murid menerapkan Hukum Mendel dalam persilangan monohibrid dan dihibrid serta menghitung peluang keturunan melalui penyelesaian soal dan percobaan kancing genetika.",
+    "Murid menganalisis penyimpangan semu Hukum Mendel (misalnya atavisme, kriptomeri, polimeri, dan epistasis) melalui analisis data persilangan.",
+    "Murid mengevaluasi penerapan Hukum Mendel dalam pemuliaan untuk menghasilkan sifat unggul melalui perancangan persilangan dan presentasi."
+   ],
+   "Pola-Pola Hereditas pada Manusia": [
+    "Murid mengidentifikasi pola-pola hereditas pada manusia, mencakup pautan, alel ganda, dan pewarisan terpaut kromosom seks, melalui analisis peta silsilah dan data golongan darah.",
+    "Murid memprediksi peluang keturunan pada persilangan yang menurunkan penyakit genetis melalui perhitungan dan analisis kasus keluarga.",
+    "Murid menganalisis pewarisan sifat pada manusia berdasarkan pola hereditas untuk menjelaskan kelainan genetis melalui studi kasus dan diskusi.",
+    "Murid merumuskan sikap preventif dan bertanggung jawab terhadap kesehatan diri dan keluarga terkait penyakit keturunan melalui penyusunan rencana aksi dan presentasi."
+   ],
+   "Sintesis Protein": [
+    "Murid menjelaskan kaitan antara DNA, RNA, dan protein dalam proses sintesis protein melalui pemodelan dan simulasi dogma sentral.",
+    "Murid menganalisis tahapan transkripsi dan translasi berdasarkan kode genetik melalui penyelesaian soal dan diskusi kelompok.",
+    "Murid mengevaluasi dampak perubahan urutan nukleotida (mutasi) terhadap protein yang dihasilkan dan sifat yang diekspresikan melalui analisis studi kasus.",
+    "Murid mengomunikasikan proses sintesis protein melalui pembuatan model tiga dimensi atau diagram alir dan presentasi hasil kerja kelompok."
+   ]
+  }
+ },
+ "BIO-05": {
+  "buku": {
+   "Mekanisme Evolusi dan Keanekaragaman Hayati": {
+    "XI": [
+     "Tidak ada bab khusus — lihat §1.6"
+    ],
+    "XII": [
+     "Buku XII Bab 3 — Evolusi"
+    ]
+   },
+   "Teori Evolusi dan Bukti Evolusi": {
+    "XI": [
+     "Tidak ada bab khusus — lihat §1.6"
+    ],
+    "XII": [
+     "Buku XII Bab 3 — Evolusi"
+    ]
+   }
+  },
+  "cp_target": "Murid mengaitkan mekanisme evolusi dengan proses terjadinya keanekaragaman dan kelangsungan hidup organisme.",
+  "nama": "Evolusi",
+  "sub_materi": {
+   "Mekanisme Evolusi dan Keanekaragaman Hayati": [
+    "Murid menganalisis mekanisme evolusi (seleksi alam, mutasi, aliran gen, dan hanyutan genetik) melalui simulasi dan analisis data populasi.",
+    "Murid mengaitkan proses spesiasi dengan terjadinya keanekaragaman hayati dan kelangsungan hidup organisme melalui analisis contoh kasus di lingkungan.",
+    "Murid mengevaluasi dampak perubahan iklim terhadap proses evolusi dan penyebaran makhluk hidup melalui analisis data dan studi kasus perubahan biodiversitas.",
+    "Murid merancang upaya pelestarian keanekaragaman hayati berdasarkan pemahaman mekanisme evolusi melalui penyusunan rencana aksi dan kampanye."
+   ],
+   "Teori Evolusi dan Bukti Evolusi": [
+    "Murid menjelaskan perkembangan teori evolusi dari berbagai tokoh melalui penelusuran literatur dan diskusi kelompok.",
+    "Murid menganalisis bukti-bukti evolusi (fosil, homologi, embriologi, biogeografi, dan biologi molekuler) melalui pengamatan data dan kajian sumber.",
+    "Murid mengevaluasi kekuatan dan kelemahan berbagai teori evolusi berdasarkan bukti ilmiah melalui debat dan analisis argumen.",
+    "Murid mengomunikasikan pemahaman tentang teori dan bukti evolusi melalui penyusunan infografik dan presentasi hasil diskusi."
+   ]
+  }
+ },
+ "BIO-06": {
+  "buku": {
+   "Faktor-Faktor yang Memengaruhi Pertumbuhan dan Perkembangan": {
+    "XI": [
+     "Buku XI Bab 8 — Tumbuh kembang Makhluk Hidup"
+    ],
+    "XII": [
+     "Tidak ada bab khusus — lihat §1.6"
+    ]
+   },
+   "Proses Pertumbuhan dan Contoh Perkembangan": {
+    "XI": [
+     "Buku XI Bab 8 — Tumbuh kembang Makhluk Hidup"
+    ],
+    "XII": [
+     "Tidak ada bab khusus — lihat §1.6"
+    ]
+   }
+  },
+  "cp_target": "Murid menerapkan prinsip pertumbuhan dan perkembangan makhluk hidup.",
+  "nama": "Pertumbuhan dan Perkembangan",
+  "sub_materi": {
+   "Faktor-Faktor yang Memengaruhi Pertumbuhan dan Perkembangan": [
+    "Murid mengidentifikasi faktor intrinsik dan ekstrinsik yang memengaruhi pertumbuhan dan perkembangan makhluk hidup melalui pengamatan dan diskusi.",
+    "Murid menganalisis pengaruh faktor lingkungan terhadap pertumbuhan tumbuhan dan hewan melalui percobaan dan pengolahan data.",
+    "Murid mengevaluasi dampak kekurangan faktor pertumbuhan terhadap kesehatan, misalnya stunting pada anak, melalui analisis studi kasus.",
+    "Murid merancang upaya mengoptimalkan faktor pertumbuhan untuk meningkatkan produktivitas tanaman pangan melalui percobaan dan presentasi."
+   ],
+   "Proses Pertumbuhan dan Contoh Perkembangan": [
+    "Murid membedakan pertumbuhan dan perkembangan pada tumbuhan, hewan, dan manusia melalui pengamatan fenomena dan analisis data.",
+    "Murid menganalisis proses pertumbuhan dan perkembangan, misalnya perkecambahan dan metamorfosis, melalui pengamatan dan pengolahan data percobaan.",
+    "Murid mengaitkan proses pertumbuhan dan perkembangan dengan proses metabolisme dan kerja enzim melalui diskusi dan analisis skema.",
+    "Murid mengevaluasi gangguan pertumbuhan dan perkembangan pada makhluk hidup serta upaya mengatasinya melalui analisis studi kasus dan presentasi."
+   ]
+  }
+ },
+ "BIO-07": {
+  "buku": {
+   "Bioetika dalam Bioteknologi Modern": {
+    "XI": [
+     "Tidak ada bab khusus — lihat §1.6"
+    ],
+    "XII": [
+     "Buku XII Bab 4 — Inovasi Bioteknologi"
+    ]
+   },
+   "Karakteristik, Contoh, dan Proses Bioteknologi Modern": {
+    "XI": [
+     "Tidak ada bab khusus — lihat §1.6"
+    ],
+    "XII": [
+     "Buku XII Bab 4 — Inovasi Bioteknologi"
+    ]
+   }
+  },
+  "cp_target": "Murid menganalisis proses bioteknologi modern serta menerapkan bioetika dalam aplikasinya.",
+  "nama": "Bioteknologi Modern",
+  "sub_materi": {
+   "Bioetika dalam Bioteknologi Modern": [
+    "Murid menjelaskan konsep bioetika dan isu-isu etis dalam penerapan bioteknologi modern melalui kajian kasus dan diskusi kelompok.",
+    "Murid menganalisis berbagai pandangan tentang penerapan bioteknologi modern, misalnya GMO dan kloning, melalui debat dan analisis argumen.",
+    "Murid mengevaluasi dampak penerapan bioteknologi modern terhadap kehidupan manusia dan lingkungan ditinjau dari aspek bioetika melalui analisis studi kasus.",
+    "Murid merumuskan sikap dan keputusan yang bertanggung jawab terkait pemanfaatan produk bioteknologi modern melalui penyusunan pernyataan sikap dan presentasi."
+   ],
+   "Karakteristik, Contoh, dan Proses Bioteknologi Modern": [
+    "Murid mengidentifikasi karakteristik, contoh, dan proses bioteknologi modern serta perbedaannya dengan bioteknologi konvensional melalui kajian literatur dan diskusi.",
+    "Murid menganalisis proses bioteknologi modern (misalnya kultur jaringan, rekayasa genetika, dan kloning) melalui pemodelan dan analisis data.",
+    "Murid mengevaluasi manfaat dan risiko penerapan bioteknologi modern bagi kesehatan, pangan, dan lingkungan melalui analisis studi kasus.",
+    "Murid merancang solusi permasalahan manusia dengan memanfaatkan prinsip bioteknologi modern melalui penyusunan proposal dan presentasi."
+   ]
+  }
+ }
+}

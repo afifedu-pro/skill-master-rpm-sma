@@ -1,0 +1,37 @@
+{
+  "SOS-01": {
+    "Konsep Masalah Sosial": "Ganjil",
+    "Pemberdayaan Masyarakat sebagai Pendekatan Pemecahan Masalah Sosial": "Ganjil",
+    "Penelitian Sosial untuk Pemecahan Masalah Sosial": "Ganjil",
+    "Ragam Masalah Sosial": "Ganjil"
+  },
+  "SOS-02": {
+    "Faktor Penyebab dan Dampak Konflik Sosial": "Ganjil",
+    "Integrasi Sosial": "Genap",
+    "Konsep dan Jenis-Jenis Konflik Sosial": "Ganjil",
+    "Penanganan Konflik Sosial untuk Menciptakan Perdamaian": "Ganjil",
+    "Penelitian Berbasis Pemecahan Konflik": "Ganjil"
+  },
+  "SOS-03": {
+    "Kelompok Sosial sebagai Realitas Empiris dalam Masyarakat Majemuk": "Ganjil",
+    "Membangun Harmoni Sosial untuk Mewujudkan Masyarakat Multikultural": "Ganjil",
+    "Prinsip Kesetaraan dalam Perbedaan Sosial": "Ganjil"
+  },
+  "SOS-04": {
+    "Bentuk dan Dampak Perubahan Sosial": "Ganjil",
+    "Globalisasi dan Masyarakat Digital": "Ganjil",
+    "Konsep dan Teori Perubahan Sosial": "Ganjil",
+    "Masalah Sosial Akibat Globalisasi dan Era Digital": "Genap",
+    "Pemberdayaan Komunitas Berbasis Kearifan Lokal": "Genap"
+  },
+  "_catatan": "Pemetaan semester mengikuti urutan bab Buku Siswa: Kelas XI Bab 1–2 Ganjil (SOS-01, SOS-02 kecuali Integrasi Sosial), Bab 3 Genap (SOS-02 Integrasi Sosial); Kelas XII Bab 1–2 Ganjil (SOS-04 Konsep/Teori, Bentuk/Dampak, Globalisasi) ditambah SOS-03 (kelompok sosial dan kesetaraan, mengikuti urutan ATP Panduan), Bab 3–4 Genap (SOS-04 Masalah Sosial Akibat Globalisasi, Pemberdayaan Komunitas). Urutan materi mengikuti contoh ATP Panduan Sosiologi 2025 (hlm. 42): XI = masalah sosial, pemberdayaan, konflik, integrasi; XII = kelompok sosial, kesetaraan, perubahan sosial, globalisasi. Contoh perencanaan Panduan (hlm. 44) menempatkan 'Upaya pemecahan masalah sosial dengan pemberdayaan sebagai pendekatan' di F/XI/Gasal — menguatkan SOS-01 Ganjil.",
+  "_tidak_pasti": [
+    "SOS-01 s.d. SOS-02 | seluruh sub-materi Kelas XI | pembagian semester XI (Bab 1–2 Ganjil / Bab 3 Genap) — prakata Buku Siswa XI tidak menyatakan pembagian semester secara eksplisit; pemetaan mengikuti urutan bab; alternatif yang masuk akal: Bab 1 Ganjil / Bab 2–3 Genap; konfirmasi ke ATP sekolah",
+    "SOS-02 | Integrasi Sosial | batas semester — sub-materi ini merujuk Buku XI Bab 3 (§A Prinsip-Prinsip Membangun Harmoni Sosial); bila sekolah menempatkan Bab 3 di Ganjil, sub-materi ini ikut Ganjil",
+    "SOS-03 | seluruh sub-materi Kelas XII | semester Ganjil mengikuti urutan ATP Panduan (butir 5–6 sebelum 7–8) — tidak ada bab khusus di Buku XII yang dapat menjadi jangkar urutan bab; bila ATP sekolah menempatkan kesetaraan/multikultural di Genap, ketiganya ikut Genap",
+    "SOS-03 | Prinsip Kesetaraan dalam Perbedaan Sosial; Membangun Harmoni Sosial untuk Mewujudkan Masyarakat Multikultural | kelas buku vs kelas ajar — ATP Panduan (hlm. 42) menempatkan kesetaraan dan harmoni multikultural di Kelas XII, tetapi bab yang membahasnya (Buku XI Bab 3 — Membangun Harmoni Sosial) ada di Buku XI; di kelas XII diajarkan dari CP/Panduan dengan merujuk bab Buku XI itu; guru yang mengajar di Kelas XI dapat memakai Bab 3 XI sebagai pendalaman SOS-02",
+    "SOS-01 | Pemberdayaan Masyarakat sebagai Pendekatan Pemecahan Masalah Sosial | tidak ada bab khusus di Buku XI — pemberdayaan hanya disebut sepintas ('akan kalian pelajari lebih lanjut di kelas XII'); TP diajarkan dari CP/Panduan; contoh perencanaan Panduan (hlm. 44–45) menempatkannya di F/XI/Gasal; pendalamannya ada di Buku XII Bab 4",
+    "SOS-03 | Kelompok Sosial sebagai Realitas Empiris dalam Masyarakat Majemuk | tidak ada bab khusus di Buku XII — 'kelompok sosial' hanya disebut sepintas (mis. Bab 4 tentang komunitas sebagai kelompok sosial); TP diajarkan dari CP/Panduan",
+    "SOS-04 | Pemberdayaan Komunitas Berbasis Kearifan Lokal | penempatan di SOS-04 (bukan SOS-01) — Panduan memetakan pemberdayaan-sebagai-pendekatan di bawah Materi 1 (XI), tetapi Buku XII Bab 4 membahas pemberdayaan komunitas sebagai aksi/respons terhadap perubahan sosial dan globalisasi, sehingga ditempatkan sebagai penutup SOS-04; pembacaan alternatif: guru dapat memakainya sebagai pendalaman SOS-01 di Kelas XII"
+  ]
+}

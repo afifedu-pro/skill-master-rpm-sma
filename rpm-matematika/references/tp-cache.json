@@ -1,0 +1,421 @@
+{
+  "MAT-01": {
+    "buku": {
+      "Barisan dan deret aritmetika dan geometri": {
+        "X": [
+          "Buku X Bab 2 — Barisan dan Deret"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Barisan dan deret tak hingga": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 1 — Barisan dan Deret"
+        ]
+      },
+      "Bunga tunggal dan bunga majemuk": {
+        "X": [
+          "Buku X Bab 2 — Barisan dan Deret"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Investasi dan pinjaman: bunga majemuk dan anuitas": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 2 — Investasi dan Pinjaman"
+        ]
+      },
+      "Sifat-sifat eksponen dan bentuk akar": {
+        "X": [
+          "Buku X Bab 1 — Eksponen"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "cp_target": "Murid mampu menggeneralisasi sifat-sifat bilangan berpangkat (termasuk bilangan pangkat pecahan), menerapkan barisan dan deret aritmetika dan geometri termasuk masalah yang terkait bunga tunggal dan bunga majemuk, serta memodelkan pinjaman dan investasi dengan bunga majemuk dan anuitas dan menyelidiki pengaruh masing-masing parameter dalam model tersebut.",
+    "nama": "Bilangan",
+    "sub_materi": {
+      "Barisan dan deret aritmetika dan geometri": [
+        "Murid mampu menjelaskan pengertian barisan aritmetika dan geometri serta menentukan suku ke-n melalui pengamatan pola dan diskusi kelompok.",
+        "Murid mampu menentukan jumlah n suku pertama deret aritmetika dan deret geometri melalui latihan soal berjenjang dan kerja kelompok.",
+        "Murid mampu membedakan pertumbuhan linear dan pertumbuhan eksponensial pada barisan melalui analisis data dan diskusi kelompok.",
+        "Murid mampu menyelesaikan permasalahan kontekstual yang melibatkan barisan dan deret melalui pemodelan masalah dan presentasi solusi."
+      ],
+      "Barisan dan deret tak hingga": [
+        "Murid mampu menjelaskan pengertian deret geometri tak hingga dan syarat kekonvergenannya melalui analisis pola dan diskusi kelompok.",
+        "Murid mampu menentukan jumlah deret geometri tak hingga yang konvergen melalui latihan soal berjenjang dan kerja kelompok.",
+        "Murid mampu menyelesaikan permasalahan kontekstual yang melibatkan deret tak hingga melalui pemodelan masalah dan presentasi solusi."
+      ],
+      "Bunga tunggal dan bunga majemuk": [
+        "Murid mampu menjelaskan pengertian bunga tunggal dan bunga majemuk serta membedakan keduanya melalui analisis contoh tabungan dan diskusi kelompok.",
+        "Murid mampu menghitung nilai akhir tabungan atau pinjaman dengan bunga tunggal dan bunga majemuk melalui latihan soal berjenjang dan kerja kelompok.",
+        "Murid mampu menyelesaikan permasalahan literasi finansial yang melibatkan bunga tunggal dan bunga majemuk melalui pemodelan masalah dan presentasi solusi."
+      ],
+      "Investasi dan pinjaman: bunga majemuk dan anuitas": [
+        "Murid mampu menjelaskan pengertian investasi bunga majemuk dan anuitas serta membedakannya melalui analisis contoh produk keuangan dan diskusi kelompok.",
+        "Murid mampu menghitung nilai akhir investasi dan angsuran pinjaman dengan anuitas melalui latihan soal berjenjang dan kerja kelompok.",
+        "Murid mampu menyelidiki pengaruh suku bunga dan periode pembayaran terhadap nilai investasi dan pinjaman melalui analisis numerik dan grafik secara berkelompok.",
+        "Murid mampu menyelesaikan permasalahan kontekstual pinjaman dan investasi melalui pemodelan masalah dan presentasi solusi."
+      ],
+      "Sifat-sifat eksponen dan bentuk akar": [
+        "Murid mampu menjelaskan pengertian eksponen dan sifat-sifat operasinya melalui eksplorasi perkalian berulang dan diskusi kelompok.",
+        "Murid mampu menentukan hasil operasi bilangan berpangkat termasuk pangkat pecahan dan pangkat negatif melalui latihan soal berjenjang dan kerja kelompok.",
+        "Murid mampu menjelaskan pengertian bentuk akar, menentukan hasil operasinya, dan merasionalkan penyebut bentuk akar melalui latihan terbimbing dan diskusi kelompok.",
+        "Murid mampu menyelesaikan permasalahan kontekstual yang melibatkan eksponen dan bentuk akar melalui pemodelan masalah dan presentasi solusi."
+      ]
+    },
+    "suggested_asesmen_formatif": [
+      "LKPD",
+      "Jurnal Refleksi Mandiri"
+    ],
+    "suggested_asesmen_sumatif": [
+      "Pilihan Ganda Kontekstual (HOTS)",
+      "Esai Studi Kasus (SOLO Taxonomy)"
+    ],
+    "suggested_profil": [
+      "Penalaran Kritis",
+      "Kemandirian",
+      "Kewargaan"
+    ]
+  },
+  "MAT-02": {
+    "buku": {
+      "Fungsi eksponen dan persamaan eksponen": {
+        "X": [
+          "Buku X Bab 1 — Eksponen"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Komposisi fungsi dan fungsi invers": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab 1 — Komposisi Fungsi dan Fungsi Invers"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Persamaan dan fungsi kuadrat": {
+        "X": [
+          "Buku X Bab 5 — Persamaan dan Fungsi Kuadrat"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Sistem persamaan linear tiga variabel (Pengayaan)": {
+        "X": [
+          "Buku X Bab 4 — Sistem Persamaan dan Pertidaksamaan Linear"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Sistem pertidaksamaan linear dua variabel": {
+        "X": [
+          "Buku X Bab 4 — Sistem Persamaan dan Pertidaksamaan Linear"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Transformasi fungsi": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab 3 — Transformasi Fungsi"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "cp_target": "Murid mampu menyelesaikan masalah yang berkaitan dengan sistem pertidaksamaan linear dua variabel, persamaan dan fungsi kuadrat (termasuk akar imajiner) serta persamaan dan fungsi eksponensial (basis sama) dan fungsi eksponensial, dan menentukan fungsi invers, komposisi fungsi, dan transformasi fungsi untuk memodelkan situasi dunia nyata.",
+    "nama": "Aljabar dan Fungsi",
+    "sub_materi": {
+      "Fungsi eksponen dan persamaan eksponen": [
+        "Murid mampu menjelaskan pengertian fungsi eksponen dan menggambar grafiknya melalui latihan terbimbing dan kerja kelompok.",
+        "Murid mampu memodelkan pertumbuhan dan peluruhan dengan fungsi eksponen melalui analisis data dan diskusi kelompok.",
+        "Murid mampu menyelesaikan persamaan eksponen berbasis sama melalui latihan soal berjenjang dan kerja kelompok.",
+        "Murid mampu menyelesaikan permasalahan kontekstual yang melibatkan fungsi dan persamaan eksponen melalui pemodelan masalah dan presentasi solusi."
+      ],
+      "Komposisi fungsi dan fungsi invers": [
+        "Murid mampu menjelaskan pengertian fungsi serta menentukan domain, kodomain, dan range suatu fungsi melalui analisis contoh dan diskusi kelompok.",
+        "Murid mampu menentukan komposisi dua fungsi dan operasi aljabar pada fungsi melalui latihan soal berjenjang dan kerja kelompok.",
+        "Murid mampu menjelaskan pengertian fungsi invers dan menentukan invers suatu fungsi melalui latihan terbimbing dan kerja kelompok.",
+        "Murid mampu menyelesaikan permasalahan kontekstual yang melibatkan komposisi fungsi dan fungsi invers melalui pemodelan masalah dan presentasi solusi."
+      ],
+      "Persamaan dan fungsi kuadrat": [
+        "Murid mampu menjelaskan pengertian persamaan kuadrat dan menentukan akar-akarnya dengan pemfaktoran, melengkapkan kuadrat sempurna, dan rumus ABC melalui latihan soal berjenjang dan kerja kelompok.",
+        "Murid mampu menganalisis jenis akar persamaan kuadrat termasuk akar imajiner berdasarkan nilai diskriminan melalui analisis contoh dan diskusi kelompok.",
+        "Murid mampu menggambar grafik fungsi kuadrat serta menentukan titik puncak, sumbu simetri, dan titik potongnya melalui penggambaran grafik dan kerja kelompok.",
+        "Murid mampu menyelesaikan permasalahan kontekstual yang melibatkan persamaan dan fungsi kuadrat melalui pemodelan masalah dan presentasi solusi."
+      ],
+      "Sistem persamaan linear tiga variabel (Pengayaan)": [
+        "Murid mampu menjelaskan pengertian sistem persamaan linear tiga variabel dan memodelkan situasi nyata ke dalamnya melalui diskusi kelompok dan pemodelan masalah.",
+        "Murid mampu menentukan penyelesaian sistem persamaan linear tiga variabel dengan metode eliminasi dan substitusi melalui latihan soal berjenjang dan kerja kelompok.",
+        "Murid mampu menentukan penyelesaian sistem persamaan linear tiga variabel dengan metode gabungan melalui latihan terbimbing dan kerja kelompok.",
+        "Murid mampu menyelesaikan permasalahan kontekstual yang melibatkan sistem persamaan linear tiga variabel melalui pemodelan masalah dan presentasi solusi."
+      ],
+      "Sistem pertidaksamaan linear dua variabel": [
+        "Murid mampu menjelaskan pengertian sistem pertidaksamaan linear dua variabel dan menentukan daerah penyelesaiannya melalui penggambaran grafik dan diskusi kelompok.",
+        "Murid mampu menentukan daerah himpunan penyelesaian sistem pertidaksamaan linear dua variabel melalui analisis grafik dan kerja kelompok.",
+        "Murid mampu menyelesaikan permasalahan kontekstual yang melibatkan sistem pertidaksamaan linear dua variabel melalui pemodelan masalah dan presentasi solusi."
+      ],
+      "Transformasi fungsi": [
+        "Murid mampu menjelaskan pengaruh pergeseran, peregangan, dan pencerminan terhadap grafik suatu fungsi melalui eksplorasi grafik dan diskusi kelompok.",
+        "Murid mampu menentukan persamaan fungsi hasil transformasi dan menggambar grafiknya melalui latihan terbimbing dan kerja kelompok.",
+        "Murid mampu menyelesaikan permasalahan kontekstual yang melibatkan transformasi fungsi melalui pemodelan masalah dan presentasi solusi."
+      ]
+    },
+    "suggested_asesmen_formatif": [
+      "LKPD",
+      "Rubrik Observasi Kinerja Kelompok"
+    ],
+    "suggested_asesmen_sumatif": [
+      "Pilihan Ganda Kontekstual (HOTS)",
+      "Esai Studi Kasus (SOLO Taxonomy)"
+    ],
+    "suggested_profil": [
+      "Penalaran Kritis",
+      "Kreativitas",
+      "Kemandirian",
+      "Kolaborasi"
+    ]
+  },
+  "MAT-04": {
+    "buku": {
+      "Lingkaran: unsur, garis singgung, dan tali busur": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab 4 — Lingkaran"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Panjang busur dan posisi di permukaan Bumi": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab 4 — Lingkaran"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Perbandingan trigonometri": {
+        "X": [
+          "Buku X Bab 3 — Perbandingan Trigonometri"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "cp_target": "Murid mampu mengaplikasikan perbandingan trigonometri (sinus, cosinus, tangen) dari sudut lancip, serta menerapkan, mengidentifikasi dan menjelaskan hubungan antara unsur-unsur lingkaran untuk menyelesaikan masalah.",
+    "nama": "Geometri",
+    "sub_materi": {
+      "Lingkaran: unsur, garis singgung, dan tali busur": [
+        "Murid mampu menjelaskan unsur-unsur lingkaran dan hubungan sudut pusat dengan busur lingkaran melalui pengamatan dan diskusi kelompok.",
+        "Murid mampu menjelaskan sifat garis singgung lingkaran dan menentukan panjang garis singgung melalui latihan terbimbing dan kerja kelompok.",
+        "Murid mampu menjelaskan sifat tali busur dan menentukan panjang tali busur melalui analisis gambar dan diskusi kelompok.",
+        "Murid mampu menyelesaikan permasalahan kontekstual yang melibatkan lingkaran melalui pemodelan masalah dan presentasi solusi."
+      ],
+      "Perbandingan trigonometri": [
+        "Murid mampu menjelaskan pengertian sinus, kosinus, dan tangen pada segitiga siku-siku melalui pengamatan dan diskusi kelompok.",
+        "Murid mampu menentukan nilai perbandingan trigonometri sudut istimewa melalui latihan soal berjenjang dan kerja kelompok.",
+        "Murid mampu menerapkan perbandingan trigonometri untuk menentukan panjang sisi dan besar sudut segitiga siku-siku melalui pengukuran dan diskusi kelompok.",
+        "Murid mampu menyelesaikan permasalahan kontekstual yang melibatkan perbandingan trigonometri melalui pemodelan masalah dan presentasi solusi."
+      ],
+      "Panjang busur dan posisi di permukaan Bumi": [
+        "Murid mampu menentukan panjang busur lingkaran berdasarkan sudut pusatnya melalui latihan terbimbing dan kerja kelompok.",
+        "Murid mampu menerapkan teorema lingkaran untuk menentukan lokasi posisi pada permukaan Bumi dan jarak antara dua tempat melalui analisis peta dan kerja kelompok.",
+        "Murid mampu menyelesaikan permasalahan kontekstual yang melibatkan panjang busur lingkaran melalui pemodelan masalah dan presentasi solusi."
+      ]
+    },
+    "suggested_asesmen_formatif": [
+      "LKPD",
+      "Rubrik Produk Kreatif (Poster/Video)"
+    ],
+    "suggested_asesmen_sumatif": [
+      "Pilihan Ganda Kontekstual (HOTS)",
+      "Esai Studi Kasus (SOLO Taxonomy)"
+    ],
+    "suggested_profil": [
+      "Penalaran Kritis",
+      "Kreativitas",
+      "Kolaborasi"
+    ]
+  },
+  "MAT-05": {
+    "buku": {
+      "Analisis korelasi dan evaluasi laporan statistik": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab 1 — Analisis Data Bivariat"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Kaidah pencacahan: permutasi dan kombinasi": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 3 — Kaidah Pencacahan"
+        ]
+      },
+      "Peluang kejadian majemuk": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 4 — Peluang"
+        ]
+      },
+      "Peluang: distribusi, aturan penjumlahan dan perkalian": {
+        "X": [
+          "Buku X Bab 7 — Peluang"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Representasi dan interpretasi data: kuartil dan penyebaran": {
+        "X": [
+          "Buku X Bab 6 — Representasi dan Interpretasi Data"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Statistika: diagram pencar dan regresi linear": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab 1 — Analisis Data Bivariat"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "cp_target": "Murid mampu merepresentasikan dan menginterpretasi data dengan menentukan jangkauan kuartil dan interkuartil, membuat dan menginterpretasi diagram box plot, menentukan dan menggunakan box plot, histogram dan dot plot, menggunakan diagram pencar, dan mengevaluasi laporan statistika di media (termasuk yang disajikan dalam bentuk matriks); melakukan proses penyelidikan statistika (asosiasi dua variabel kategorikal/numerikal, model linear terbaik, asosiasi vs sebab-akibat) serta menentukan peluang kejadian majemuk, frekuensi harapan, kejadian saling bebas/lepas, dan peluang bersyarat (permutasi dan kombinasi).",
+    "nama": "Analisis Data dan Peluang",
+    "sub_materi": {
+      "Analisis korelasi dan evaluasi laporan statistik": [
+        "Murid mampu menjelaskan pengertian korelasi dan menentukan kekuatan hubungan dua variabel melalui analisis diagram pencar dan diskusi kelompok.",
+        "Murid mampu mengevaluasi laporan berbasis statistik dan menilai keabsahan kesimpulannya melalui analisis kasus dan kerja kelompok.",
+        "Murid mampu melakukan penyelidikan statistika untuk data bivariat dan mengomunikasikan hasilnya melalui proyek pengumpulan data kelompok."
+      ],
+      "Kaidah pencacahan: permutasi dan kombinasi": [
+        "Murid mampu menjelaskan aturan pengisian tempat dan menentukan banyak cara suatu kejadian melalui analisis contoh dan diskusi kelompok.",
+        "Murid mampu menentukan banyak susunan dengan permutasi melalui latihan soal berjenjang dan kerja kelompok.",
+        "Murid mampu menentukan banyak pilihan dengan kombinasi dan membedakannya dari permutasi melalui analisis kasus dan diskusi kelompok.",
+        "Murid mampu menyelesaikan permasalahan kontekstual yang melibatkan kaidah pencacahan melalui pemodelan masalah dan presentasi solusi."
+      ],
+      "Peluang kejadian majemuk": [
+        "Murid mampu menjelaskan pengertian peluang suatu kejadian dan menentukan nilainya dari ruang sampel melalui percobaan acak dan diskusi kelompok.",
+        "Murid mampu menentukan peluang kejadian majemuk saling lepas dan saling bebas melalui latihan soal berjenjang dan kerja kelompok.",
+        "Murid mampu menentukan peluang kejadian bersyarat melalui analisis contoh dan diskusi kelompok.",
+        "Murid mampu menyelesaikan permasalahan kontekstual yang melibatkan peluang kejadian majemuk dan frekuensi harapan melalui pemodelan masalah dan presentasi solusi."
+      ],
+      "Peluang: distribusi, aturan penjumlahan dan perkalian": [
+        "Murid mampu menjelaskan pengertian ruang sampel dan distribusi peluang suatu kejadian melalui percobaan acak dan diskusi kelompok.",
+        "Murid mampu menentukan peluang gabungan dua kejadian dengan aturan penjumlahan dan aturan perkalian melalui latihan soal berjenjang dan kerja kelompok.",
+        "Murid mampu menyelesaikan permasalahan kontekstual yang melibatkan peluang kejadian saling lepas dan saling bebas melalui pemodelan masalah dan presentasi solusi."
+      ],
+      "Representasi dan interpretasi data: kuartil dan penyebaran": [
+        "Murid mampu menyajikan data dalam tabel distribusi frekuensi, histogram, dan diagram kotak garis melalui pengolahan data dan kerja kelompok.",
+        "Murid mampu menentukan mean, median, modus, kuartil, dan jangkauan interkuartil suatu data melalui perhitungan dan latihan terbimbing.",
+        "Murid mampu menafsirkan penyebaran data dan mendeteksi pencilan dengan diagram kotak garis melalui analisis data dan diskusi kelompok.",
+        "Murid mampu menyelesaikan permasalahan kontekstual yang melibatkan representasi dan interpretasi data melalui pemodelan masalah dan presentasi solusi."
+      ],
+      "Statistika: diagram pencar dan regresi linear": [
+        "Murid mampu menjelaskan pengertian data bivariat dan menyajikannya dalam diagram pencar melalui pengumpulan data dan kerja kelompok.",
+        "Murid mampu menentukan persamaan garis regresi linear dengan metode kuadrat terkecil melalui perhitungan dan latihan terbimbing.",
+        "Murid mampu menafsirkan kemiringan dan intersep garis regresi untuk memprediksi nilai suatu variabel melalui analisis data dan diskusi kelompok.",
+        "Murid mampu menyelesaikan permasalahan kontekstual yang melibatkan regresi linear melalui pemodelan masalah dan presentasi solusi."
+      ]
+    },
+    "suggested_asesmen_formatif": [
+      "LKPD",
+      "Rubrik Observasi Kinerja Kelompok"
+    ],
+    "suggested_asesmen_sumatif": [
+      "Pilihan Ganda Kontekstual (HOTS)",
+      "Esai Studi Kasus (SOLO Taxonomy)"
+    ],
+    "suggested_profil": [
+      "Penalaran Kritis",
+      "Komunikasi",
+      "Kolaborasi",
+      "Kewargaan"
+    ]
+  }
+}

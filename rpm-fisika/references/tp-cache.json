@@ -1,0 +1,484 @@
+{
+  "FIS-01": {
+    "buku": {
+      "Dinamika Rotasi & Kesetimbangan Benda Tegar": {
+        "XI": [
+          "Buku XI Bab 3 — Dinamika Gerak Partikel (§D Gerak Rotasi: momen gaya & momen inersia saja; momentum sudut & kesetimbangan benda tegar tidak ada bagian khusus — dari CP/Panduan)"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Elastisitas": {
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Gerak Lurus": {
+        "XI": [
+          "Buku XI Bab 2 — Kinematika"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Gerak Melingkar": {
+        "XI": [
+          "Buku XI Bab 2 — Kinematika"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Gerak Parabola": {
+        "XI": [
+          "Buku XI Bab 2 — Kinematika"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Gravitasi": {
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Hukum Newton & Jenis Gaya": {
+        "XI": [
+          "Buku XI Bab 3 — Dinamika Gerak Partikel"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Momentum & Impuls": {
+        "XI": [
+          "Buku XI Bab 3 — Dinamika Gerak Partikel"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Usaha & Energi": {
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Vektor": {
+        "XI": [
+          "Buku XI Bab 1 — Vektor"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "cp_target": "Murid menganalisis hubungan gerak dan gaya serta pemanfaatannya untuk menjelaskan fenomena alam, desain, atau rekayasa struktur.",
+    "nama": "Hubungan Gerak dan Gaya",
+    "sub_materi": {
+      "Dinamika Rotasi & Kesetimbangan Benda Tegar": [
+        "Murid menganalisis momen gaya dan momen inersia benda tegar melalui penyelidikan benda yang berotasi pada poros tetap.",
+        "Murid menerapkan konsep momentum sudut dan hukum kekekalannya untuk menjelaskan gerak menggelinding dan keseimbangan benda tegar melalui pemecahan masalah kontekstual.",
+        "Murid mengevaluasi desain struktur sederhana berdasarkan syarat kesetimbangan benda tegar melalui perancangan model dan pengujian kestabilannya."
+      ],
+      "Elastisitas": [
+        "Murid menganalisis sifat elastis bahan berdasarkan hukum Hooke melalui penyelidikan hubungan gaya tarik dan pertambahan panjang pegas.",
+        "Murid menentukan modulus elastisitas bahan melalui pengolahan data tegangan dan regangan hasil eksperimen kelompok.",
+        "Murid mengevaluasi penerapan sifat elastis bahan dalam desain teknologi sehari-hari melalui studi kasus dan perancangan solusi sederhana."
+      ],
+      "Gerak Lurus": [
+        "Murid menganalisis besaran-besaran gerak (posisi, perpindahan, kecepatan, percepatan) melalui pengamatan grafik posisi-waktu dan kecepatan-waktu hasil penyelidikan.",
+        "Murid membedakan gerak lurus beraturan dan gerak lurus berubah beraturan melalui analisis data ticker timer dan grafik gerak hasil eksperimen kelompok.",
+        "Murid menerapkan persamaan gerak lurus untuk memecahkan masalah jarak henti dan gerak vertikal melalui pemodelan matematis kasus berkendara yang aman.",
+        "Murid mengevaluasi ketepatan prediksi gerak benda berdasarkan data eksperimen melalui refleksi dan penyusunan rekomendasi keselamatan berkendara."
+      ],
+      "Gerak Melingkar": [
+        "Murid menganalisis besaran-besaran gerak melingkar beraturan (periode, frekuensi, kecepatan sudut, percepatan sentripetal) melalui pengamatan gerak benda pada lintasan melingkar.",
+        "Murid menerapkan konsep gaya sentripetal untuk menjelaskan gerak melingkar dalam kehidupan sehari-hari melalui analisis kasus tikungan jalan dan wahana permainan.",
+        "Murid merancang percobaan gerak melingkar dan mengomunikasikan hubungan antar besaran fisisnya melalui penyajian data dalam tabel dan grafik."
+      ],
+      "Gerak Parabola": [
+        "Murid menganalisis gerak parabola sebagai perpaduan gerak lurus beraturan dan gerak lurus berubah beraturan melalui penyelidikan lintasan peluru dengan simulasi atau eksperimen sederhana.",
+        "Murid menentukan titik tertinggi dan jangkauan gerak parabola melalui perhitungan komponen kecepatan awal dan sudut elevasi dalam pemecahan masalah kontekstual.",
+        "Murid merancang percobaan gerak peluru dan mengevaluasi faktor yang memengaruhi jangkauan melalui analisis data dan presentasi hasil penyelidikan kelompok."
+      ],
+      "Gravitasi": [
+        "Murid menganalisis gaya gravitasi sebagai interaksi antar massa melalui penyelidikan hukum gravitasi Newton dan data gerak benda jatuh.",
+        "Murid menerapkan konsep medan gravitasi dan percepatan gravitasi untuk menjelaskan perbedaan berat benda di berbagai tempat melalui perhitungan dan studi kasus.",
+        "Murid mengevaluasi pemanfaatan konsep gravitasi dalam teknologi peluncuran wahana antariksa melalui analisis kasus dan presentasi argumentasi ilmiah."
+      ],
+      "Hukum Newton & Jenis Gaya": [
+        "Murid menganalisis hubungan gaya, massa, dan percepatan benda melalui penyelidikan Hukum I, II, dan III Newton dalam eksperimen kelompok.",
+        "Murid mengidentifikasi jenis-jenis gaya (gaya berat, gaya normal, gaya gesek, gaya sentripetal) yang bekerja pada benda melalui penggambaran diagram benda bebas.",
+        "Murid menerapkan Hukum Newton untuk memecahkan masalah gerak benda pada bidang datar dan miring melalui analisis resultan gaya dalam studi kasus nyata.",
+        "Murid mengevaluasi penerapan Hukum Newton dalam desain keselamatan berkendara melalui perancangan solusi dan presentasi argumentasi ilmiah."
+      ],
+      "Momentum & Impuls": [
+        "Murid menganalisis hubungan momentum dan impuls benda melalui penyelidikan tumbukan sederhana dan pengolahan data hasil eksperimen.",
+        "Murid menerapkan hukum kekekalan momentum untuk memecahkan masalah tumbukan melalui perhitungan dan pemodelan kasus nyata.",
+        "Murid mengevaluasi penerapan konsep momentum dan impuls dalam teknologi keselamatan (helm, airbag, sabuk pengaman) melalui studi kasus dan presentasi kelompok."
+      ],
+      "Usaha & Energi": [
+        "Murid menganalisis konsep usaha sebagai hasil kali gaya dan perpindahan melalui penyelidikan gaya yang bekerja searah dan membentuk sudut terhadap perpindahan.",
+        "Murid menganalisis hubungan usaha dengan perubahan energi kinetik dan energi potensial melalui analisis data gerak benda pada bidang miring dan gerak jatuh.",
+        "Murid menerapkan hukum kekekalan energi mekanik untuk memecahkan masalah gerak benda melalui perhitungan energi pada berbagai posisi lintasan.",
+        "Murid merancang solusi efisiensi kerja berdasarkan konsep usaha dan energi melalui proyek sederhana dan refleksi atas pemanfaatan energi dalam kehidupan sehari-hari."
+      ],
+      "Vektor": [
+        "Murid mengidentifikasi besaran vektor dan skalar dalam fenomena sehari-hari melalui pengamatan dan pencatatan ciri arah serta besar besaran fisis.",
+        "Murid merepresentasikan vektor dalam bentuk gambar dan komponen melalui penguraian vektor berdasarkan aturan trigonometri dalam kerja kelompok.",
+        "Murid menentukan resultan dua vektor atau lebih melalui metode grafis dan analitis serta mengomunikasikan hasilnya melalui presentasi pemecahan masalah kontekstual."
+      ]
+    }
+  },
+  "FIS-02": {
+    "buku": {
+      "Fluida Dinamis": {
+        "XI": [
+          "Buku XI Bab 4 — Fluida"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Fluida Statis": {
+        "XI": [
+          "Buku XI Bab 4 — Fluida"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "cp_target": "Murid membuat karya yang menunjukkan penerapan hukum fluida dalam kehidupan sehari-hari.",
+    "nama": "Fluida",
+    "sub_materi": {
+      "Fluida Dinamis": [
+        "Murid menganalisis asas kontinuitas pada aliran fluida melalui penyelidikan hubungan luas penampang dan kecepatan aliran dalam pipa.",
+        "Murid menerapkan prinsip Bernoulli untuk menjelaskan fenomena aliran fluida melalui analisis kasus sayap pesawat dan venturimeter.",
+        "Murid memecahkan masalah debit dan kecepatan aliran fluida melalui perhitungan dan pemodelan sistem perpipaan sederhana.",
+        "Murid mengevaluasi penerapan prinsip Bernoulli dalam teknologi sehari-hari melalui perancangan karya dan presentasi hasil penyelidikan kelompok."
+      ],
+      "Fluida Statis": [
+        "Murid menganalisis tekanan hidrostatis pada berbagai kedalaman fluida melalui penyelidikan hubungan tekanan dengan massa jenis dan kedalaman.",
+        "Murid menerapkan prinsip Archimedes untuk menjelaskan peristiwa mengapung, melayang, dan tenggelam melalui eksperimen gaya apung pada benda tercelup.",
+        "Murid menganalisis tegangan permukaan dan viskositas fluida melalui pengamatan fenomena kapilaritas dan aliran fluida kental dalam penyelidikan kelompok.",
+        "Murid merancang karya sederhana yang menerapkan hukum fluida statis melalui pembuatan model dan pengujian fungsinya dalam kehidupan sehari-hari."
+      ]
+    }
+  },
+  "FIS-03": {
+    "buku": {
+      "Gas Ideal & Hukum Termodinamika": {
+        "XI": [
+          "Buku XI Bab 7 — Termodinamika"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Mesin Kalor & Pompa Kalor": {
+        "XI": [
+          "Buku XI Bab 7 — Termodinamika"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Perpindahan Kalor": {
+        "XI": [
+          "Buku XI Bab 6 — Kalor"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Suhu & Kalor": {
+        "XI": [
+          "Buku XI Bab 6 — Kalor"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "cp_target": "Murid menganalisis konsep kalor dan termodinamika serta penerapannya untuk mengidentifikasi fenomena perubahan iklim.",
+    "nama": "Kalor dan Termodinamika",
+    "sub_materi": {
+      "Gas Ideal & Hukum Termodinamika": [
+        "Murid menganalisis perilaku gas ideal berdasarkan hukum-hukum tentang gas melalui penyelidikan hubungan tekanan, volume, dan suhu.",
+        "Murid menganalisis konsep sistem, lingkungan, dan sifat-sifat termodinamika melalui pemodelan proses termodinamika pada diagram p-V.",
+        "Murid menerapkan Hukum I Termodinamika untuk menganalisis usaha dan perubahan energi dalam gas melalui perhitungan pada proses isotermal, isobarik, isokhorik, dan adiabatik.",
+        "Murid mengevaluasi penerapan Hukum II Termodinamika dalam keterbatasan proses alam melalui analisis kasus dan diskusi reflektif."
+      ],
+      "Mesin Kalor & Pompa Kalor": [
+        "Murid menganalisis prinsip kerja mesin kalor berdasarkan siklus termodinamika melalui pemodelan siklus Carnot dan perhitungan efisiensinya.",
+        "Murid membedakan mesin kalor dan pompa kalor berdasarkan arah aliran energi melalui analisis kasus pendingin ruangan dan lemari es.",
+        "Murid mengevaluasi dampak penggunaan mesin kalor terhadap perubahan iklim melalui analisis data emisi dan perancangan rekomendasi efisiensi energi."
+      ],
+      "Perpindahan Kalor": [
+        "Murid menganalisis mekanisme perpindahan kalor secara konduksi, konveksi, dan radiasi melalui penyelidikan perpindahan panas pada berbagai bahan.",
+        "Murid membedakan laju perpindahan kalor pada konduktor dan isolator melalui eksperimen dan pengolahan data hasil pengukuran suhu.",
+        "Murid merancang solusi pengelolaan panas pada bangunan atau peralatan melalui penerapan konsep perpindahan kalor dan refleksi atas efisiensi energi."
+      ],
+      "Suhu & Kalor": [
+        "Murid menganalisis konsep suhu dan skala pengukurannya melalui kalibrasi termometer dan perbandingan skala suhu dalam penyelidikan kelompok.",
+        "Murid menganalisis pengaruh kalor terhadap perubahan suhu benda melalui penyelidikan hubungan kalor, massa, dan kalor jenis.",
+        "Murid menerapkan persamaan kalor untuk memecahkan masalah perubahan wujud dan asas Black melalui eksperimen pencampuran dan pengolahan data.",
+        "Murid mengevaluasi pemanfaatan konsep kalor dalam teknologi pendingin dan pemanas melalui studi kasus dan presentasi hasil analisis."
+      ]
+    }
+  },
+  "FIS-04": {
+    "buku": {
+      "Gelombang": {
+        "XI": [
+          "Buku XI Bab 5 — Gelombang, Bunyi dan Cahaya"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Gelombang Bunyi": {
+        "XI": [
+          "Buku XI Bab 5 — Gelombang, Bunyi dan Cahaya"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Gelombang Cahaya": {
+        "XI": [
+          "Buku XI Bab 5 — Gelombang, Bunyi dan Cahaya"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Getaran": {
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "cp_target": "Murid menganalisis gejala gelombang dan penerapannya dalam kehidupan sehari-hari.",
+    "nama": "Gelombang",
+    "sub_materi": {
+      "Gelombang": [
+        "Murid menganalisis karakteristik gelombang (panjang gelombang, frekuensi, cepat rambat) melalui penyelidikan gelombang pada tali dan slinki.",
+        "Murid membedakan gelombang transversal dan longitudinal serta menjelaskan prinsip pemantulan, interferensi, dan gelombang stasioner melalui demonstrasi dan analisis data.",
+        "Murid merancang percobaan gelombang stasioner dan mengomunikasikan hubungan frekuensi dengan panjang gelombang melalui penyajian data dalam grafik."
+      ],
+      "Gelombang Bunyi": [
+        "Murid menganalisis cepat rambat bunyi pada berbagai medium melalui penyelidikan dan pengolahan data hasil pengukuran.",
+        "Murid menganalisis gejala efek Doppler, resonansi, dan pelayangan bunyi melalui demonstrasi dan pemecahan masalah kontekstual.",
+        "Murid menerapkan konsep intensitas dan taraf intensitas bunyi untuk mengevaluasi tingkat kebisingan lingkungan melalui pengukuran dan analisis data.",
+        "Murid mengevaluasi pemanfaatan gelombang bunyi dalam teknologi (USG, sonar, alat musik) melalui studi kasus dan perancangan solusi sederhana."
+      ],
+      "Gelombang Cahaya": [
+        "Murid menganalisis gejala interferensi dan difraksi cahaya melalui penyelidikan pola terang-gelap pada celah dan kisi.",
+        "Murid menganalisis polarisasi cahaya dan pemanfaatannya melalui demonstrasi dan pemecahan masalah kontekstual.",
+        "Murid mengevaluasi penerapan gelombang cahaya dalam teknologi (laser, serat optik, kacamata polarisasi) melalui studi kasus dan presentasi kelompok."
+      ],
+      "Getaran": [
+        "Murid menganalisis besaran-besaran getaran (periode, frekuensi, amplitudo) melalui penyelidikan ayunan bandul dan osilasi pegas.",
+        "Murid menerapkan konsep getaran harmonis sederhana untuk memecahkan masalah gerak osilasi melalui perhitungan dan pemodelan matematis.",
+        "Murid mengevaluasi penerapan getaran dalam teknologi (jam pendulum, sistem peredam) melalui studi kasus dan presentasi hasil penyelidikan."
+      ]
+    }
+  },
+  "FIS-05": {
+    "buku": {
+      "Listrik Arus Searah": {
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 2 — Listrik Arus Searah"
+        ]
+      },
+      "Listrik Statis": {
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 1 — Listrik Statis"
+        ]
+      }
+    },
+    "cp_target": "Murid mengevaluasi rangkaian listrik.",
+    "nama": "Rangkaian Listrik",
+    "sub_materi": {
+      "Listrik Arus Searah": [
+        "Murid menganalisis hubungan arus, beda potensial, dan hambatan berdasarkan hukum Ohm melalui penyelidikan rangkaian listrik sederhana.",
+        "Murid menerapkan hukum Kirchhoff untuk menganalisis rangkaian majemuk melalui perhitungan arus dan tegangan pada rangkaian campuran.",
+        "Murid mengevaluasi daya listrik dan efisiensi energi pada rangkaian rumah tangga melalui perhitungan biaya pemakaian dan analisis data tagihan listrik.",
+        "Murid merancang rangkaian listrik arus searah yang aman dan efisien melalui proyek miniatur instalasi dan pengujian fungsinya."
+      ],
+      "Listrik Statis": [
+        "Murid menganalisis interaksi antar benda bermuatan listrik berdasarkan hukum Coulomb melalui penyelidikan gaya listrik dan pengolahan data.",
+        "Murid menganalisis medan listrik muatan titik dan pada pelat paralel melalui pemodelan garis medan dan perhitungan kuat medan.",
+        "Murid menerapkan konsep energi potensial dan potensial listrik untuk menjelaskan kapasitor keping sejajar melalui perhitungan kapasitansi dan energi tersimpan.",
+        "Murid mengevaluasi rangkaian kapasitor seri dan paralel melalui perancangan rangkaian dan analisis kasus pemanfaatan kapasitor dalam teknologi."
+      ]
+    }
+  },
+  "FIS-06": {
+    "buku": {
+      "Arus Bolak-Balik": {
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 4 — Arus Bolak-Balik"
+        ]
+      },
+      "Gelombang Elektromagnetik": {
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 5 — Gelombang Elektromagnetik"
+        ]
+      },
+      "Induksi Elektromagnetik": {
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 3 — Kemagnetan"
+        ]
+      },
+      "Kemagnetan": {
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 3 — Kemagnetan"
+        ]
+      }
+    },
+    "cp_target": "Murid menganalisis fenomena elektromagnetik.",
+    "nama": "Fenomena Elektromagnetik",
+    "sub_materi": {
+      "Arus Bolak-Balik": [
+        "Murid menganalisis persamaan arus bolak-balik (tegangan dan arus efektif) melalui penyelidikan sinyal AC dengan osiloskop atau simulasi.",
+        "Murid menganalisis karakteristik rangkaian RLC (resistor, induktor, kapasitor) melalui perhitungan impedansi dan diagram fasor.",
+        "Murid mengevaluasi fenomena resonansi rangkaian RLC dan pemanfaatannya melalui analisis kasus radio dan perancangan solusi sederhana."
+      ],
+      "Gelombang Elektromagnetik": [
+        "Murid menganalisis perambatan gelombang elektromagnetik dan sifat-sifatnya melalui pemodelan dan perbandingan dengan gelombang mekanik.",
+        "Murid mengklasifikasikan spektrum gelombang elektromagnetik berdasarkan frekuensi dan panjang gelombang melalui analisis data spektrum.",
+        "Murid menganalisis energi gelombang elektromagnetik dan pemanfaatannya (sinar-X, ultraviolet, inframerah, gelombang mikro, radio) melalui studi kasus teknologi.",
+        "Murid mengevaluasi dampak pemanfaatan gelombang elektromagnetik bagi kehidupan dan kesehatan melalui diskusi reflektif dan penyusunan rekomendasi bijak."
+      ],
+      "Induksi Elektromagnetik": [
+        "Murid menganalisis fluks magnet dan faktor yang memengaruhi besar GGL induksi melalui penyelidikan gerak relatif konduktor dalam medan magnet.",
+        "Murid menerapkan hukum Faraday dan hukum Lenz untuk menentukan arah dan besar arus induksi melalui pemecahan masalah kontekstual.",
+        "Murid menganalisis prinsip kerja generator dan transformator berdasarkan induksi elektromagnetik melalui pemodelan dan perhitungan efisiensi.",
+        "Murid mengevaluasi penerapan induksi elektromagnetik dalam pembangkit listrik melalui studi kasus dan perancangan rekomendasi sumber energi."
+      ],
+      "Kemagnetan": [
+        "Murid menganalisis pola dan arah garis medan magnet di sekitar magnet batang dan konduktor berarus melalui penyelidikan serbuk besi dan kompas.",
+        "Murid menganalisis gaya magnet pada muatan bergerak dan kawat berarus listrik melalui perhitungan gaya Lorentz dalam pemecahan masalah.",
+        "Murid menerapkan prinsip gaya magnet dalam cara kerja motor listrik melalui pemodelan dan analisis kasus teknologi sehari-hari.",
+        "Murid mengevaluasi pemanfaatan medan magnet dalam teknologi (MRI, kereta maglev, kompas) melalui studi kasus dan presentasi kelompok."
+      ]
+    }
+  },
+  "FIS-07": {
+    "buku": {
+      "Fisika Inti dan Radioaktivitas": {
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 9 — Fisika Inti dan Radioaktivitas"
+        ]
+      },
+      "Gejala Kuantum": {
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 8 — Gejala Kuantum"
+        ]
+      },
+      "Relativitas": {
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 7 — Relativitas"
+        ]
+      }
+    },
+    "cp_target": "Murid menganalisis teori dasar fisika modern dan pengaruhnya terhadap perkembangan teknologi.",
+    "nama": "Teori Dasar Fisika Modern",
+    "sub_materi": {
+      "Fisika Inti dan Radioaktivitas": [
+        "Murid menganalisis karakteristik inti atom, defek massa, dan energi ikat melalui perhitungan dan pemodelan struktur inti.",
+        "Murid menganalisis proses peluruhan radioaktif (alfa, beta, gamma) melalui pengolahan data waktu paruh dan grafik peluruhan.",
+        "Murid menerapkan konsep reaksi inti (fisi dan fusi) untuk menjelaskan sumber energi matahari dan PLTN melalui analisis kasus.",
+        "Murid mengevaluasi pemanfaatan dan bahaya radioaktivitas serta proteksinya melalui studi kasus dan penyusunan rekomendasi keselamatan radiasi."
+      ],
+      "Gejala Kuantum": [
+        "Murid menganalisis konsep foton berdasarkan radiasi benda hitam dan teori kuantum Planck melalui penyelidikan data spektrum dan pergeseran Wien.",
+        "Murid menganalisis efek fotolistrik sebagai bukti sifat partikel cahaya melalui penyelidikan hubungan frekuensi cahaya dan energi kinetik elektron.",
+        "Murid menganalisis efek Compton dan sinar-X sebagai gejala kuantum melalui pemecahan masalah dan studi kasus pencitraan medis.",
+        "Murid mengevaluasi pengaruh teori kuantum terhadap perkembangan elektronika melalui studi kasus dan presentasi argumentasi ilmiah."
+      ],
+      "Relativitas": [
+        "Murid menganalisis postulat pertama dan kedua Einstein tentang relativitas khusus melalui perbandingan gerak relatif Newton dan Einstein.",
+        "Murid menerapkan konsep dilatasi waktu dan penambahan kecepatan relativistik melalui perhitungan dan pemecahan masalah kontekstual.",
+        "Murid mengevaluasi implikasi teori relativitas terhadap pemahaman ruang dan waktu melalui diskusi reflektif dan studi kasus teknologi GPS."
+      ]
+    }
+  },
+  "FIS-08": {
+    "buku": {
+      "Gerbang Logika": {
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 6 — Pengantar Instrumentasi Digital"
+        ]
+      },
+      "Sistem Elektronika": {
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 6 — Pengantar Instrumentasi Digital"
+        ]
+      }
+    },
+    "cp_target": "Murid menerapkan teori dasar digital dalam kehidupan sehari-hari.",
+    "nama": "Teori Dasar Digital",
+    "sub_materi": {
+      "Gerbang Logika": [
+        "Murid menganalisis prinsip gerbang logika (AND, OR, NOT, NAND, NOR) melalui penyusunan tabel kebenaran hasil penyelidikan rangkaian.",
+        "Murid menerapkan gerbang logika untuk merancang rangkaian kombinasional sederhana melalui pemodelan dan simulasi digital.",
+        "Murid mengevaluasi penerapan gerbang logika dalam teknologi digital sehari-hari melalui studi kasus dan presentasi hasil rancangan kelompok."
+      ],
+      "Sistem Elektronika": [
+        "Murid menganalisis sistem elektronika berdasarkan komponen penyusunnya melalui identifikasi fungsi sensor, pengolah, dan aktuator pada perangkat sehari-hari.",
+        "Murid menganalisis sifat semikonduktor dan cara kerja dioda, transistor, serta sirkuit terpadu melalui penyelidikan rangkaian sederhana.",
+        "Murid merancang sistem elektronika sederhana melalui proyek rangkaian dan pengujian fungsinya dalam pemecahan masalah nyata."
+      ]
+    }
+  }
+}

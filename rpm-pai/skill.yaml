@@ -1,0 +1,8 @@
+name: local_rpm_generator_pai_sma
+title: Local RPM Generator PAI dan Budi Pekerti SMA
+description: Panduan pembuatan Rencana Pembelajaran Mendalam (RPM) Pendidikan Agama Islam dan Budi Pekerti SMA Fase E/F (Kelas X–XII) lewat chat, mengikuti pola skill RPM yang sudah ada — 5 materi (elemen CP), 32 sub-materi esensial, 119 TP (3–5 TP per sub-materi).
+category: Work and knowledge
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false

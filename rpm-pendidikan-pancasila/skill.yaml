@@ -1,0 +1,8 @@
+name: local_rpm_generator_pendidikan_pancasila_sma
+title: Local RPM Generator Pendidikan Pancasila SMA
+description: Panduan pembuatan Rencana Pembelajaran Mendalam (RPM) Pendidikan Pancasila SMA Fase E/F (Kelas X–XII) lewat chat, mengikuti pola skill RPM yang sudah ada — 4 materi (elemen CP), 27 sub-materi esensial, 89 TP (3–4 TP per sub-materi).
+category: Work and knowledge
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false

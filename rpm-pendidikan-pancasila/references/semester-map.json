@@ -1,0 +1,49 @@
+{
+  "PAN-01": {
+    "Cara Pandang Para Pendiri Negara tentang Dasar Negara": "Ganjil",
+    "Kedudukan Pancasila sebagai Dasar Negara, Pandangan Hidup Bangsa, dan Ideologi Negara": "Ganjil",
+    "Kedudukan Pancasila sebagai Ideologi Negara": "Ganjil",
+    "Peluang dan Tantangan Penerapan Nilai-Nilai Pancasila dalam Kehidupan Global": "Ganjil",
+    "Perilaku Sesuai Nilai-Nilai Pancasila sebagai Identitas Nasional dalam Kehidupan Sehari-Hari": "Ganjil",
+    "Rumusan dan Keterkaitan Sila-Sila dalam Pancasila": "Ganjil"
+  },
+  "PAN-02": {
+    "Kasus Pelanggaran Hak dan Pengingkaran Kewajiban Warga Negara serta Solusinya sebagai Upaya Perlindungan Hukum": "Ganjil",
+    "Makna Kedudukan Pancasila sebagai Sumber dari Segala Sumber Hukum Negara": "Ganjil",
+    "Makna Kesatuan Pancasila dengan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945": "Ganjil",
+    "Perilaku Taat Hukum berdasarkan Peraturan yang Berlaku": "Ganjil",
+    "Periodisasi Pemberlakuan Undang-Undang Dasar di Indonesia": "Ganjil",
+    "Perubahan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945": "Ganjil",
+    "Sikap Demokratis berdasarkan UUD NRI Tahun 1945 dalam Era Keterbukaan Informasi": "Ganjil",
+    "Tata Urutan Peraturan Perundang-Undangan di Indonesia": "Ganjil"
+  },
+  "PAN-03": {
+    "Kegiatan Bersama dengan Prinsip Gotong Royong dalam Praktik Hidup Sehari-Hari": "Genap",
+    "Makna Semboyan Bhinneka Tunggal Ika sebagai Modal Sosial": "Genap",
+    "Potensi Konflik dan Solusi yang Berkeadilan terhadap Permasalahan Keberagaman di Masyarakat": "Genap",
+    "Prinsip Gotong Royong sebagai Perwujudan Sistem Ekonomi Pancasila yang Inklusif dan Berkeadilan": "Genap"
+  },
+  "PAN-04": {
+    "Ancaman, Tantangan, Hambatan, dan Gangguan (ATHG) yang Dihadapi Indonesia": "Genap",
+    "Nilai-Nilai Pancasila dalam Konteks Pembangunan Nasional": "Genap",
+    "Peran Indonesia dalam Hubungan Antarnegara": "Genap",
+    "Peran Lembaga-Lembaga Negara dalam Bidang Politik, Ekonomi, Sosial, Budaya, Pertahanan dan Keamanan": "Genap",
+    "Peran dan Kedudukan sebagai Warga Negara Indonesia": "Genap",
+    "Praktik Demokrasi Berlandaskan Pancasila dalam Kehidupan Berbangsa dan Bernegara": "Ganjil",
+    "Sistem Pemerintahan Indonesia": "Genap",
+    "Sistem Pertahanan dan Keamanan Negara": "Genap",
+    "Solusi terkait ATHG yang Dihadapi Indonesia": "Genap"
+  },
+  "_catatan": "Pemetaan semester mengikuti urutan bab Buku Siswa: Kelas X Bab 1-2 Ganjil (PAN-01, PAN-02), Bab 3-4 Genap (PAN-03, PAN-04); Kelas XI Bab 1-2 Ganjil (PAN-01, PAN-02, Praktik Demokrasi PAN-04), Bab 3-4 Genap (PAN-03, PAN-04 kecuali Praktik Demokrasi); Kelas XII Bab 1-4 Ganjil (PAN-01, PAN-02), Bab 5-7 Genap (PAN-03, PAN-04). Alur Tujuan Pembelajaran Panduan (hlm. 168-169) menempatkan sebagian butir Fase F di kelas yang berbeda dengan bab bukunya — lihat _tidak_pasti.",
+  "_tidak_pasti": [
+    "PAN-01 s.d. PAN-04 | seluruh sub-materi | pembagian semester mengikuti urutan bab — tidak satu pun prakata Buku Siswa X, XI, dan XII menyatakan pembagian semester secara eksplisit; pemetaan mengikuti urutan bab; konfirmasi ke ATP sekolah",
+    "PAN-04 | Ancaman, Tantangan, Hambatan, dan Gangguan (ATHG) yang Dihadapi Indonesia; Solusi terkait ATHG yang Dihadapi Indonesia | kelas XI (Buku XI Bab 4) vs Kelas XII menurut Alur Tujuan Pembelajaran Panduan (hlm. 168-169, butir 12) — bab khusus ATHG hanya ada di Buku XI Bab 4; frasa ATHG di Buku XII hanya muncul sepintas; bila sekolah mengikuti ATP Panduan, kedua sub-materi ini diajarkan di Kelas XII dari CP/Panduan",
+    "PAN-03 | Potensi Konflik dan Solusi yang Berkeadilan terhadap Permasalahan Keberagaman di Masyarakat | kelas XI (Buku XI Bab 3) vs Kelas XII menurut Alur Tujuan Pembelajaran Panduan (hlm. 168-169, butir 14) — bab khusus konflik keberagaman hanya ada di Buku XI Bab 3; frasa 'potensi konflik' tidak muncul di Buku XII; bila sekolah mengikuti ATP Panduan, sub-materi ini diajarkan di Kelas XII dari CP/Panduan",
+    "PAN-04 | Peran Lembaga-Lembaga Negara dalam Bidang Politik, Ekonomi, Sosial, Budaya, Pertahanan dan Keamanan | kelas XII (Buku XII Bab 6) vs Kelas XI menurut Alur Tujuan Pembelajaran Panduan (hlm. 168-169, butir 10) — bab khusus lembaga negara hanya ada di Buku XII Bab 6; di Buku XI frasa 'lembaga negara' hanya muncul sepintas; bila sekolah mengikuti ATP Panduan, sub-materi ini diajarkan di Kelas XI dari CP/Panduan",
+    "PAN-04 | Praktik Demokrasi Berlandaskan Pancasila dalam Kehidupan Berbangsa dan Bernegara | kelas XI (Buku XI Bab 2 §C Perilaku Demokratis) menurut Alur Tujuan Pembelajaran Panduan (hlm. 168, butir 4) — Buku XII Bab 7 (Menjadi Pelopor Pemilih Pemula dalam Demokrasi Indonesia) membahas praktik demokrasi elektoral sebagai lanjutan; guru dapat memakainya sebagai pendalaman di Kelas XII",
+    "PAN-01 | Perilaku Sesuai Nilai-Nilai Pancasila sebagai Identitas Nasional dalam Kehidupan Sehari-Hari | kelas XI (Buku XI Bab 1 §C Pancasila dalam Tindakan) menurut Alur Tujuan Pembelajaran Panduan (hlm. 168, butir 2) — Buku XII Bab 1 (Ber-Pancasila dalam Keseharian di Masyarakat) membahas tema yang sama sebagai pendalaman; guru dapat memakainya di Kelas XII",
+    "PAN-02 | Makna Kesatuan Pancasila dengan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 | kelas XI menurut Alur Tujuan Pembelajaran Panduan (hlm. 168, butir 6) — tidak ada bab khusus di Buku Siswa XI maupun XII (frasa 'kesatuan Pancasila' tidak muncul di kedua buku); TP diajarkan dari CP/Panduan; rujukan terdekat: Buku XI Bab 2 (dinamika UUD) dan Buku X Bab 2 §D.3 (hubungan Pancasila dengan peraturan perundang-undangan, Fase E)",
+    "PAN-01 | Kedudukan Pancasila sebagai Ideologi Negara | sub-materi tersendiri (Kelas XI, Buku XI Bab 1 §D) — bukan baris tersendiri dalam tabel Pemetaan Materi Esensial Fase F (Panduan hlm. 74-75), melainkan butir 5 Alur Tujuan Pembelajaran Panduan (hlm. 168: 'Menganalisis kedudukan Pancasila sebagai ideologi negara'); bila guru menganggapnya bagian dari 'Rumusan dan Keterkaitan Sila-Sila', kedua sub-materi dapat digabung",
+    "PAN-02 | Kasus Pelanggaran Hak dan Pengingkaran Kewajiban Warga Negara serta Solusinya sebagai Upaya Perlindungan Hukum | satu sub-materi Kelas XII memakai DUA bab (Buku XII Bab 3 + Bab 4) — Bab 3 membahas kesadaran atas kasus, Bab 4 merancang gagasan solutif; bila sekolah memisahnya, buat dua sub-materi (kasus di Bab 3; solusi di Bab 4)"
+  ]
+}

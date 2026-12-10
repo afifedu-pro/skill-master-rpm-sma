@@ -1,0 +1,8 @@
+name: sma_rpm_generator_seni_teater
+title: RPM Generator Seni Teater SMA (Fase E/F)
+description: Panduan pembuatan Rencana Pembelajaran Mendalam (RPM) Seni Teater SMA Fase E (Kelas X) dan Fase F (Kelas XI-XII) lewat chat, mengikuti pola skill RPM yang sudah ada — 5 materi (elemen CP), 38 sub-materi esensial, 133 TP (3–4 TP per sub-materi).
+category: Work and knowledge
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false

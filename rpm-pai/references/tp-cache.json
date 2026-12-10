@@ -1,0 +1,647 @@
+{
+  "PAI-01": {
+    "buku": {
+      "Berlomba-lomba dalam Kebaikan dan Etos Kerja": {
+        "X": [
+          "Buku X Bab 1 — Meraih Kesuksesan dengan Kompetisi dalam Kebaikan dan Etos Kerja"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Berpikir Kritis dan Semangat Mencintai Iptek": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab 1 — Membiasakan Berpikir Kritis dan Semangat Mencintai Iptek"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Cinta Tanah Air dan Moderasi Beragama": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 6 — Cinta Tanah Air dan Moderasi Beragama"
+        ]
+      },
+      "Larangan Pergaulan Bebas dan Zina": {
+        "X": [
+          "Buku X Bab 6 — Menjauhi Pergaulan Bebas dan Perbuatan Zina untuk Melindungi Harkat dan Martabat Manusia"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Sabar dalam Menghadapi Musibah dan Ujian": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 1 — Sabar Dalam Menghadapi Musibah Dan Ujian"
+        ]
+      },
+      "Toleransi dan Memelihara Kehidupan Manusia": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab 6 — Menguatkan Kerukunan melalui Toleransi dan Memelihara Kehidupan Manusia"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "cp_target": "Pada akhir Fase E, murid membaca, menghafal, menulis, dan menganalisis ayat Al-Qur'an tentang perintah berlomba-lomba dalam kebaikan, larangan pergaulan bebas, dan zina beserta hadis terkait. Pada akhir Fase F, murid membaca, menghafal, menulis, dan merefleksikan ayat Al-Qur'an tentang pentingnya berpikir kritis, ilmu pengetahuan dan teknologi, memelihara kehidupan manusia, dan moderasi beragama beserta hadis terkait.",
+    "nama": "Al-Qur'an Hadis",
+    "sub_materi": {
+      "Berlomba-lomba dalam Kebaikan dan Etos Kerja": [
+        "Murid membaca dan menulis Q.S. al-Māidah/5: 48 dan Q.S. at-Taubah/9: 105 dengan benar sesuai kaidah tajwid dan imla melalui latihan tadarus, penulisan, dan setoran hafalan.",
+        "Murid menganalisis kandungan Q.S. al-Māidah/5: 48 tentang perintah berlomba-lomba dalam kebaikan melalui telaah terjemah, tafsir, dan asbabun nuzul ayat.",
+        "Murid menganalisis kandungan Q.S. at-Taubah/9: 105 tentang etos kerja melalui telaah terjemah dan tafsir serta hadis terkait.",
+        "Murid menerapkan nilai kompetisi dalam kebaikan dan etos kerja dalam kehidupan sehari-hari melalui penyusunan rencana aksi dan refleksi pengalaman nyata."
+      ],
+      "Berpikir Kritis dan Semangat Mencintai Iptek": [
+        "Murid membaca dan menghafal Q.S. Āli 'Imrān/3: 190–191 dan Q.S. ar-Raḥmān/55: 33 dengan tartil dan benar melalui latihan tadarus dan setoran hafalan.",
+        "Murid menganalisis kandungan Q.S. Āli 'Imrān/3: 190–191 tentang pentingnya berpikir kritis melalui telaah terjemah, tafsir, dan hadis terkait.",
+        "Murid menganalisis kandungan Q.S. ar-Raḥmān/55: 33 tentang semangat mencintai ilmu pengetahuan dan teknologi melalui telaah terjemah dan tafsir serta contoh penerapan iptek.",
+        "Murid merefleksikan pentingnya berpikir kritis dan iptek dalam kehidupan melalui penyusunan gagasan dan presentasi hasil telaah kelompok."
+      ],
+      "Cinta Tanah Air dan Moderasi Beragama": [
+        "Murid membaca Q.S. al-Qaṣaṣ/28: 85 dan Q.S. al-Baqarah/2: 143 dengan tartil dan benar melalui latihan tadarus dan bimbingan tajwid.",
+        "Murid menganalisis kandungan Q.S. al-Qaṣaṣ/28: 85 tentang cinta tanah air melalui telaah terjemah, tafsir, dan hadis terkait.",
+        "Murid menganalisis kandungan Q.S. al-Baqarah/2: 143 tentang moderasi beragama melalui telaah terjemah dan tafsir serta contoh sikap moderat.",
+        "Murid merefleksikan sikap cinta tanah air dan moderasi beragama dalam kehidupan berbangsa melalui diskusi dan penyusunan aksi nyata di lingkungan sekolah."
+      ],
+      "Larangan Pergaulan Bebas dan Zina": [
+        "Murid membaca dan menghafal Q.S. al-Isrā'/17: 32 dan Q.S. an-Nūr/24: 2 dengan tartil dan benar melalui latihan tadarus dan setoran hafalan.",
+        "Murid menganalisis kandungan Q.S. al-Isrā'/17: 32 dan Q.S. an-Nūr/24: 2 tentang larangan pergaulan bebas dan perbuatan zina melalui telaah terjemah, tafsir, dan hadis terkait.",
+        "Murid mengevaluasi dampak pergaulan bebas dan zina bagi harkat dan martabat manusia melalui analisis kasus dan diskusi kelompok.",
+        "Murid membiasakan sikap menjaga kehormatan diri dan menghindari pergaulan bebas melalui penyusunan komitmen dan refleksi perilaku sehari-hari."
+      ],
+      "Sabar dalam Menghadapi Musibah dan Ujian": [
+        "Murid membaca dan menghafal Q.S. al-Baqarah/2: 155–156 dan Q.S. Ibrāhīm/14: 9 dengan tartil dan benar melalui latihan tadarus dan setoran hafalan.",
+        "Murid menganalisis kandungan Q.S. al-Baqarah/2: 155–156 dan Q.S. Ibrāhīm/14: 9 tentang sabar dalam menghadapi musibah melalui telaah terjemah, tafsir, dan asbabun nuzul.",
+        "Murid menganalisis hadis-hadis tentang sabar dalam menghadapi cobaan dan ujian melalui telaah matan hadis dan contoh penerapannya.",
+        "Murid menerapkan prinsip sabar dalam menghadapi musibah dan ujian melalui refleksi pengalaman pribadi dan penyusunan langkah menghadapi cobaan."
+      ],
+      "Toleransi dan Memelihara Kehidupan Manusia": [
+        "Murid membaca dan menghafal Q.S. Yūnus/10: 40–41 dan Q.S. al-Māidah/5: 32 dengan tartil dan benar melalui latihan tadarus dan setoran hafalan.",
+        "Murid menganalisis kandungan Q.S. Yūnus/10: 40–41 tentang toleransi melalui telaah terjemah, tafsir, dan hadis terkait.",
+        "Murid menganalisis kandungan Q.S. al-Māidah/5: 32 tentang memelihara kehidupan manusia melalui telaah terjemah dan tafsir serta analisis kasus.",
+        "Murid merefleksikan sikap toleran dan penghargaan terhadap kehidupan manusia dalam kehidupan bermasyarakat melalui diskusi dan penyusunan komitmen bersama."
+      ]
+    },
+    "suggested_asesmen_formatif": [
+      "Lembar Kerja Analisis Ayat dan Hadis",
+      "Penilaian Kinerja Membaca dan Menghafal Ayat"
+    ],
+    "suggested_asesmen_sumatif": [
+      "Tes Studi Kasus Penerapan Ayat dalam Kehidupan",
+      "Rubrik Presentasi Tafsir Ayat"
+    ],
+    "suggested_profil": [
+      "Keimanan dan Ketakwaan kepada Tuhan Yang Maha Esa",
+      "Penalaran Kritis",
+      "Komunikasi",
+      "Kemandirian"
+    ]
+  },
+  "PAI-02": {
+    "buku": {
+      "Bukti Beriman: Janji, Syukur, Lisan, dan Aib": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab 2 — Bukti Beriman: Memenuhi Janji, Mensyukuri Nikmat, Memelihara Lisan, Menutupi Aib Orang Lain"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Ilmu Kalam": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 7 — Ilmu Kalam"
+        ]
+      },
+      "Iman, Islam, dan Ihsan": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 2 — Indahnya Kehidupan Bermakna"
+        ]
+      },
+      "Mencintai Allah Swt., Khauf, Raja', dan Tawakkal": {
+        "X": [
+          "Buku X Bab 7 — Hakikat Mencintai Allah Swt., Khauf, Raja', dan Tawakkal Kepada-Nya"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Menjaga Kehormatan, Ikhlas, Malu, dan Zuhud": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab 7 — Menguatkan Iman dengan Menjaga Kehormatan, Ikhlas, Malu, dan Zuhud"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Syu'abul Iman (Cabang-cabang Iman)": {
+        "X": [
+          "Buku X Bab 2 — Memahami Hakikat dan Mewujudkan Ketauhidan dengan Syu'abul (Cabang) Iman"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "cp_target": "Pada akhir Fase E, murid meyakini dan merefleksikan beberapa cabang iman (syu'ab al-īmān). Pada akhir Fase F, murid meyakini dan merefleksikan beberapa cabang iman (syu'ab al-īmān) serta keterkaitan antara iman, Islam, dan ihsan.",
+    "nama": "Akidah",
+    "sub_materi": {
+      "Bukti Beriman: Janji, Syukur, Lisan, dan Aib": [
+        "Murid menganalisis cabang iman berupa memenuhi janji, mensyukuri nikmat, memelihara lisan, dan menutupi aib orang lain melalui telaah dalil dan contoh perilaku.",
+        "Murid menyajikan paparan tentang cabang iman tersebut melalui presentasi kelompok dan diskusi kelas.",
+        "Murid meyakini bahwa memenuhi janji, mensyukuri nikmat, memelihara lisan, dan menutupi aib orang lain adalah bagian dari ajaran agama melalui refleksi dan penguatan keyakinan.",
+        "Murid membiasakan sikap tanggung jawab, memenuhi janji, mensyukuri nikmat, memelihara lisan, dan menutupi aib orang lain melalui pembiasaan dan jurnal perilaku."
+      ],
+      "Ilmu Kalam": [
+        "Murid menjelaskan pengertian, tujuan, dan dalil-dalil terkait ilmu kalam melalui telaah literatur dan diskusi kelompok.",
+        "Murid menganalisis manfaat ilmu kalam bagi penguatan akidah melalui telaah pemikiran ulama dan contoh persoalan keimanan.",
+        "Murid merefleksikan peran ilmu kalam dalam membentuk karakter insan kamil melalui diskusi dan penyusunan argumen."
+      ],
+      "Iman, Islam, dan Ihsan": [
+        "Murid menjelaskan pengertian iman, Islam, dan ihsan serta dalil-dalil terkait melalui telaah ayat, hadis Jibril, dan penjelasan ulama.",
+        "Murid mengklasifikasikan makna dan rukun iman, Islam, dan ihsan melalui pemetaan konsep dan diskusi kelompok.",
+        "Murid menganalisis keterkaitan antara iman, Islam, dan ihsan serta keutamaannya melalui telaah hadis Jibril dan studi kasus perilaku.",
+        "Murid mendemonstrasikan contoh perilaku iman, Islam, dan ihsan dalam kehidupan sehari-hari melalui role-play dan refleksi menuju insan kamil."
+      ],
+      "Mencintai Allah Swt., Khauf, Raja', dan Tawakkal": [
+        "Murid menganalisis hakikat mencintai Allah Swt., khauf, raja', dan tawakkal sebagai cabang iman melalui telaah dalil dan penjelasan ulama.",
+        "Murid membedakan sikap khauf dan raja' serta kedudukannya dalam keimanan melalui analisis contoh perilaku dan diskusi kelompok.",
+        "Murid meyakini bahwa iman memiliki banyak cabang, termasuk cinta kepada Allah, khauf, raja', dan tawakkal, melalui refleksi dan penguatan keyakinan.",
+        "Murid membiasakan perilaku cinta kepada Allah Swt., khauf, raja', dan tawakkal dalam kehidupan sehari-hari melalui pembiasaan ibadah dan refleksi diri."
+      ],
+      "Menjaga Kehormatan, Ikhlas, Malu, dan Zuhud": [
+        "Murid menjelaskan pengertian dan dasar naqli cabang iman berupa menjaga kehormatan, ikhlas, malu, dan zuhud melalui telaah ayat dan hadis.",
+        "Murid menganalisis cabang iman berupa menjaga kehormatan, ikhlas, malu, dan zuhud melalui telaah dalil dan contoh perilaku sehari-hari.",
+        "Murid menyajikan hasil analisis tentang cabang iman tersebut melalui presentasi kelompok dan diskusi kelas.",
+        "Murid membiasakan sikap menjaga kehormatan, ikhlas, malu, dan hidup sederhana sebagai wujud cabang iman melalui pembiasaan di lingkungan keluarga, sekolah, dan masyarakat."
+      ],
+      "Syu'abul Iman (Cabang-cabang Iman)": [
+        "Murid menganalisis pengertian, dalil, macam, dan manfaat syu'abul iman (cabang-cabang iman) melalui telaah ayat, hadis, dan literatur keislaman.",
+        "Murid membedakan cabang-cabang iman yang berkaitan dengan hati, lisan, dan anggota badan melalui klasifikasi dan diskusi kelompok.",
+        "Murid meyakini bahwa iman memiliki banyak cabang yang harus diwujudkan dalam perilaku melalui refleksi dan penguatan keyakinan.",
+        "Murid membiasakan sikap disiplin, jujur, dan bertanggung jawab sebagai wujud cabang iman melalui pembiasaan dan pemantauan perilaku sehari-hari."
+      ]
+    },
+    "suggested_asesmen_formatif": [
+      "Lembar Kerja Analisis Cabang Iman",
+      "Jurnal Refleksi Pengamalan Iman"
+    ],
+    "suggested_asesmen_sumatif": [
+      "Tes Studi Kasus Penerapan Cabang Iman",
+      "Rubrik Presentasi Keterkaitan Iman, Islam, dan Ihsan"
+    ],
+    "suggested_profil": [
+      "Keimanan dan Ketakwaan kepada Tuhan Yang Maha Esa",
+      "Penalaran Kritis",
+      "Komunikasi",
+      "Kemandirian"
+    ]
+  },
+  "PAI-03": {
+    "buku": {
+      "Adab Menggunakan Media Sosial": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab 8 — Adab Menggunakan Media Sosial"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Menghindari Akhlak Madzmumah dan Membiasakan Akhlak Mahmudah": {
+        "X": [
+          "Buku X Bab 8 — Menghindari Akhlak Madzmumah dan Membiasakan Akhlak Mahmudah Agar Hidup Nyaman dan Berkah"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Menghindari Berfoya-foya, Riya', Sum'ah, Takabbur, dan Hasad": {
+        "X": [
+          "Buku X Bab 3 — Menjalani Hidup Penuh Manfaat dengan Menghindari Berfoya-foya, Riya', Sum'ah, Takabbur, dan Hasad"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Menghindari Perkelahian Pelajar, Minuman Keras, dan Narkoba": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab 3 — Menghindari Perkelahian Pelajar, Minuman Keras, dan Narkoba"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Munafik dan Keras Hati": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 3 — Munafik dan Keras Hati Tak Akan Pernah Maju"
+        ]
+      },
+      "Sikap Inovatif dan Etika dalam Berorganisasi": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 8 — Sikap Inovatif dan Etika dalam Berorganisasi"
+        ]
+      }
+    },
+    "cp_target": "Pada akhir Fase E, murid menerapkan manfaat menghindari penyakit hati. Pada akhir Fase F, murid menerapkan manfaat menghindari penyakit sosial serta merefleksikan adab bermasyarakat dan etika digital dalam Islam.",
+    "nama": "Akhlak",
+    "sub_materi": {
+      "Adab Menggunakan Media Sosial": [
+        "Murid menjelaskan adab menggunakan media sosial dan dalil naqlinya melalui telaah ayat, hadis, dan contoh perilaku.",
+        "Murid menganalisis adab menggunakan media sosial dalam Islam melalui telaah kasus ujaran kebencian dan penyebaran hoaks.",
+        "Murid membiasakan sikap menggunakan media sosial yang santun, saling menghormati, dan bertanggung jawab melalui pembuatan postingan dan komentar positif."
+      ],
+      "Menghindari Akhlak Madzmumah dan Membiasakan Akhlak Mahmudah": [
+        "Murid menganalisis pengertian, dalil, dan macam akhlak madzmumah, termasuk sikap temperamental (ghadhab), melalui telaah ayat dan hadis.",
+        "Murid menganalisis manfaat menumbuhkan sikap kontrol diri dan berani sebagai akhlak mahmudah melalui diskusi dan analisis kasus.",
+        "Murid menyajikan paparan tentang cara menghindari perilaku temperamental dan menumbuhkan kontrol diri melalui presentasi kelompok.",
+        "Murid membiasakan sikap kontrol diri dan berani serta menghindari akhlak madzmumah melalui pembiasaan dan jurnal refleksi."
+      ],
+      "Menghindari Berfoya-foya, Riya', Sum'ah, Takabbur, dan Hasad": [
+        "Murid menganalisis pengertian, dalil, dan bahaya sikap berfoya-foya, riya', sum'ah, takabbur, dan hasad melalui telaah ayat, hadis, dan contoh perilaku.",
+        "Murid menganalisis manfaat menghindari penyakit hati tersebut bagi ketenangan hidup melalui diskusi dan analisis kasus.",
+        "Murid membuat karya berupa kutipan (quote) ajakan menghindari penyakit hati dan mempublikasikannya di media sosial melalui proyek kelompok.",
+        "Murid membiasakan sikap rendah hati dan menghindari berfoya-foya, riya', sum'ah, takabbur, dan hasad melalui pembiasaan dan refleksi perilaku."
+      ],
+      "Menghindari Perkelahian Pelajar, Minuman Keras, dan Narkoba": [
+        "Murid menganalisis larangan dan bahaya perkelahian antarpelajar, minuman keras, dan narkoba dalam perspektif Islam melalui telaah dalil dan data nyata.",
+        "Murid memecahkan masalah perkelahian antarpelajar, minuman keras, dan narkoba melalui analisis kasus dan perumusan solusi bersama.",
+        "Murid membuat konten tentang cara mengatasi perkelahian antarpelajar, minuman keras, dan narkoba serta mempublikasikannya di media sosial melalui proyek kelompok.",
+        "Murid membiasakan sikap taat pada aturan, peduli sosial, tanggung jawab, dan cinta damai melalui pembiasaan dan komitmen bersama."
+      ],
+      "Munafik dan Keras Hati": [
+        "Murid menjelaskan pengertian, dalil, dan ciri-ciri perilaku munafik, keras hati, dan keras kepala melalui telaah ayat dan hadis.",
+        "Murid menganalisis dampak perilaku munafik, keras hati, dan keras kepala bagi individu dan masyarakat melalui analisis kasus.",
+        "Murid mengambil hikmah dan membiasakan sikap menghindari perilaku munafik dan keras hati melalui refleksi dan komitmen perbaikan diri."
+      ],
+      "Sikap Inovatif dan Etika dalam Berorganisasi": [
+        "Murid menjelaskan pengertian etos kerja keras, sikap inovatif, dan etika berorganisasi serta dalil naqlinya melalui telaah ayat dan hadis.",
+        "Murid menganalisis keutamaan dan kiat-kiat etos kerja keras, sikap inovatif, dan etika berorganisasi melalui studi kasus organisasi di sekolah.",
+        "Murid menerapkan etos kerja keras, sikap inovatif, dan etika berorganisasi dalam kegiatan sekolah melalui proyek dan refleksi pengalaman."
+      ]
+    },
+    "suggested_asesmen_formatif": [
+      "Lembar Kerja Analisis Kasus Akhlak",
+      "Observasi Pembiasaan Akhlak Mulia"
+    ],
+    "suggested_asesmen_sumatif": [
+      "Tes Studi Kasus Penyakit Hati dan Penyakit Sosial",
+      "Rubrik Proyek Kampanye Akhlak Mulia"
+    ],
+    "suggested_profil": [
+      "Keimanan dan Ketakwaan kepada Tuhan Yang Maha Esa",
+      "Kewargaan",
+      "Kolaborasi",
+      "Komunikasi"
+    ]
+  },
+  "PAI-04": {
+    "buku": {
+      "Al-Kulliyatu al-Khamsah": {
+        "X": [
+          "Buku X Bab 9 — Menerapkan al-Kulliyatu al-Khamsah dalam Kehidupan Sehari-hari"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Dakwah, Khotbah, dan Tablig": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab 4 — Menebarkan Islam dengan Santun dan Damai Melalui Dakwah, Khutbah, dan Tablig"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Ekonomi Syariah dan Wakaf": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Ekonomi Syariah: Asuransi, Bank, dan Koperasi Syariah": {
+        "X": [
+          "Buku X Bab 4 — Asuransi, Bank, Koperasi Syariah untuk Perekonomian Umat dan Bisnis yang Maslahah"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Ijtihad": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 9 — Ijtihad"
+        ]
+      },
+      "Ketentuan Pernikahan dalam Islam": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab 9 — Ketentuan Pernikahan dalam Islam"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Kewarisan dalam Islam": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 4 — Kewarisan dan Kearifan dalam Islam"
+        ]
+      },
+      "Sumber Hukum Islam dan Wakaf": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "cp_target": "Pada akhir Fase E, murid menerapkan dan merefleksikan sumber hukum Islam, pentingnya menjaga lima prinsip dasar hukum Islam (al-kulliyāt al-khamsah), ekonomi syariah, dan wakaf. Pada akhir Fase F, murid menerapkan dan merefleksikan ketentuan khotbah, tablig dan dakwah, ekonomi syariah, wakaf, munakahat, dan mawaris.",
+    "nama": "Fikih",
+    "sub_materi": {
+      "Al-Kulliyatu al-Khamsah": [
+        "Murid menganalisis pengertian dan macam-macam al-kulliyatu al-khamsah sebagai lima prinsip dasar hukum Islam melalui telaah literatur dan diskusi.",
+        "Murid menerapkan al-kulliyatu al-khamsah dalam memecahkan masalah-masalah keagamaan (masāil dīniyyah) melalui analisis kasus.",
+        "Murid menyajikan paparan tentang penerapan al-kulliyatu al-khamsah melalui presentasi kelompok.",
+        "Murid menumbuhkan sikap bijaksana dan kepekaan sosial dalam menerapkan al-kulliyatu al-khamsah melalui refleksi dan studi kasus masyarakat."
+      ],
+      "Dakwah, Khotbah, dan Tablig": [
+        "Murid menganalisis ketentuan dakwah, khotbah, dan tablig dalam Islam melalui telaah dalil dan contoh praktik.",
+        "Murid menyusun teks khutbah dengan tema nilai-nilai Islam raḥmatan lil 'ālamīn melalui kerja kelompok dan bimbingan guru.",
+        "Murid menerapkan ketentuan dakwah, khotbah, dan tablig melalui praktik khutbah dan simulasi dakwah yang santun dan damai.",
+        "Murid membiasakan sikap menebarkan Islam raḥmatan lil 'ālamīn melalui refleksi dan aksi dakwah di lingkungan sekolah."
+      ],
+      "Ekonomi Syariah dan Wakaf": [
+        "Murid menganalisis prinsip-prinsip ekonomi syariah dan penerapannya dalam kehidupan melalui telaah ketentuan fikih muamalah dan studi kasus.",
+        "Murid menganalisis ketentuan wakaf sebagai instrumen ekonomi syariah melalui telaah fikih wakaf dan contoh lembaga wakaf produktif.",
+        "Murid mengevaluasi peran ekonomi syariah dan wakaf dalam pemberdayaan umat melalui analisis data dan studi kasus.",
+        "Murid merancang gagasan pengembangan ekonomi syariah dan wakaf produktif di lingkungan sekolah melalui proyek kelompok."
+      ],
+      "Ekonomi Syariah: Asuransi, Bank, dan Koperasi Syariah": [
+        "Murid menganalisis implementasi fikih muamalah berupa asuransi, bank, dan koperasi syariah di masyarakat melalui telaah ketentuan dan studi kasus.",
+        "Murid membedakan asuransi, bank, dan koperasi syariah dengan lembaga konvensional melalui analisis prinsip dan akad.",
+        "Murid menyajikan paparan tentang fikih muamalah asuransi, bank, dan koperasi syariah melalui presentasi kelompok.",
+        "Murid menumbuhkan jiwa kewirausahaan dan kepedulian sosial berdasarkan prinsip ekonomi syariah melalui penyusunan rencana usaha sederhana."
+      ],
+      "Ijtihad": [
+        "Murid menjelaskan pengertian, dalil, hukum, syarat-syarat, dan macam-macam ijtihad melalui telaah literatur dan diskusi kelompok.",
+        "Murid menganalisis urgensi dan kedudukan ijtihad sebagai sumber hukum Islam melalui telaah contoh fatwa dan kasus kontemporer.",
+        "Murid merefleksikan peran ijtihad dalam menjawab persoalan keagamaan masa kini melalui diskusi dan penyusunan argumen."
+      ],
+      "Ketentuan Pernikahan dalam Islam": [
+        "Murid menjelaskan pengertian dan dalil naqli pernikahan dalam Islam melalui telaah ayat dan hadis.",
+        "Murid menganalisis ketentuan pernikahan dalam Islam (rukun, syarat, dan hikmah) melalui telaah fikih dan studi kasus.",
+        "Murid menyimpulkan hikmah pernikahan dalam Islam melalui diskusi dan analisis contoh keluarga sakinah.",
+        "Murid membiasakan sikap komitmen, bertanggung jawab, dan menepati janji sebagai implementasi ketentuan pernikahan melalui refleksi dan diskusi."
+      ],
+      "Kewarisan dalam Islam": [
+        "Murid menjelaskan pengertian dan ketentuan hukum kewarisan Islam melalui telaah Q.S. an-Nisā'/4: 12 dan ayat terkait.",
+        "Murid mengidentifikasi golongan ahli waris (dzawil furūḍ dan 'aṣabah) serta sebab-sebab terjadinya kewarisan melalui klasifikasi dan diskusi.",
+        "Murid menghitung pembagian harta waris berdasarkan ketentuan fikih melalui latihan perhitungan kasus waris.",
+        "Murid mengambil hikmah pembagian harta waris yang adil dan penyelesaian sengketa waris secara musyawarah melalui analisis kasus."
+      ],
+      "Sumber Hukum Islam dan Wakaf": [
+        "Murid menganalisis sumber-sumber hukum Islam (Al-Qur'an, hadis, ijmak, dan qiyas) melalui telaah dalil dan contoh penetapan hukum.",
+        "Murid menjelaskan pengertian, rukun, syarat, dan macam-macam wakaf melalui telaah literatur fikih dan contoh praktik wakaf.",
+        "Murid menganalisis manfaat wakaf bagi perekonomian umat dan kesejahteraan masyarakat melalui studi kasus lembaga wakaf.",
+        "Murid merefleksikan peran wakaf sebagai amal jariah melalui diskusi dan penyusunan gagasan program wakaf di lingkungan sekolah."
+      ]
+    },
+    "suggested_asesmen_formatif": [
+      "Lembar Kerja Analisis Ketentuan Fikih",
+      "Penilaian Kinerja Praktik (Khutbah, Perhitungan Waris)"
+    ],
+    "suggested_asesmen_sumatif": [
+      "Tes Studi Kasus Fikih Muamalah dan Ibadah",
+      "Rubrik Proyek Praktik Fikih"
+    ],
+    "suggested_profil": [
+      "Keimanan dan Ketakwaan kepada Tuhan Yang Maha Esa",
+      "Penalaran Kritis",
+      "Kewargaan",
+      "Kolaborasi"
+    ]
+  },
+  "PAI-05": {
+    "buku": {
+      "Metode Dakwah Wali Songo di Tanah Jawa": {
+        "X": [
+          "Buku X Bab 10 — Peran Tokoh Ulama dalam Penyebaran Islam di Indonesia (Metode Dakwah Islam oleh Wali Songo di Tanah Jawa)"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Peradaban Islam pada Masa Modern": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab 10 — Peradaban Islam pada Masa Modern"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Peran Organisasi Islam di Indonesia": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 10 — Peran Organisasi Islam di Indonesia"
+        ]
+      },
+      "Peran Ulama Penyebar Islam di Indonesia": {
+        "X": [
+          "Buku X Bab 5 — Meneladani Peran Ulama Penyebar Ajaran Islam di Indonesia"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Perkembangan Peradaban Islam di Dunia": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 5 — Perkembangan Peradaban Islam di Dunia"
+        ]
+      },
+      "Ulama Indonesia yang Mendunia": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab 5 — Meneladani Jejak Langkah Ulama Indonesia yang Mendunia"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "cp_target": "Pada akhir Fase E, murid merefleksikan peran tokoh ulama dalam penyebaran Islam di Indonesia. Pada akhir Fase F, murid merefleksikan peran tokoh ulama Indonesia dalam perkembangan peradaban Islam di dunia dan peran organisasi-organisasi Islam di Indonesia.",
+    "nama": "Sejarah Peradaban Islam",
+    "sub_materi": {
+      "Metode Dakwah Wali Songo di Tanah Jawa": [
+        "Murid menganalisis peran tokoh ulama Islam di Indonesia (Wali Songo) dalam menyebarkan ajaran Islam melalui telaah sumber sejarah.",
+        "Murid mempresentasikan paparan mengenai sejarah perjuangan dan metode dakwah Wali Songo yang dilakukan secara damai melalui presentasi kelompok.",
+        "Murid meyakini bahwa metode dakwah yang moderat (bi al-ḥikmah wa al-mau'iẓatil ḥasanah) adalah perintah Allah Swt. melalui refleksi dan diskusi."
+      ],
+      "Peradaban Islam pada Masa Modern": [
+        "Murid menjelaskan perkembangan peradaban Islam pada masa modern melalui telaah sumber sejarah dan diskusi.",
+        "Murid menganalisis pemikiran tokoh-tokoh Islam pada masa modern melalui telaah karya dan gagasan tokoh.",
+        "Murid mempresentasikan hasil telaah perkembangan peradaban Islam pada masa modern melalui presentasi kelompok."
+      ],
+      "Peran Organisasi Islam di Indonesia": [
+        "Murid menjelaskan peran organisasi-organisasi Islam di Indonesia melalui telaah sejarah berdirinya organisasi.",
+        "Murid menganalisis kontribusi organisasi Islam di bidang dakwah, pendidikan, dan sosial melalui studi kasus organisasi.",
+        "Murid merefleksikan peran organisasi Islam dalam menjaga keutuhan bangsa melalui diskusi dan penyusunan gagasan."
+      ],
+      "Peran Ulama Penyebar Islam di Indonesia": [
+        "Murid menganalisis sejarah dan peran tokoh ulama penyebar ajaran Islam di Indonesia melalui telaah sumber sejarah dan diskusi.",
+        "Murid membuat karya bagan garis waktu (timeline) sejarah tokoh ulama penyebar Islam di Indonesia melalui proyek kelompok.",
+        "Murid meneladani kesederhanaan dan kesungguhan mencari ilmu para ulama penyebar Islam melalui refleksi dan pembiasaan."
+      ],
+      "Perkembangan Peradaban Islam di Dunia": [
+        "Murid menjelaskan perkembangan peradaban Islam di dunia melalui telaah sumber sejarah dan identifikasi bukti-bukti sejarah.",
+        "Murid mengidentifikasi biografi tokoh peradaban Islam di dunia melalui telaah sumber sejarah dan diskusi kelompok.",
+        "Murid menganalisis perkembangan peradaban Islam di dunia melalui telaah faktor pendorong dan penghambat.",
+        "Murid menganalisis hikmah perkembangan peradaban Islam di dunia bagi peradaban masa kini melalui refleksi dan diskusi."
+      ],
+      "Ulama Indonesia yang Mendunia": [
+        "Murid menganalisis peran dan keteladanan tokoh ulama Islam di Indonesia yang mendunia (Hamzah al-Fansuri, Nuruddin ar-Raniri, Syekh Abdurauf as-Singkili, Syaikh Yusuf al-Makasari, Abdus Samad al-Palimbani, Nawawi al-Bantani, dan Muhammad Sholeh as-Samarani) melalui telaah sumber sejarah.",
+        "Murid mempresentasikan paparan mengenai peran dan keteladanan ulama Islam tersebut melalui presentasi kelompok.",
+        "Murid mengakui keteladanan tokoh ulama Indonesia yang mendunia melalui refleksi dan diskusi.",
+        "Murid meneladani semangat keilmuan dan dakwah para ulama Indonesia yang mendunia melalui penyusunan rencana pengembangan diri."
+      ]
+    },
+    "suggested_asesmen_formatif": [
+      "Lembar Kerja Analisis Sejarah Tokoh Ulama",
+      "Tugas Bagan Garis Waktu (Timeline) Peradaban Islam"
+    ],
+    "suggested_asesmen_sumatif": [
+      "Tes Studi Kasus Peran Ulama dan Organisasi Islam",
+      "Rubrik Presentasi Sejarah Peradaban Islam"
+    ],
+    "suggested_profil": [
+      "Keimanan dan Ketakwaan kepada Tuhan Yang Maha Esa",
+      "Kewargaan",
+      "Penalaran Kritis",
+      "Komunikasi"
+    ]
+  }
+}

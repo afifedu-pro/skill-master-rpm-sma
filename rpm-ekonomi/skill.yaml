@@ -1,0 +1,8 @@
+name: local_rpm_generator_ekonomi_sma
+title: Local RPM Generator Ekonomi SMA
+description: Panduan pembuatan Rencana Pembelajaran Mendalam (RPM) Ekonomi SMA Fase F (Kelas XI–XII) lewat chat, mengikuti pola skill RPM yang sudah ada — 6 materi CP Fase F, 28 sub-materi esensial, 89 TP (3–5 TP per sub-materi).
+category: Work and knowledge
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false

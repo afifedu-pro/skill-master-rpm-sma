@@ -1,0 +1,8 @@
+name: sma_rpm_generator_prakarya
+title: RPM Generator Prakarya dan Kewirausahaan (Budi Daya) SMA (Fase E/F)
+description: Panduan pembuatan Rencana Pembelajaran Mendalam (RPM) Prakarya dan Kewirausahaan (Budi Daya) SMA Fase E (Kelas X) dan Fase F (Kelas XI-XII) lewat chat, mengikuti pola skill RPM yang sudah ada — 10 materi (Pemetaan Panduan + Evaluasi dan Refleksi CP Fase F), 36 sub-materi esensial, 125 TP (3–4 TP per sub-materi).
+category: Work and knowledge
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false

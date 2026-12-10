@@ -1,0 +1,481 @@
+{
+  "IPS-01": {
+    "nama": "Konsep Dasar Geografi dan Fenomena Geografi Fisik",
+    "cp_target": "Menjelaskan konsep dasar geografi, fenomena geografi fisik melalui litosfer, atmosfer, dan hidrosfer sebagai ruang hidup; menerapkan keterampilan proses dengan cara mengamati fenomena kehidupan manusia dalam dimensi ruang dan waktu secara sistematis, mengumpulkan informasi dari sumber primer dan/atau sekunder, menarik simpulan, mengomunikasikan hasil analisis, dan merefleksikannya serta menyusun rencana tindak lanjut.",
+    "buku": {
+      "Konsep Dasar, Aspek, dan Prinsip Geografi": {
+        "X": [
+          "Buku X Bab 1 — Menjelajah Ilmu Pengetahuan Sosial (§D.1 Perkembangan Ilmu Geografi; §D.2 Objek dan Pendekatan Geografi; §D.3 Geografi: Aspek, Konsep Dasar, dan Prinsip)"
+        ]
+      },
+      "Litosfer: Tektonisme, Vulkanisme, dan Seisme": {
+        "X": [
+          "Buku X Bab 3 — Dinamika Masyarakat dan Lingkungan Indonesia (§C.1 Karakteristik Lapisan Bumi; §C.2 Tektonisme dan Dampaknya bagi Kehidupan; §C.3 Vulkanisme dan Dampaknya bagi Kehidupan; §C.4 Seisme dan Dampaknya bagi Kehidupan; §C.5 Pelapukan, Erosi, dan Sedimentasi)"
+        ]
+      },
+      "Atmosfer, Iklim, dan Cuaca": {
+        "X": [
+          "Buku X Bab 3 — Dinamika Masyarakat dan Lingkungan Indonesia (§D.1 Lapisan Atmosfer; §D.2 Iklim dan Cuaca Wilayah Indonesia; §D.3 Pengaruh Iklim dan Cuaca bagi Kehidupan)"
+        ]
+      },
+      "Hidrosfer dan Pemanfaatan Sumber Daya Air": {
+        "X": [
+          "Buku X Bab 3 — Dinamika Masyarakat dan Lingkungan Indonesia (§E.1 Siklus Air; §E.2 Perairan Darat dan Pemanfaatan Sumber Daya; §E.3 Perairan Laut dan Pemanfaatan Sumber Daya Hasil Laut; §E.4 Potensi Bencana Hidrometeorologi dan Upaya Mitigasi)"
+        ]
+      }
+    },
+    "sub_materi": {
+      "Konsep Dasar, Aspek, dan Prinsip Geografi": [
+        "Murid menjelaskan konsep dasar geografi (lokasi, jarak, keterjangkauan, pola, morfologi, aglomerasi, nilai kegunaan, interaksi, diferensiasi area, keterkaitan keruangan) melalui kajian contoh fenomena geosfer di lingkungan sekitar.",
+        "Murid menganalisis objek dan pendekatan geografi (keruangan, kelingkungan, kompleks wilayah) melalui penelaahan kasus perubahan tata guna lahan di wilayah tempat tinggalnya.",
+        "Murid menerapkan prinsip geografi (distribusi, interelasi, deskripsi, korologi) melalui analisis persebaran fenomena geografi pada peta tematik wilayah Indonesia.",
+        "Murid merefleksikan pentingnya konsep dasar geografi bagi kehidupan melalui penyusunan argumen tentang pemanfaatan ruang yang berkelanjutan di daerahnya."
+      ],
+      "Litosfer: Tektonisme, Vulkanisme, dan Seisme": [
+        "Murid menjelaskan karakteristik lapisan bumi dan jenis batuan melalui pengamatan contoh batuan di lingkungan sekitar.",
+        "Murid menganalisis proses tektonisme dan dampaknya bagi kehidupan melalui kajian kasus gerakan lempeng di wilayah Indonesia.",
+        "Murid menganalisis proses vulkanisme dan seisme serta dampaknya bagi kehidupan melalui penelaahan data erupsi gunung api dan gempa bumi di Indonesia.",
+        "Murid merumuskan upaya mitigasi bencana geologi melalui penyusunan rencana aksi pengurangan risiko di lingkungan sekolah dan tempat tinggalnya."
+      ],
+      "Atmosfer, Iklim, dan Cuaca": [
+        "Murid menjelaskan lapisan atmosfer dan unsur-unsurnya melalui kajian diagram struktur atmosfer.",
+        "Murid menganalisis iklim dan cuaca wilayah Indonesia melalui pengolahan data unsur cuaca dari stasiun terdekat.",
+        "Murid mengevaluasi pengaruh iklim dan cuaca bagi kehidupan melalui penelaahan kasus kekeringan dan banjir di Indonesia.",
+        "Murid merumuskan aksi pengurangan laju pemanasan global melalui penyusunan rancangan aksi nyata di lingkungan sekolah."
+      ],
+      "Hidrosfer dan Pemanfaatan Sumber Daya Air": [
+        "Murid menjelaskan siklus air serta jenis perairan darat dan laut melalui pembuatan diagram siklus hidrologi.",
+        "Murid menganalisis pemanfaatan sumber daya perairan darat dan laut melalui penelaahan potensi perairan di wilayah Indonesia.",
+        "Murid mengevaluasi potensi bencana hidrometeorologi (banjir, kekeringan, tanah longsor) melalui analisis data bencana di daerahnya.",
+        "Murid merumuskan upaya mitigasi bencana hidrometeorologi melalui penyusunan rencana aksi kesiapsiagaan di lingkungan sekolah."
+      ]
+    }
+  },
+  "IPS-02": {
+    "nama": "Teknologi Geospasial: Peta, Penginderaan Jauh, dan SIG",
+    "cp_target": "Mengimplementasikan teknologi geospasial berupa peta, penginderaan jauh dan Sistem Informasi Geografis (SIG); menerapkan keterampilan proses dengan cara mengamati fenomena kehidupan manusia dalam dimensi ruang dan waktu secara sistematis, mengumpulkan informasi dari sumber primer dan/atau sekunder, menarik simpulan, mengomunikasikan hasil analisis, dan merefleksikannya serta menyusun rencana tindak lanjut.",
+    "buku": {
+      "Peta sebagai Alat Kajian Geografi": {
+        "X": [
+          "Buku X Bab 2 — Penelitian Sosial (§C.1 Peta)"
+        ]
+      },
+      "Penginderaan Jauh": {
+        "X": [
+          "Buku X Bab 2 — Penelitian Sosial (§C.2 Penginderaan Jauh)"
+        ]
+      },
+      "Sistem Informasi Geografis (SIG)": {
+        "X": [
+          "Buku X Bab 2 — Penelitian Sosial (§C.3 Sistem Informasi Geografis)"
+        ]
+      }
+    },
+    "sub_materi": {
+      "Peta sebagai Alat Kajian Geografi": [
+        "Murid menjelaskan unsur-unsur dan jenis peta melalui identifikasi komponen peta wilayah Indonesia.",
+        "Murid menganalisis informasi keruangan pada peta tematik melalui pembacaan simbol, skala, dan legenda peta.",
+        "Murid menerapkan keterampilan membaca peta melalui penentuan lokasi dan jarak fenomena geografi pada peta daerahnya.",
+        "Murid merefleksikan manfaat peta dalam kehidupan sehari-hari melalui penyusunan contoh pemanfaatan peta untuk pemecahan masalah lingkungan."
+      ],
+      "Penginderaan Jauh": [
+        "Murid menjelaskan pengertian, komponen, dan cara kerja penginderaan jauh melalui kajian citra satelit wilayah Indonesia.",
+        "Murid menganalisis citra penginderaan jauh melalui interpretasi unsur-unsur citra (rona, bentuk, ukuran, pola, bayangan) pada contoh citra.",
+        "Murid mengevaluasi manfaat penginderaan jauh bagi kehidupan melalui penelaahan pemanfaatannya dalam pemantauan lingkungan dan bencana."
+      ],
+      "Sistem Informasi Geografis (SIG)": [
+        "Murid menjelaskan pengertian, komponen, dan tahapan kerja SIG melalui kajian contoh aplikasi SIG.",
+        "Murid menganalisis data spasial melalui pengolahan data lokasi dan atribut dengan perangkat SIG sederhana.",
+        "Murid membuat peta digital sederhana melalui pemanfaatan aplikasi pemetaan daring untuk fenomena di wilayahnya.",
+        "Murid merefleksikan manfaat SIG bagi kehidupan sehari-hari melalui penyusunan rekomendasi pemanfaatan SIG untuk mitigasi bencana di daerahnya."
+      ]
+    }
+  },
+  "IPS-03": {
+    "nama": "Hakikat Ilmu Ekonomi",
+    "cp_target": "Menelaah hakikat ilmu ekonomi sebagai ilmu yang mempelajari upaya manusia dalam memenuhi kebutuhan hidupnya; menerapkan keterampilan proses dengan cara mengamati fenomena kehidupan manusia dalam dimensi ruang dan waktu secara sistematis, mengumpulkan informasi dari sumber primer dan/atau sekunder, menarik simpulan, mengomunikasikan hasil analisis, dan merefleksikannya serta menyusun rencana tindak lanjut.",
+    "buku": {
+      "Sejarah dan Pembagian Ilmu Ekonomi": {
+        "X": [
+          "Buku X Bab 1 — Menjelajah Ilmu Pengetahuan Sosial (§B.1 Sejarah Ilmu Ekonomi; §B.4 Pembagian Ilmu Ekonomi)"
+        ]
+      },
+      "Kebutuhan Manusia dan Kelangkaan Sumber Daya": {
+        "X": [
+          "Buku X Bab 1 — Menjelajah Ilmu Pengetahuan Sosial (§B.2 Kebutuhan Manusia dan Kelangkaan Sumber Daya)"
+        ]
+      },
+      "Bertindak Ekonomis: Skala Prioritas dan Biaya Peluang": {
+        "X": [
+          "Buku X Bab 1 — Menjelajah Ilmu Pengetahuan Sosial (§B.3 Bertindak Ekonomis: Menyusun Skala Prioritas)"
+        ]
+      },
+      "Permintaan, Penawaran, dan Terbentuknya Harga Pasar": {
+        "X": [
+          "Buku X Bab 4 — Keragaman Sosial, Budaya, dan Ekonomi Masyarakat Indonesia (§D.1 Permintaan (Demand) Barang atau Jasa oleh Masyarakat; §D.2 Penawaran (Supply) Barang dan Jasa oleh Produsen; §D.3 Permintaan Masyarakat dan Penawaran Produsen; §D.4 Fungsi Permintaan dan Penawaran; §D.5 Masyarakat, Pasar, dan Kegiatan Ekonomi)"
+        ]
+      }
+    },
+    "sub_materi": {
+      "Sejarah dan Pembagian Ilmu Ekonomi": [
+        "Murid menjelaskan sejarah perkembangan ilmu ekonomi melalui penelusuran pemikiran tokoh ekonomi dari masa klasik hingga modern.",
+        "Murid membedakan pembagian ilmu ekonomi (mikro, makro, moneter, publik, pembangunan) melalui pengelompokan contoh permasalahan ekonomi.",
+        "Murid merefleksikan peran ilmu ekonomi dalam kehidupan melalui penyusunan contoh masalah ekonomi di lingkungan sekitar yang dapat dijelaskan dengan ilmu ekonomi."
+      ],
+      "Kebutuhan Manusia dan Kelangkaan Sumber Daya": [
+        "Murid menjelaskan pengertian dan jenis kebutuhan manusia melalui pengelompokan kebutuhan berdasarkan intensitas dan sifatnya.",
+        "Murid menganalisis kelangkaan sumber daya sebagai masalah pokok ekonomi melalui penelaahan keterbatasan sumber daya di lingkungan sekitar.",
+        "Murid membedakan kebutuhan dan keinginan melalui penyusunan skala prioritas kebutuhan pribadi dengan anggaran terbatas.",
+        "Murid merefleksikan dampak kelangkaan terhadap pilihan ekonomi melalui penyusunan argumen tentang pengorbanan (biaya peluang) dari suatu pilihan."
+      ],
+      "Bertindak Ekonomis: Skala Prioritas dan Biaya Peluang": [
+        "Murid menjelaskan tindakan ekonomi rasional dan prinsip ekonomi melalui analisis contoh keputusan konsumsi sehari-hari.",
+        "Murid menyusun skala prioritas kebutuhan melalui simulasi pengelolaan uang saku dengan anggaran terbatas.",
+        "Murid mengevaluasi keputusan ekonomi yang diambil melalui analisis biaya peluang dari pilihan yang dikorbankan."
+      ],
+      "Permintaan, Penawaran, dan Terbentuknya Harga Pasar": [
+        "Murid menjelaskan hukum permintaan dan penawaran melalui analisis perubahan harga dan jumlah barang di pasar.",
+        "Murid menganalisis faktor-faktor yang memengaruhi permintaan dan penawaran melalui penelaahan kasus kenaikan harga kebutuhan pokok.",
+        "Murid menjelaskan terbentuknya harga keseimbangan pasar melalui simulasi interaksi permintaan dan penawaran di kelas.",
+        "Murid mengevaluasi peran pasar dalam kegiatan ekonomi melalui penelaahan struktur pasar (persaingan sempurna, monopoli, oligopoli, monopolistik) di lingkungan sekitar."
+      ]
+    }
+  },
+  "IPS-04": {
+    "nama": "Produk Keuangan Bank dan Nonbank",
+    "cp_target": "Membedakan produk keuangan bank dan nonbank sebagai dasar dalam menggunakan produk dan layanan; menerapkan keterampilan proses dengan cara mengamati fenomena kehidupan manusia dalam dimensi ruang dan waktu secara sistematis, mengumpulkan informasi dari sumber primer dan/atau sekunder, menarik simpulan, mengomunikasikan hasil analisis, dan merefleksikannya serta menyusun rencana tindak lanjut.",
+    "buku": {
+      "Peran Bank dalam Kehidupan Masyarakat": {
+        "X": [
+          "Buku X Bab 4 — Keragaman Sosial, Budaya, dan Ekonomi Masyarakat Indonesia (§E.1 Peran Bank dalam Kehidupan Masyarakat)"
+        ]
+      },
+      "Industri Keuangan Nonbank: Asuransi, Dana Pensiun, dan Lembaga Pembiayaan": {
+        "X": [
+          "Buku X Bab 4 — Keragaman Sosial, Budaya, dan Ekonomi Masyarakat Indonesia (§E.2 Industri Keuangan Non Bank (IKNB) dan Perannya dalam Kehidupan Masyarakat — bagian asuransi, dana pensiun, dan lembaga pembiayaan)"
+        ]
+      },
+      "Lembaga Jasa Keuangan Khusus, Lembaga Keuangan Mikro, dan Pasar Modal": {
+        "X": [
+          "Buku X Bab 4 — Keragaman Sosial, Budaya, dan Ekonomi Masyarakat Indonesia (§E.2 Industri Keuangan Non Bank (IKNB) — bagian lembaga jasa keuangan khusus, lembaga keuangan mikro, dan pasar modal)"
+        ]
+      }
+    },
+    "sub_materi": {
+      "Peran Bank dalam Kehidupan Masyarakat": [
+        "Murid menjelaskan fungsi dan jenis bank (bank sentral, bank umum, BPR) melalui pengelompokan tugas masing-masing jenis bank.",
+        "Murid membedakan produk bank konvensional dan bank syariah melalui perbandingan contoh produk tabungan, deposito, dan kredit.",
+        "Murid menganalisis peran bank dalam kehidupan masyarakat melalui penelaahan pemanfaatan layanan bank oleh keluarga di lingkungan sekitar.",
+        "Murid merefleksikan sikap bijak dalam menggunakan layanan bank melalui penyusunan kriteria memilih produk bank yang sesuai kebutuhan."
+      ],
+      "Industri Keuangan Nonbank: Asuransi, Dana Pensiun, dan Lembaga Pembiayaan": [
+        "Murid menjelaskan jenis industri keuangan nonbank (asuransi, dana pensiun, lembaga pembiayaan) melalui pengelompokan produk dan layanannya.",
+        "Murid membedakan produk asuransi dan dana pensiun melalui perbandingan manfaat, risiko, dan biayanya.",
+        "Murid menganalisis peran lembaga pembiayaan melalui penelaahan contoh produk yang ditawarkan di Indonesia.",
+        "Murid mengevaluasi manfaat dan risiko produk keuangan nonbank melalui penyusunan rekomendasi produk yang sesuai untuk pelajar."
+      ],
+      "Lembaga Jasa Keuangan Khusus, Lembaga Keuangan Mikro, dan Pasar Modal": [
+        "Murid menjelaskan peran pegadaian dan lembaga jasa keuangan khusus melalui identifikasi produk dan layanannya.",
+        "Murid menganalisis peran lembaga keuangan mikro (koperasi simpan pinjam dan LKM) melalui penelaahan kontribusinya bagi usaha kecil di lingkungan sekitar.",
+        "Murid membandingkan produk lembaga keuangan mikro konvensional dan syariah melalui analisis keunggulan dan kekurangannya."
+      ]
+    }
+  },
+  "IPS-05": {
+    "nama": "Risiko Keuangan dan Laporan Keuangan Pribadi",
+    "cp_target": "Membedakan produk keuangan bank dan nonbank sebagai dasar dalam menggunakan produk dan layanan, risiko keuangan dan menyusun laporan keuangan pribadi; menerapkan keterampilan proses dengan cara mengamati fenomena kehidupan manusia dalam dimensi ruang dan waktu secara sistematis, mengumpulkan informasi dari sumber primer dan/atau sekunder, menarik simpulan, mengomunikasikan hasil analisis, dan merefleksikannya serta menyusun rencana tindak lanjut.",
+    "buku": {
+      "Risiko Keuangan dan Strategi Mitigasi": {
+        "X": [
+          "Buku X Bab 4 — Keragaman Sosial, Budaya, dan Ekonomi Masyarakat Indonesia (§E.2 — studi kasus jebakan pinjaman online; §E.4 Peran dan Fungsi Otoritas Jasa Keuangan (OJK) — ciri pinjaman online ilegal)"
+        ]
+      },
+      "Peran dan Fungsi Otoritas Jasa Keuangan (OJK)": {
+        "X": [
+          "Buku X Bab 4 — Keragaman Sosial, Budaya, dan Ekonomi Masyarakat Indonesia (§E.4 Peran dan Fungsi Otoritas Jasa Keuangan (OJK) dalam Kehidupan Masyarakat)"
+        ]
+      },
+      "Menyusun Laporan Keuangan Pribadi dan Ekonomi Digital": {
+        "X": [
+          "Buku X Bab 4 — Keragaman Sosial, Budaya, dan Ekonomi Masyarakat Indonesia (§E.5 Membuat Laporan Keuangan Pribadi dan Ekonomi Digital)"
+        ]
+      }
+    },
+    "sub_materi": {
+      "Risiko Keuangan dan Strategi Mitigasi": [
+        "Murid menjelaskan jenis-jenis risiko keuangan (risiko kredit, risiko investasi, risiko penipuan) melalui pengelompokan contoh kasus keuangan di masyarakat.",
+        "Murid menganalisis jebakan pinjaman online ilegal melalui identifikasi ciri-ciri penawaran keuangan yang tidak berizin.",
+        "Murid mengevaluasi keputusan keuangan yang berisiko melalui penelaahan studi kasus pembelian barang secara utang.",
+        "Murid merumuskan strategi mitigasi risiko keuangan melalui penyusunan langkah-langkah melindungi diri dari penipuan keuangan."
+      ],
+      "Peran dan Fungsi Otoritas Jasa Keuangan (OJK)": [
+        "Murid menjelaskan peran dan fungsi OJK dalam mengawasi lembaga jasa keuangan melalui penelusuran tugas pengawasan, pengaturan, dan perlindungan konsumen.",
+        "Murid menganalisis langkah yang harus dilakukan masyarakat saat menemukan penawaran keuangan mencurigakan melalui penelaahan prosedur pelaporan ke OJK.",
+        "Murid merefleksikan pentingnya memilih lembaga keuangan yang berizin OJK melalui penyusunan daftar periksa sebelum menggunakan suatu produk keuangan."
+      ],
+      "Menyusun Laporan Keuangan Pribadi dan Ekonomi Digital": [
+        "Murid menjelaskan komponen laporan keuangan pribadi (pemasukan, pengeluaran, aset, kewajiban) melalui pengelompokan contoh transaksi keuangan pelajar.",
+        "Murid menyusun laporan keuangan pribadi sederhana melalui pencatatan pemasukan dan pengeluaran uang saku selama satu bulan.",
+        "Murid menganalisis kondisi keuangannya melalui perhitungan selisih pemasukan dan pengeluaran serta penilaian kebiasaan konsumtifnya.",
+        "Murid merefleksikan pemanfaatan ekonomi digital secara bijak melalui penyusunan rencana penggunaan dompet elektronik dan layanan keuangan digital."
+      ]
+    }
+  },
+  "IPS-06": {
+    "nama": "Fungsi Sosiologi",
+    "cp_target": "Menjelaskan fungsi sosiologi sebagai ilmu yang secara kritis, analitis, kreatif, dan solutif mengkaji masyarakat; menerapkan keterampilan proses dengan cara mengamati fenomena kehidupan manusia dalam dimensi ruang dan waktu secara sistematis, mengumpulkan informasi dari sumber primer dan/atau sekunder, menarik simpulan, mengomunikasikan hasil analisis, dan merefleksikannya serta menyusun rencana tindak lanjut.",
+    "buku": {
+      "Pengantar Sosiologi: Sejarah Kelahiran dan Perkembangan": {
+        "X": [
+          "Buku X Bab 1 — Menjelajah Ilmu Pengetahuan Sosial (§A.1 Pengantar Sosiologi: Sejarah Kelahiran dan Perkembangan Sosiologi)"
+        ]
+      },
+      "Definisi, Objek Kajian, dan Fungsi Sosiologi": {
+        "X": [
+          "Buku X Bab 1 — Menjelajah Ilmu Pengetahuan Sosial (§A.2 Definisi, Objek Kajian, dan Fungsi Sosiologi)"
+        ]
+      },
+      "Sosialisasi, Nilai, dan Norma Sosial": {
+        "X": [
+          "Buku X Bab 1 — Menjelajah Ilmu Pengetahuan Sosial (§A pengantar: sosialisasi, nilai dan norma sosial, serta lembaga sosial)"
+        ]
+      }
+    },
+    "sub_materi": {
+      "Pengantar Sosiologi: Sejarah Kelahiran dan Perkembangan": [
+        "Murid menjelaskan sejarah kelahiran sosiologi melalui penelusuran kegelisahan para sosiolog terhadap perubahan masyarakat.",
+        "Murid mengidentifikasi tokoh dan pemikiran awal sosiologi melalui kajian kontribusi Auguste Comte dan sosiolog klasik lainnya.",
+        "Murid merefleksikan relevansi sosiologi bagi kehidupan melalui penyusunan contoh masalah masyarakat yang memerlukan kajian sosiologi."
+      ],
+      "Definisi, Objek Kajian, dan Fungsi Sosiologi": [
+        "Murid menjelaskan definisi dan objek kajian sosiologi (individu dan masyarakat) melalui pengelompokan contoh fenomena sosial.",
+        "Murid menganalisis sifat-sifat sosiologi (empiris, teoretis, kumulatif, nonetis) melalui penelaahan contoh penelitian sosiologi.",
+        "Murid menjelaskan fungsi sosiologi sebagai ilmu yang kritis, analitis, kreatif, dan solutif melalui kajian contoh pemecahan masalah sosial.",
+        "Murid menerapkan fungsi sosiologi melalui analisis gejala sosial di lingkungan sekolah dengan pendekatan sosiologis."
+      ],
+      "Sosialisasi, Nilai, dan Norma Sosial": [
+        "Murid menjelaskan proses sosialisasi dan agen-agennya melalui identifikasi contoh sosialisasi dalam kehidupan sehari-hari.",
+        "Murid menganalisis peran nilai dan norma sosial dalam mengatur perilaku masyarakat melalui penelaahan kasus perundungan di lingkungan sekolah.",
+        "Murid merefleksikan pentingnya mematuhi nilai dan norma sosial melalui penyusunan komitmen perilaku santun di sekolah dan masyarakat."
+      ]
+    }
+  },
+  "IPS-07": {
+    "nama": "Status dan Peran Individu serta Gejala Sosial",
+    "cp_target": "Menelaah status dan peran individu dalam kelompok sosial dan memberikan contoh berbagai ragam gejala sosial yang ada di dalam masyarakat; menerapkan keterampilan proses dengan cara mengamati fenomena kehidupan manusia dalam dimensi ruang dan waktu secara sistematis, mengumpulkan informasi dari sumber primer dan/atau sekunder, menarik simpulan, mengomunikasikan hasil analisis, dan merefleksikannya serta menyusun rencana tindak lanjut.",
+    "buku": {
+      "Status dan Peran Sosial": {
+        "X": [
+          "Buku X Bab 4 — Keragaman Sosial, Budaya, dan Ekonomi Masyarakat Indonesia (§A.2 Status dan Peran Sosial)"
+        ]
+      },
+      "Stratifikasi dan Mobilitas Sosial": {
+        "X": [
+          "Buku X Bab 4 — Keragaman Sosial, Budaya, dan Ekonomi Masyarakat Indonesia (§A.1 Stratifikasi Sosial; §A.3 Mobilitas Sosial)"
+        ]
+      },
+      "Ragam Gejala Sosial: Kemiskinan dan Kejahatan": {
+        "X": [
+          "Buku X Bab 4 — Keragaman Sosial, Budaya, dan Ekonomi Masyarakat Indonesia (§B.1 Kemiskinan; §B.2 Kejahatan)"
+        ]
+      },
+      "Gejala Sosial: Keluarga, Kependudukan, dan Lingkungan Hidup": {
+        "X": [
+          "Buku X Bab 4 — Keragaman Sosial, Budaya, dan Ekonomi Masyarakat Indonesia (§B.3 Keluarga; §B.4 Kependudukan; §B.5 Masalah Lingkungan Hidup)"
+        ]
+      }
+    },
+    "sub_materi": {
+      "Status dan Peran Sosial": [
+        "Murid menjelaskan pengertian status dan peran sosial melalui pengelompokan contoh status (ascribed, achieved, assigned) dalam kehidupan.",
+        "Murid menganalisis hubungan status dan peran dalam kelompok sosial melalui penelaahan struktur organisasi di sekolah.",
+        "Murid membedakan peran yang diharapkan dan peran yang dijalankan melalui kajian contoh konflik peran di masyarakat.",
+        "Murid merefleksikan status dan perannya sebagai pelajar melalui penyusunan rencana menjalankan peran dengan baik di sekolah dan keluarga."
+      ],
+      "Stratifikasi dan Mobilitas Sosial": [
+        "Murid menjelaskan stratifikasi sosial dan dasar pelapisannya melalui pengelompokan contoh lapisan masyarakat.",
+        "Murid menganalisis penyebab kemiskinan dan cara mengukurnya melalui penelaahan data kemiskinan di wilayahnya.",
+        "Murid menjelaskan bentuk dan faktor mobilitas sosial melalui kajian contoh mobilitas vertikal dan horizontal.",
+        "Murid mengevaluasi dampak mobilitas sosial bagi individu dan masyarakat melalui penyusunan argumen tentang peluang dan hambatan mobilitas."
+      ],
+      "Ragam Gejala Sosial: Kemiskinan dan Kejahatan": [
+        "Murid menganalisis gejala sosial kemiskinan melalui penelaahan data dan faktor penyebab kemiskinan di lingkungan sekitar.",
+        "Murid menganalisis gejala sosial kejahatan melalui penelaahan jenis dan faktor penyebab kejahatan di masyarakat.",
+        "Murid merumuskan solusi atas gejala sosial kemiskinan dan kejahatan melalui penyusunan rekomendasi aksi nyata di lingkungan sekitar."
+      ],
+      "Gejala Sosial: Keluarga, Kependudukan, dan Lingkungan Hidup": [
+        "Murid menganalisis masalah keluarga dan dampaknya terhadap kesehatan mental remaja melalui penelaahan kasus di lingkungan sekitar.",
+        "Murid menganalisis masalah kependudukan (ledakan penduduk, urbanisasi, pengangguran) melalui pengolahan data kependudukan wilayahnya.",
+        "Murid menganalisis masalah lingkungan hidup melalui pengamatan kondisi lingkungan di sekitar tempat tinggalnya.",
+        "Murid merumuskan rencana aksi mengatasi gejala sosial di atas melalui penyusunan proyek layanan masyarakat di lingkungan sekolah."
+      ]
+    }
+  },
+  "IPS-08": {
+    "nama": "Keragaman Manusia dan Budaya",
+    "cp_target": "Menganalisis keragaman manusia dan budayanya sebagai bagian dari masyarakat multikultural; menerapkan keterampilan proses dengan cara mengamati fenomena kehidupan manusia dalam dimensi ruang dan waktu secara sistematis, mengumpulkan informasi dari sumber primer dan/atau sekunder, menarik simpulan, mengomunikasikan hasil analisis, dan merefleksikannya serta menyusun rencana tindak lanjut.",
+    "buku": {
+      "Diferensiasi Sosial Budaya: Suku Bangsa, Gender, dan Religi": {
+        "X": [
+          "Buku X Bab 4 — Keragaman Sosial, Budaya, dan Ekonomi Masyarakat Indonesia (§C.1 Suku Bangsa di Indonesia; §C.2 Jenis Kelamin dan Gender; §C.3 Sistem Religi)"
+        ]
+      },
+      "Mata Pencaharian dan Profesi dalam Masyarakat Multikultural": {
+        "X": [
+          "Buku X Bab 4 — Keragaman Sosial, Budaya, dan Ekonomi Masyarakat Indonesia (§C.4 Mata Pencarian dan Profesi)"
+        ]
+      },
+      "Dampak Diferensiasi Sosial Budaya": {
+        "X": [
+          "Buku X Bab 4 — Keragaman Sosial, Budaya, dan Ekonomi Masyarakat Indonesia (§C.5 Dampak Diferensiasi Sosial Budaya)"
+        ]
+      }
+    },
+    "sub_materi": {
+      "Diferensiasi Sosial Budaya: Suku Bangsa, Gender, dan Religi": [
+        "Murid menjelaskan diferensiasi sosial budaya melalui pengelompokan contoh pembeda sosial (suku bangsa, gender, religi) di masyarakat.",
+        "Murid menganalisis keragaman suku bangsa di Indonesia melalui penelaahan contoh budaya suku bangsa di berbagai daerah.",
+        "Murid menganalisis perbedaan gender dan sistem religi dalam masyarakat melalui kajian contoh peran dan kepercayaan di lingkungan sekitar.",
+        "Murid merefleksikan sikap menghargai keberagaman melalui penyusunan komitmen toleransi di sekolah dan masyarakat."
+      ],
+      "Mata Pencaharian dan Profesi dalam Masyarakat Multikultural": [
+        "Murid menjelaskan keragaman mata pencaharian dan profesi di Indonesia melalui pengelompokan contoh pekerjaan berdasarkan wilayah dan budaya.",
+        "Murid menganalisis hubungan mata pencaharian dengan kondisi geografis dan budaya melalui penelaahan contoh masyarakat pesisir dan pegunungan.",
+        "Murid merefleksikan penghargaan terhadap beragam profesi melalui penyusunan argumen tentang pentingnya setiap profesi bagi masyarakat."
+      ],
+      "Dampak Diferensiasi Sosial Budaya": [
+        "Murid menganalisis dampak positif diferensiasi sosial budaya melalui penelaahan contoh kekayaan budaya dan toleransi di masyarakat.",
+        "Murid menganalisis dampak negatif diferensiasi sosial budaya melalui kajian contoh konflik dan diskriminasi di masyarakat.",
+        "Murid merumuskan upaya menjaga kerukunan dalam masyarakat multikultural melalui penyusunan rencana aksi pelestarian budaya lokal."
+      ]
+    }
+  },
+  "IPS-09": {
+    "nama": "Konsep Dasar Ilmu Sejarah",
+    "cp_target": "Menelaah konsep dasar ilmu sejarah; menerapkan keterampilan proses dengan cara mengamati fenomena kehidupan manusia dalam dimensi ruang dan waktu secara sistematis, mengumpulkan informasi dari sumber primer dan/atau sekunder, menarik simpulan, mengomunikasikan hasil analisis, dan merefleksikannya serta menyusun rencana tindak lanjut.",
+    "buku": {
+      "Mengenal Ilmu Sejarah": {
+        "X": [
+          "Buku X Bab 1 — Menjelajah Ilmu Pengetahuan Sosial (§C.1 Mengenal Ilmu Sejarah)"
+        ]
+      },
+      "Konsep Dasar Ilmu Sejarah": {
+        "X": [
+          "Buku X Bab 1 — Menjelajah Ilmu Pengetahuan Sosial (§C.2 Konsep Dasar Ilmu Sejarah)"
+        ]
+      },
+      "Manfaat Belajar Sejarah": {
+        "X": [
+          "Buku X Bab 1 — Menjelajah Ilmu Pengetahuan Sosial (§C.3 Manfaat Belajar Sejarah)"
+        ]
+      }
+    },
+    "sub_materi": {
+      "Mengenal Ilmu Sejarah": [
+        "Murid menjelaskan pengertian dan ruang lingkup ilmu sejarah melalui penelusuran asal kata dan definisi sejarah menurut para ahli.",
+        "Murid mengidentifikasi unsur-unsur sejarah (manusia, ruang, waktu) melalui analisis contoh peristiwa sejarah di lingkungan sekitar.",
+        "Murid merefleksikan pentingnya mempelajari sejarah melalui penyusunan argumen tentang manfaat sejarah bagi kehidupan masa kini."
+      ],
+      "Konsep Dasar Ilmu Sejarah": [
+        "Murid menjelaskan konsep manusia dalam ruang dan waktu melalui analisis kisah tokoh sejarah Indonesia.",
+        "Murid membedakan konsep diakronik dan sinkronik melalui penyusunan contoh peristiwa secara kronologis dan tematik.",
+        "Murid menganalisis hubungan sebab-akibat (kausalitas) dalam peristiwa sejarah melalui penelaahan contoh peristiwa bersejarah.",
+        "Murid mengevaluasi konsep perubahan dan keberlanjutan dalam sejarah melalui kajian contoh perubahan masyarakat dari masa ke masa."
+      ],
+      "Manfaat Belajar Sejarah": [
+        "Murid menjelaskan manfaat belajar sejarah bagi kehidupan melalui pengelompokan manfaat edukatif, inspiratif, dan rekreatif.",
+        "Murid menganalisis nilai-nilai yang terkandung dalam peristiwa sejarah melalui penelaahan keteladanan tokoh sejarah.",
+        "Murid merefleksikan keteladanan tokoh sejarah melalui penyusunan komitmen meneladani nilai perjuangan dalam kehidupan sehari-hari."
+      ]
+    }
+  },
+  "IPS-10": {
+    "nama": "Penelitian Sejarah",
+    "cp_target": "Menelaah konsep dasar ilmu sejarah dan mengimplementasikan penelitian sejarah untuk merefleksikan keterhubungan antara masa lampau, masa kini, dan masa yang akan datang; menerapkan keterampilan proses dengan cara mengamati fenomena kehidupan manusia dalam dimensi ruang dan waktu secara sistematis, mengumpulkan informasi dari sumber primer dan/atau sekunder, menarik simpulan, mengomunikasikan hasil analisis, dan merefleksikannya serta menyusun rencana tindak lanjut.",
+    "buku": {
+      "Penelitian Sosial: Pengantar, Metode, dan Etika": {
+        "X": [
+          "Buku X Bab 2 — Penelitian Sosial (§A Penelitian Sosial Suatu Pengantar; §C Kekhasan Penelitian Geografi — bagian jenis penelitian, data, dan langkah penelitian)"
+        ]
+      },
+      "Penelitian Sejarah: Heuristik dan Verifikasi": {
+        "X": [
+          "Buku X Bab 2 — Penelitian Sosial (§B.1 Heuristik; §B.2 Verifikasi)"
+        ]
+      },
+      "Penelitian Sejarah: Interpretasi dan Historiografi": {
+        "X": [
+          "Buku X Bab 2 — Penelitian Sosial (§B.3 Interpretasi; §B.4 Historiografi)"
+        ]
+      }
+    },
+    "sub_materi": {
+      "Penelitian Sosial: Pengantar, Metode, dan Etika": [
+        "Murid menjelaskan pengertian dan tujuan penelitian sosial melalui identifikasi contoh penelitian tentang fenomena di lingkungan sekitar.",
+        "Murid membedakan metode penelitian kualitatif, kuantitatif, dan campuran melalui pengelompokan contoh penelitian sosial.",
+        "Murid menganalisis sumber penelitian dan etika penelitian melalui penelaahan contoh pelanggaran etika dalam penelitian.",
+        "Murid merancang penelitian sosial sederhana melalui penyusunan langkah-langkah penelitian tentang isu sosial di sekolah."
+      ],
+      "Penelitian Sejarah: Heuristik dan Verifikasi": [
+        "Murid menjelaskan tahapan heuristik dalam penelitian sejarah melalui pengumpulan sumber primer dan sekunder tentang peristiwa sejarah lokal.",
+        "Murid membedakan sumber primer dan sumber sekunder melalui pengelompokan contoh sumber sejarah.",
+        "Murid menerapkan verifikasi sumber sejarah melalui pengujian keaslian dan keabsahan sumber tentang peristiwa di wilayahnya."
+      ],
+      "Penelitian Sejarah: Interpretasi dan Historiografi": [
+        "Murid menjelaskan interpretasi dalam penelitian sejarah melalui penafsiran data dan fakta sejarah tentang suatu peristiwa.",
+        "Murid menyusun historiografi sederhana melalui penulisan narasi sejarah berdasarkan sumber yang sudah dikritik.",
+        "Murid merefleksikan keterhubungan masa lampau, masa kini, dan masa yang akan datang melalui penyusunan kesimpulan penelitian sejarah lokal."
+      ]
+    }
+  },
+  "IPS-11": {
+    "nama": "Peristiwa Penting: Kerajaan Hindu-Buddha hingga Kerajaan Islam",
+    "cp_target": "Menganalisis berbagai peristiwa atau kejadian penting dalam lingkup lokal, nasional dan global mulai dari masa kerajaan Hindu-Buddha hingga masa kerajaan Islam; menerapkan keterampilan proses dengan cara mengamati fenomena kehidupan manusia dalam dimensi ruang dan waktu secara sistematis, mengumpulkan informasi dari sumber primer dan/atau sekunder, menarik simpulan, mengomunikasikan hasil analisis, dan merefleksikannya serta menyusun rencana tindak lanjut.",
+    "buku": {
+      "Kehidupan Masyarakat pada Masa Kerajaan Hindu–Buddha": {
+        "X": [
+          "Buku X Bab 3 — Dinamika Masyarakat dan Lingkungan Indonesia (§A.1 Perdagangan Dunia dan Perkembangan Kehidupan; §A.2 Jejak Hubungan Awal India dan Nusantara; §A.3 Proses Masuknya Pengaruh Budaya Hindu–Buddha; §A.4 Berdirinya Kerajaan-Kerajaan Hindu–Buddha di Nusantara; §A.5 Perkembangan Kehidupan pada Masa Kerajaan Hindu–Buddha)"
+        ]
+      },
+      "Peninggalan Budaya Masa Kerajaan Hindu–Buddha": {
+        "X": [
+          "Buku X Bab 3 — Dinamika Masyarakat dan Lingkungan Indonesia (§A.6 Peninggalan Budaya Masa Kerajaan Hindu–Buddha)"
+        ]
+      },
+      "Kehidupan Masyarakat pada Masa Kerajaan Islam": {
+        "X": [
+          "Buku X Bab 3 — Dinamika Masyarakat dan Lingkungan Indonesia (§B.1 Jejak Awal Pengaruh Islam di Nusantara; §B.2 Proses Penyebaran Pengaruh Budaya Islam di Nusantara; §B.3 Berdirinya Kerajaan-Kerajaan Islam di Nusantara; §B.4 Perkembangan Kehidupan pada Masa Kerajaan Islam)"
+        ]
+      },
+      "Peninggalan Budaya Masa Kerajaan Islam": {
+        "X": [
+          "Buku X Bab 3 — Dinamika Masyarakat dan Lingkungan Indonesia (§B.5 Peninggalan Budaya Masa Kerajaan Islam)"
+        ]
+      }
+    },
+    "sub_materi": {
+      "Kehidupan Masyarakat pada Masa Kerajaan Hindu–Buddha": [
+        "Murid menjelaskan perdagangan dunia dan jejak hubungan awal India dan Nusantara melalui penelusuran jalur perdagangan dan penyebaran budaya.",
+        "Murid menganalisis proses masuknya pengaruh budaya Hindu–Buddha ke Nusantara melalui penelaahan teori-teori masuknya Hindu–Buddha.",
+        "Murid menjelaskan berdirinya kerajaan-kerajaan Hindu–Buddha di Nusantara melalui penyusunan garis waktu kerajaan (Kutai, Tarumanegara, Sriwijaya, Majapahit).",
+        "Murid menganalisis perkembangan kehidupan masyarakat pada masa kerajaan Hindu–Buddha melalui penelaahan sistem pemerintahan, ekonomi, dan sosial budayanya."
+      ],
+      "Peninggalan Budaya Masa Kerajaan Hindu–Buddha": [
+        "Murid mengidentifikasi peninggalan budaya masa kerajaan Hindu–Buddha (candi, prasasti, kesusastraan) melalui pengamatan contoh peninggalan di Indonesia.",
+        "Murid menganalisis nilai-nilai yang terkandung dalam peninggalan budaya Hindu–Buddha melalui penelaahan fungsi candi dan prasasti.",
+        "Murid merefleksikan upaya pelestarian peninggalan budaya Hindu–Buddha melalui penyusunan rencana aksi pelestarian cagar budaya di daerahnya."
+      ],
+      "Kehidupan Masyarakat pada Masa Kerajaan Islam": [
+        "Murid menjelaskan jejak awal pengaruh Islam di Nusantara melalui penelusuran bukti-bukti masuknya Islam.",
+        "Murid menganalisis proses penyebaran pengaruh budaya Islam melalui penelaahan jalur perdagangan, dakwah, dan perkawinan.",
+        "Murid menjelaskan berdirinya kerajaan-kerajaan Islam di Nusantara melalui penyusunan garis waktu kerajaan (Samudra Pasai, Demak, Mataram Islam, dan lain-lain).",
+        "Murid menganalisis perkembangan kehidupan masyarakat pada masa kerajaan Islam melalui penelaahan sistem pemerintahan, ekonomi, dan sosial budayanya."
+      ],
+      "Peninggalan Budaya Masa Kerajaan Islam": [
+        "Murid mengidentifikasi peninggalan budaya masa kerajaan Islam (masjid, makam, kesusastraan) melalui pengamatan contoh peninggalan di Indonesia.",
+        "Murid menganalisis nilai-nilai yang terkandung dalam peninggalan budaya Islam melalui penelaahan fungsi masjid dan makam kuno.",
+        "Murid merefleksikan upaya pelestarian peninggalan budaya Islam melalui penyusunan rencana aksi pelestarian cagar budaya di daerahnya."
+      ]
+    }
+  }
+}

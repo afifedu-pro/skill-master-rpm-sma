@@ -1,0 +1,431 @@
+{
+  "KIM-01": {
+    "buku": {
+      "Konfigurasi Elektron menurut Model Atom Bohr dan Mekanika Kuantum": {
+        "XI": [
+          "Buku XI Bab 1 — Struktur Atom dan Sistem Periodik Unsur"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Sifat Periodik Unsur": {
+        "XI": [
+          "Buku XI Bab 1 — Struktur Atom dan Sistem Periodik Unsur"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Sistem Periodik Unsur": {
+        "XI": [
+          "Buku XI Bab 1 — Struktur Atom dan Sistem Periodik Unsur"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "cp_target": "Murid menganalisis hubungan struktur atom dengan sistem periodik unsur.",
+    "nama": "Struktur Atom",
+    "sub_materi": {
+      "Konfigurasi Elektron menurut Model Atom Bohr dan Mekanika Kuantum": [
+        "Murid menganalisis konfigurasi elektron unsur berdasarkan aturan Aufbau, prinsip larangan Pauli, dan aturan Hund melalui penyusunan konfigurasi elektron berbagai unsur golongan utama.",
+        "Murid membandingkan model atom Bohr dan model atom mekanika kuantum dalam menjelaskan keberadaan elektron melalui analisis bilangan kuantum dan bentuk orbital.",
+        "Murid menentukan konfigurasi elektron ion melalui penerapan aturan pengisian elektron pada orbital.",
+        "Murid mengevaluasi keteraturan pengisian elektron dalam orbital melalui pemecahan masalah konfigurasi elektron unsur dan ionnya."
+      ],
+      "Sifat Periodik Unsur": [
+        "Murid menganalisis kecenderungan sifat periodik unsur (jari-jari atom, energi ionisasi, dan elektronegativitas) dalam satu golongan dan satu periode melalui pengolahan data sifat periodik unsur.",
+        "Murid membandingkan jari-jari atom dan energi ionisasi beberapa unsur melalui analisis pola dalam tabel periodik unsur.",
+        "Murid memprediksi reaktivitas suatu unsur berdasarkan sifat periodiknya melalui pemecahan masalah dan presentasi argumentasi ilmiah."
+      ],
+      "Sistem Periodik Unsur": [
+        "Murid menganalisis hubungan konfigurasi elektron dengan letak unsur dalam sistem periodik unsur melalui pengelompokan unsur berdasarkan golongan dan periode.",
+        "Murid mengklasifikasikan unsur ke dalam golongan dan periode berdasarkan konfigurasi elektronnya melalui analisis data tabel periodik unsur.",
+        "Murid memprediksi golongan dan periode suatu unsur berdasarkan konfigurasi elektronnya melalui pemecahan masalah kontekstual."
+      ]
+    }
+  },
+  "KIM-02": {
+    "buku": {
+      "Bentuk Molekul": {
+        "XI": [
+          "Buku XI Bab 2 — Ikatan Kimia"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Gaya Intermolekuler": {
+        "XI": [
+          "Buku XI Bab 2 — Ikatan Kimia"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Ikatan Ion": {
+        "XI": [
+          "Buku XI Bab 2 — Ikatan Kimia"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Ikatan Kovalen": {
+        "XI": [
+          "Buku XI Bab 2 — Ikatan Kimia"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Ikatan Logam": {
+        "XI": [
+          "Buku XI Bab 2 — Ikatan Kimia"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "cp_target": "Murid membandingkan jenis ikatan kimia serta kaitannya dengan bentuk molekul dan gaya intermolekuler dalam memprediksi sifat fisik materi.",
+    "nama": "Ikatan Kimia, Bentuk Molekul, dan Gaya Intermolekuler",
+    "sub_materi": {
+      "Bentuk Molekul": [
+        "Murid menganalisis bentuk molekul berdasarkan teori tolakan pasangan elektron (VSEPR) melalui pemodelan molekul dengan balon atau model molekul.",
+        "Murid menentukan bentuk molekul dan sudut ikatan berbagai molekul sederhana melalui penerapan teori domain elektron.",
+        "Murid membedakan bentuk molekul linear, trigonal planar, tetrahedral, piramida trigonal, dan bentuk bengkok melalui analisis pasangan elektron ikatan dan pasangan elektron bebas.",
+        "Murid memprediksi bentuk molekul senyawa dalam kehidupan sehari-hari melalui penerapan teori VSEPR dan presentasi hasil pemodelan."
+      ],
+      "Gaya Intermolekuler": [
+        "Murid menganalisis jenis gaya antarmolekul (gaya London, gaya dipol-dipol, dan ikatan hidrogen) melalui perbandingan sifat fisik beberapa zat.",
+        "Murid membandingkan titik didih dan titik leleh beberapa zat berdasarkan kekuatan gaya antarmolekulnya melalui pengolahan data sifat fisik zat.",
+        "Murid mengaitkan ikatan hidrogen dengan sifat khas air dan fenomena dalam kehidupan sehari-hari melalui studi kasus dan diskusi kelompok."
+      ],
+      "Ikatan Ion": [
+        "Murid menganalisis proses pembentukan ikatan ion berdasarkan serah terima elektron melalui pemodelan struktur Lewis dan konfigurasi elektron gas mulia.",
+        "Murid membedakan senyawa ion dengan senyawa kovalen berdasarkan sifat fisiknya melalui penyelidikan titik leleh, kelarutan, dan daya hantar listrik.",
+        "Murid memprediksi rumus kimia senyawa ion melalui penerapan aturan muatan ion dan penulisan tata nama senyawa."
+      ],
+      "Ikatan Kovalen": [
+        "Murid menganalisis pembentukan ikatan kovalen tunggal, rangkap dua, dan rangkap tiga berdasarkan pemakaian bersama pasangan elektron melalui penggambaran struktur Lewis.",
+        "Murid membedakan ikatan kovalen polar dan nonpolar berdasarkan perbedaan keelektronegatifan melalui analisis data keelektronegatifan unsur.",
+        "Murid menentukan bentuk struktur Lewis berbagai molekul sederhana melalui penerapan aturan oktet dan pengecualiannya.",
+        "Murid mengevaluasi kepolaran molekul berdasarkan struktur Lewis dan perbedaan keelektronegatifan melalui pemecahan masalah kontekstual."
+      ],
+      "Ikatan Logam": [
+        "Murid menganalisis model lautan elektron dalam menjelaskan sifat khas logam melalui pemodelan struktur kristal logam.",
+        "Murid mengaitkan sifat konduktivitas listrik dan termal logam dengan ikatan logam melalui penyelidikan sifat fisik berbagai logam.",
+        "Murid membandingkan kekuatan ikatan logam pada beberapa logam melalui analisis data titik leleh dan kekerasan logam."
+      ]
+    }
+  },
+  "KIM-03": {
+    "buku": {
+      "Persamaan Termokimia": {
+        "XI": [
+          "Buku XI Bab 5 — Termokimia"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Perubahan Entalpi Standar Reaksi Kimia": {
+        "XI": [
+          "Buku XI Bab 5 — Termokimia"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Proses Endotermik dan Eksotermik": {
+        "XI": [
+          "Buku XI Bab 5 — Termokimia"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "cp_target": "Murid mengaitkan perubahan entalpi standar dari suatu reaksi kimia dengan sumber energi yang ada di lingkungan sekitar.",
+    "nama": "Termokimia",
+    "sub_materi": {
+      "Persamaan Termokimia": [
+        "Murid menuliskan persamaan termokimia yang benar berdasarkan nilai perubahan entalpi dan wujud zat melalui latihan penulisan reaksi beserta harga perubahan entalpinya.",
+        "Murid menganalisis hubungan perubahan entalpi dengan jumlah zat yang bereaksi melalui perhitungan berdasarkan persamaan termokimia.",
+        "Murid menerapkan persamaan termokimia untuk menghitung kalor reaksi pada berbagai jumlah zat melalui pemecahan masalah kontekstual."
+      ],
+      "Perubahan Entalpi Standar Reaksi Kimia": [
+        "Murid menganalisis perubahan entalpi standar pembentukan, penguraian, dan pembakaran melalui pengolahan data entalpi standar berbagai reaksi.",
+        "Murid menentukan perubahan entalpi reaksi berdasarkan data entalpi pembentukan standar melalui perhitungan dengan hukum Hess.",
+        "Murid menerapkan hukum Hess untuk menentukan perubahan entalpi reaksi yang sulit diukur langsung melalui penyusunan diagram siklus entalpi.",
+        "Murid mengevaluasi pemanfaatan perubahan entalpi reaksi sebagai sumber energi melalui analisis kasus bahan bakar dan makanan sebagai sumber energi."
+      ],
+      "Proses Endotermik dan Eksotermik": [
+        "Murid menganalisis reaksi eksotermik dan endotermik berdasarkan perubahan suhu lingkungan melalui percobaan pelarutan dan reaksi kimia sederhana.",
+        "Murid membedakan reaksi eksotermik dan endotermik berdasarkan diagram tingkat energi melalui penggambaran profil energi reaksi.",
+        "Murid mengaitkan reaksi eksotermik dan endotermik dengan pemanfaatannya dalam kehidupan sehari-hari melalui studi kasus kantong pemanas dan pendingin instan."
+      ]
+    }
+  },
+  "KIM-04": {
+    "buku": {
+      "Faktor yang Memengaruhi Laju Reaksi": {
+        "XI": [
+          "Buku XI Bab 6 — Kinetika Kimia"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Hukum Laju Reaksi": {
+        "XI": [
+          "Buku XI Bab 6 — Kinetika Kimia"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Laju Reaksi": {
+        "XI": [
+          "Buku XI Bab 6 — Kinetika Kimia"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "cp_target": "Murid menganalisis faktor-faktor yang mempengaruhi laju reaksi.",
+    "nama": "Laju Reaksi",
+    "sub_materi": {
+      "Faktor yang Memengaruhi Laju Reaksi": [
+        "Murid menganalisis pengaruh konsentrasi terhadap laju reaksi berdasarkan teori tumbukan melalui percobaan reaksi pita magnesium dengan larutan asam.",
+        "Murid menganalisis pengaruh suhu terhadap laju reaksi berdasarkan teori tumbukan melalui percobaan reaksi pada berbagai suhu.",
+        "Murid menganalisis pengaruh luas permukaan sentuh dan katalis terhadap laju reaksi melalui percobaan perbandingan bentuk zat dan penambahan katalis.",
+        "Murid merancang percobaan untuk menguji satu faktor yang memengaruhi laju reaksi melalui penyusunan variabel, prosedur, dan tabel pengamatan secara berkelompok."
+      ],
+      "Hukum Laju Reaksi": [
+        "Murid menentukan orde reaksi dan persamaan laju reaksi berdasarkan data hasil percobaan melalui pengolahan data laju awal.",
+        "Murid menganalisis hubungan orde reaksi dengan mekanisme reaksi melalui pemecahan masalah berdasarkan data eksperimen.",
+        "Murid menerapkan persamaan laju reaksi untuk memprediksi laju reaksi pada konsentrasi tertentu melalui perhitungan dan studi kasus."
+      ],
+      "Laju Reaksi": [
+        "Murid menganalisis konsep laju reaksi sebagai perubahan konsentrasi reaktan atau produk per satuan waktu melalui pengolahan data hasil percobaan.",
+        "Murid menentukan laju reaksi berdasarkan data konsentrasi terhadap waktu melalui pembuatan dan pembacaan grafik.",
+        "Murid membandingkan laju reaksi beberapa reaksi berdasarkan data eksperimen melalui analisis grafik konsentrasi-waktu."
+      ]
+    }
+  },
+  "KIM-05": {
+    "buku": {
+      "Kesetimbangan Asam-Basa": {
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Kesetimbangan Dinamis": {
+        "XI": [
+          "Buku XI Bab 7 — Kesetimbangan Kimia"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Kesetimbangan Kelarutan": {
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Pergeseran Kesetimbangan": {
+        "XI": [
+          "Buku XI Bab 7 — Kesetimbangan Kimia"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Tetapan Kesetimbangan": {
+        "XI": [
+          "Buku XI Bab 7 — Kesetimbangan Kimia"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "cp_target": "Murid menganalisis kesetimbangan kimia dan penerapannya.",
+    "nama": "Kesetimbangan Kimia",
+    "sub_materi": {
+      "Kesetimbangan Asam-Basa": [
+        "Murid menganalisis konsep asam dan basa menurut Arrhenius, Brønsted-Lowry, dan Lewis melalui perbandingan definisi dan contoh zat.",
+        "Murid menentukan pH larutan asam dan basa berdasarkan konsentrasi ion hidrogen melalui pengukuran dan perhitungan.",
+        "Murid menganalisis kesetimbangan ionisasi asam lemah dan basa lemah melalui perhitungan tetapan ionisasi dan derajat ionisasi.",
+        "Murid mengevaluasi penerapan konsep kesetimbangan asam-basa dalam kehidupan sehari-hari melalui studi kasus larutan penyangga dan hidrolisis garam."
+      ],
+      "Kesetimbangan Dinamis": [
+        "Murid menganalisis keadaan setimbang sebagai kesetimbangan dinamis berdasarkan laju reaksi maju dan reaksi balik melalui pemodelan dan simulasi.",
+        "Murid membedakan reaksi yang mencapai kesetimbangan dengan reaksi yang berlangsung tuntas melalui analisis data konsentrasi terhadap waktu.",
+        "Murid menjelaskan konsep kesetimbangan dinamis dalam kehidupan sehari-hari melalui studi kasus dan diskusi kelompok."
+      ],
+      "Kesetimbangan Kelarutan": [
+        "Murid menganalisis kelarutan dan hasil kali kelarutan (Ksp) suatu zat melalui pengolahan data kelarutan berbagai garam sukar larut.",
+        "Murid menentukan kelarutan suatu garam berdasarkan nilai Ksp-nya melalui perhitungan dan pemecahan masalah.",
+        "Murid memprediksi terbentuknya endapan berdasarkan perbandingan hasil kali ion dengan nilai Ksp melalui analisis kasus pencampuran larutan."
+      ],
+      "Pergeseran Kesetimbangan": [
+        "Murid menganalisis pergeseran kesetimbangan akibat perubahan konsentrasi, tekanan, volume, dan suhu melalui percobaan dan penerapan asas Le Chatelier.",
+        "Murid memprediksi arah pergeseran kesetimbangan akibat perubahan kondisi reaksi melalui penerapan asas Le Chatelier.",
+        "Murid merancang percobaan untuk mengamati pergeseran kesetimbangan melalui penyusunan prosedur dan pengamatan perubahan warna larutan.",
+        "Murid mengevaluasi penerapan asas Le Chatelier dalam industri melalui studi kasus sintesis amonia dan produksi asam sulfat."
+      ],
+      "Tetapan Kesetimbangan": [
+        "Murid menganalisis tetapan kesetimbangan berdasarkan konsentrasi zat-zat pada keadaan setimbang melalui pengolahan data hasil percobaan.",
+        "Murid menentukan nilai tetapan kesetimbangan (Kc dan Kp) suatu reaksi melalui perhitungan berdasarkan data konsentrasi dan tekanan parsial.",
+        "Murid memprediksi arah reaksi berdasarkan perbandingan nilai hasil bagi reaksi (Q) dengan tetapan kesetimbangan melalui pemecahan masalah.",
+        "Murid mengevaluasi makna nilai tetapan kesetimbangan terhadap komposisi campuran setimbang melalui analisis kasus dan presentasi."
+      ]
+    }
+  },
+  "KIM-06": {
+    "buku": {
+      "Daya Hantar Listrik": {
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 2 — Elektrokimia (sub-bab A Elektrolit)"
+        ]
+      },
+      "Sifat Koligatif Larutan": {
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 1 — Larutan dan Koloid (sub-bab D Sifat Koligatif Larutan)"
+        ]
+      }
+    },
+    "cp_target": "Murid menjelaskan daya hantar listrik dan sifat koligatif larutan.",
+    "nama": "Larutan",
+    "sub_materi": {
+      "Daya Hantar Listrik": [
+        "Murid menganalisis daya hantar listrik larutan berdasarkan jenis zat terlarut melalui percobaan uji elektrolit dengan rangkaian sederhana.",
+        "Murid membedakan larutan elektrolit kuat, elektrolit lemah, dan nonelektrolit berdasarkan hasil pengamatan nyala lampu dan gelembung gas melalui penyelidikan kelompok.",
+        "Murid mengaitkan daya hantar listrik larutan dengan keberadaan ion bebas dalam larutan melalui analisis hasil percobaan dan diskusi."
+      ],
+      "Sifat Koligatif Larutan": [
+        "Murid menganalisis penurunan tekanan uap, kenaikan titik didih, penurunan titik beku, dan tekanan osmosis larutan melalui pengolahan data hasil percobaan.",
+        "Murid menentukan kenaikan titik didih dan penurunan titik beku larutan berdasarkan konsentrasi molal melalui perhitungan sifat koligatif.",
+        "Murid menerapkan konsep tekanan osmosis dalam menjelaskan fenomena kehidupan sehari-hari melalui studi kasus sel darah dan pengawetan makanan.",
+        "Murid merancang percobaan sederhana untuk membuktikan sifat koligatif larutan melalui penyusunan prosedur dan pengukuran titik beku larutan."
+      ]
+    }
+  },
+  "KIM-07": {
+    "buku": {
+      "Reaksi Redoks": {
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 2 — Elektrokimia (sub-bab B Reaksi Redoks)"
+        ]
+      },
+      "Sel Elektrolisis": {
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 2 — Elektrokimia (sub-bab C Sel Elektrokimia)"
+        ]
+      },
+      "Sel Volta": {
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 2 — Elektrokimia (sub-bab C Sel Elektrokimia)"
+        ]
+      }
+    },
+    "cp_target": "Murid menjelaskan sel elektrokimia dalam kehidupan sehari-hari.",
+    "nama": "Sel Elektrokimia",
+    "sub_materi": {
+      "Reaksi Redoks": [
+        "Murid menganalisis reaksi oksidasi dan reduksi berdasarkan perubahan bilangan oksidasi melalui penentuan bilangan oksidasi berbagai atom dalam senyawa.",
+        "Murid menyetarakan persamaan reaksi redoks berdasarkan perubahan bilangan oksidasi melalui penerapan metode setengah reaksi.",
+        "Murid membedakan oksidator dan reduktor dalam suatu reaksi redoks melalui analisis perubahan bilangan oksidasi."
+      ],
+      "Sel Elektrolisis": [
+        "Murid menganalisis cara kerja sel elektrolisis berdasarkan reaksi redoks tak spontan melalui percobaan elektrolisis larutan sederhana.",
+        "Murid menentukan hasil elektrolisis berdasarkan jenis elektrode dan zat yang dielektrolisis melalui penerapan aturan elektrolisis.",
+        "Murid menerapkan hukum Faraday untuk menghitung massa zat yang dihasilkan pada elektrolisis melalui pemecahan masalah kuantitatif.",
+        "Murid mengevaluasi penerapan elektrolisis dalam industri melalui studi kasus pelapisan logam dan pemurnian tembaga."
+      ],
+      "Sel Volta": [
+        "Murid menganalisis cara kerja sel volta berdasarkan reaksi redoks spontan melalui percobaan sel Daniell sederhana.",
+        "Murid menentukan potensial sel berdasarkan data potensial elektrode standar melalui perhitungan dan perbandingan deret volta.",
+        "Murid merancang sel volta sederhana dari bahan di sekitar melalui penyusunan rangkaian dan pengukuran tegangan yang dihasilkan.",
+        "Murid mengevaluasi pemanfaatan sel volta dalam kehidupan sehari-hari melalui studi kasus baterai dan aki pada kendaraan listrik."
+      ]
+    }
+  },
+  "KIM-08": {
+    "buku": {
+      "Gugus Fungsi Senyawa Organik": {
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 3 — Gugus Fungsi dalam Senyawa Karbon"
+        ]
+      },
+      "Hidrokarbon": {
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Makromolekul": {
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 4 — Makromolekul Organik"
+        ]
+      }
+    },
+    "cp_target": "Murid menjelaskan senyawa karbon dan makromolekul.",
+    "nama": "Senyawa Karbon dan Turunannya",
+    "sub_materi": {
+      "Gugus Fungsi Senyawa Organik": [
+        "Murid menganalisis gugus fungsi utama senyawa karbon (alkohol, eter, aldehida, keton, asam karboksilat, dan ester) melalui pengenalan struktur dan sifat khasnya.",
+        "Murid menentukan tata nama senyawa organik berdasarkan gugus fungsinya melalui latihan penamaan dan penulisan struktur.",
+        "Murid membedakan reaksi khas pada tiap gugus fungsi melalui analisis contoh reaksi dan produknya.",
+        "Murid mengaitkan senyawa organik dan kegunaannya dalam kehidupan sehari-hari melalui studi kasus dan presentasi kelompok."
+      ],
+      "Hidrokarbon": [
+        "Murid menganalisis kekhasan atom karbon dalam membentuk rantai karbon melalui pemodelan struktur atom karbon dan ikatannya.",
+        "Murid mengklasifikasikan hidrokarbon menjadi alkana, alkena, dan alkuna berdasarkan kejenuhan ikatannya melalui analisis struktur dan rumus molekul.",
+        "Murid menentukan tata nama senyawa hidrokarbon berdasarkan aturan IUPAC melalui latihan penamaan dan penulisan struktur.",
+        "Murid mengevaluasi dampak pembakaran hidrokarbon terhadap lingkungan melalui studi kasus bahan bakar fosil dan emisi gas rumah kaca."
+      ],
+      "Makromolekul": [
+        "Murid menganalisis struktur dan sifat polimer berdasarkan jenis polimerisasi melalui pemodelan dan pengamatan berbagai bahan plastik.",
+        "Murid membedakan polimer alam dan polimer sintetik berdasarkan struktur dan sumbernya melalui klasifikasi contoh makromolekul.",
+        "Murid menganalisis struktur dan fungsi karbohidrat, protein, dan lemak sebagai makromolekul biologis melalui studi literatur dan diskusi kelompok.",
+        "Murid mengevaluasi dampak penggunaan plastik terhadap lingkungan melalui studi kasus dan perancangan aksi pengurangan sampah plastik."
+      ]
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "FIS-01": {
+    "Dinamika Rotasi & Kesetimbangan Benda Tegar": "Ganjil",
+    "Elastisitas": "Ganjil",
+    "Gerak Lurus": "Ganjil",
+    "Gerak Melingkar": "Ganjil",
+    "Gerak Parabola": "Ganjil",
+    "Gravitasi": "Ganjil",
+    "Hukum Newton & Jenis Gaya": "Ganjil",
+    "Momentum & Impuls": "Ganjil",
+    "Usaha & Energi": "Ganjil",
+    "Vektor": "Ganjil"
+  },
+  "FIS-02": {
+    "Fluida Dinamis": "Ganjil",
+    "Fluida Statis": "Ganjil"
+  },
+  "FIS-03": {
+    "Gas Ideal & Hukum Termodinamika": "Genap",
+    "Mesin Kalor & Pompa Kalor": "Genap",
+    "Perpindahan Kalor": "Genap",
+    "Suhu & Kalor": "Genap"
+  },
+  "FIS-04": {
+    "Gelombang": "Genap",
+    "Gelombang Bunyi": "Genap",
+    "Gelombang Cahaya": "Genap",
+    "Getaran": "Genap"
+  },
+  "FIS-05": {
+    "Listrik Arus Searah": "Ganjil",
+    "Listrik Statis": "Ganjil"
+  },
+  "FIS-06": {
+    "Arus Bolak-Balik": "Ganjil",
+    "Gelombang Elektromagnetik": "Ganjil",
+    "Induksi Elektromagnetik": "Ganjil",
+    "Kemagnetan": "Ganjil"
+  },
+  "FIS-07": {
+    "Fisika Inti dan Radioaktivitas": "Genap",
+    "Gejala Kuantum": "Genap",
+    "Relativitas": "Genap"
+  },
+  "FIS-08": {
+    "Gerbang Logika": "Genap",
+    "Sistem Elektronika": "Genap"
+  },
+  "_catatan": "Pemetaan semester mengikuti urutan bab Buku Siswa: Kelas XI Bab 1–4 Ganjil (FIS-01, FIS-02), Bab 5–7 Genap (FIS-04, FIS-03); Kelas XII Bab 1–5 Ganjil (FIS-05, FIS-06), Bab 6–9 Genap (FIS-08, FIS-07). Pembagian 5+4 Kelas XII dinyatakan eksplisit di prakata Buku Siswa XII; pembagian Kelas XI mengikuti urutan bab. Urutan materi mengikuti contoh ATP Panduan Fisika 2025 (hlm. 43–44): XI = gerak-gaya, fluida, gelombang, kalor-termodinamika; XII = rangkaian listrik, elektromagnetik, fisika modern, digital.",
+  "_tidak_pasti": [
+    "FIS-01 s.d. FIS-04 | seluruh sub-materi Kelas XI | pembagian semester XI (Bab 1–4 Ganjil / Bab 5–7 Genap) — prakata Buku Siswa XI tidak menyatakan pembagian semester secara eksplisit; pemetaan mengikuti urutan bab dan ringkasan berbasis buku; konfirmasi ke ATP sekolah",
+    "FIS-01 | Vektor; Gerak Lurus; Gerak Parabola; Gerak Melingkar | sub-materi penguatan Fase E — menurut Panduan Fisika 2025 (hlm. 14) kinematika sudah dipindahkan ke Fase E; di Fase F diajarkan hanya bila murid belum menguasainya di Kelas X; bila sudah dikuasai di Kelas X, keempat sub-materi ini dilewati di Kelas XI",
+    "FIS-01 | Dinamika Rotasi & Kesetimbangan Benda Tegar | cakupan Bab 3 XI hanya sebagian — §D Gerak Rotasi membahas momen gaya & momen inersia saja; \"momentum sudut\" tidak muncul sama sekali di Buku XI dan \"kesetimbangan benda tegar\" tidak ada bagiannya (yang ada hanya kesetimbangan termal, Bab 6); TP tentang momentum sudut & syarat kesetimbangan diajarkan dari CP/Panduan sebagai pendalaman, bukan dari buku",
+    "FIS-02 | Fluida Statis | Prinsip Pascal tidak ada di Buku XI Bab 4 — contoh perencanaan Panduan Fisika 2025 (hlm. 46–49) memakai Prinsip Pascal sebagai sub-topik 1, tetapi isi Bab 4 hanya memuat tekanan hidrostatis, Prinsip Archimedes, tegangan permukaan, dan viskositas (\"Pascal\" hanya muncul sebagai satuan tekanan); bila guru mengikuti contoh Panduan, materi Pascal diambil dari luar Buku Siswa"
+  ]
+}

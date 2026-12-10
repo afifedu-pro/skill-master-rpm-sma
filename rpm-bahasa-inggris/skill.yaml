@@ -1,0 +1,8 @@
+name: local_rpm_generator_bahasa_inggris_sma
+title: Local RPM Generator Bahasa Inggris SMA
+description: Panduan pembuatan Rencana Pembelajaran Mendalam (RPM) Bahasa Inggris SMA Fase E/F (Kelas X–XII) lewat chat, mengikuti pola skill RPM yang sudah ada — 9 materi CP Fase E/F, 31 sub-materi esensial, 107 TP (3–5 TP per sub-materi).
+category: Work and knowledge
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false

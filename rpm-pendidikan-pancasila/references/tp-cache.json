@@ -1,0 +1,531 @@
+{
+  "PAN-01": {
+    "buku": {
+      "Cara Pandang Para Pendiri Negara tentang Dasar Negara": {
+        "X": [
+          "Buku X Bab 1 — Pancasila sebagai Pemersatu Bangsa (§A Gagasan-Gagasan Para Pendiri Bangsa tentang Dasar Negara; §B Dinamika Kelahiran Pancasila)"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Kedudukan Pancasila sebagai Dasar Negara, Pandangan Hidup Bangsa, dan Ideologi Negara": {
+        "X": [
+          "Buku X Bab 1 — Pancasila sebagai Pemersatu Bangsa (§C Kedudukan Pancasila; §D Aktualisasi Pancasila)"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Kedudukan Pancasila sebagai Ideologi Negara": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab 1 — Menjiwai Pancasila (§D Pancasila sebagai Ideologi Negara)"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Peluang dan Tantangan Penerapan Nilai-Nilai Pancasila dalam Kehidupan Global": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 2 — Ber-Pancasila dalam Kehidupan Global"
+        ]
+      },
+      "Perilaku Sesuai Nilai-Nilai Pancasila sebagai Identitas Nasional dalam Kehidupan Sehari-Hari": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab 1 — Menjiwai Pancasila (§C Pancasila dalam Tindakan)"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Rumusan dan Keterkaitan Sila-Sila dalam Pancasila": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab 1 — Menjiwai Pancasila (§A Keterkaitan Antarsila Pancasila; §B Makna Sila-Sila dalam Pancasila)"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "cp_target": "Murid menganalisis cara pandang para pendiri negara tentang dasar negara dan kedudukan Pancasila sebagai dasar negara, pandangan hidup bangsa, dan ideologi negara; mendeskripsikan rumusan dan keterkaitan sila-sila dalam Pancasila; serta menganalisis peluang dan tantangan penerapan nilai-nilai Pancasila dalam kehidupan global dan membiasakan perilaku yang sesuai dengan nilai-nilai Pancasila sebagai identitas nasional.",
+    "nama": "Pancasila",
+    "sub_materi": {
+      "Cara Pandang Para Pendiri Negara tentang Dasar Negara": [
+        "Murid menganalisis gagasan-gagasan para pendiri bangsa tentang dasar negara dalam Sidang BPUPK melalui kajian pidato dan risalah sidang serta diskusi kelompok.",
+        "Murid membandingkan cara pandang para perumus Pancasila tentang dasar negara melalui analisis gagasan Sukarno, Soepomo, dan Moh. Yamin dalam studi kasus.",
+        "Murid mengevaluasi proses musyawarah para pendiri negara dalam merumuskan dasar negara melalui simulasi sidang dan refleksi atas nilai musyawarah.",
+        "Murid merumuskan gagasan solutif untuk mengatasi perilaku yang bertentangan dengan nilai Pancasila melalui perancangan aksi nyata di lingkungan sekolah."
+      ],
+      "Kedudukan Pancasila sebagai Dasar Negara, Pandangan Hidup Bangsa, dan Ideologi Negara": [
+        "Murid menganalisis kedudukan Pancasila sebagai dasar negara melalui kajian Pembukaan UUD NRI Tahun 1945 dan contoh penerapannya dalam kehidupan bernegara.",
+        "Murid membedakan Pancasila sebagai pandangan hidup bangsa dan sebagai ideologi negara melalui analisis contoh perilaku sehari-hari di lingkungan masyarakat.",
+        "Murid menerapkan nilai-nilai Pancasila dalam kehidupan bermasyarakat, berbangsa, dan bernegara melalui penyusunan komitmen pribadi dan aksi nyata di sekolah."
+      ],
+      "Kedudukan Pancasila sebagai Ideologi Negara": [
+        "Murid menganalisis pengertian dan ciri ideologi melalui kajian perbandingan ideologi negara dan diskusi kelompok.",
+        "Murid menjelaskan kedudukan Pancasila sebagai ideologi negara yang bersifat terbuka melalui analisis ciri ideologi terbuka dan contoh dinamika penerapannya.",
+        "Murid mengevaluasi Pancasila sebagai meja statis dan leitstar dinamis melalui studi kasus perubahan sosial dan perumusan sikap warga negara yang berparadigma Pancasila."
+      ],
+      "Peluang dan Tantangan Penerapan Nilai-Nilai Pancasila dalam Kehidupan Global": [
+        "Murid menganalisis peluang bangsa Indonesia dalam kehidupan global melalui kajian kekuatan bangsa dan studi kasus kerja sama internasional.",
+        "Murid menganalisis tantangan penerapan nilai-nilai Pancasila dalam kehidupan global melalui kajian arus globalisasi dan ancaman terhadap budaya bangsa.",
+        "Murid merumuskan strategi menjaga identitas nasional di tengah kehidupan global melalui perancangan kampanye digital yang berlandaskan nilai Pancasila."
+      ],
+      "Perilaku Sesuai Nilai-Nilai Pancasila sebagai Identitas Nasional dalam Kehidupan Sehari-Hari": [
+        "Murid mengidentifikasi perilaku yang sesuai dengan nilai-nilai Pancasila dalam kehidupan sehari-hari melalui observasi perilaku di lingkungan sekolah dan masyarakat.",
+        "Murid membiasakan perilaku yang sesuai dengan nilai-nilai Pancasila sebagai identitas nasional melalui penyusunan portofolio pembiasaan dan jurnal refleksi.",
+        "Murid mengevaluasi perilaku diri dan lingkungan yang bertentangan dengan nilai Pancasila melalui analisis kasus dan perancangan perbaikan perilaku."
+      ],
+      "Rumusan dan Keterkaitan Sila-Sila dalam Pancasila": [
+        "Murid mendeskripsikan rumusan sila-sila dalam Pancasila melalui kajian teks Pancasila dan penelusuran makna tiap sila.",
+        "Murid menganalisis keterkaitan antarsila dalam Pancasila sebagai suatu kesatuan yang utuh melalui pemetaan konsep dan studi kasus kehidupan sehari-hari.",
+        "Murid mengevaluasi penerapan sila-sila Pancasila dalam menyelesaikan persoalan masyarakat melalui analisis kasus dan presentasi argumentasi kelompok."
+      ]
+    },
+    "suggested_asesmen_formatif": [
+      "LKPD",
+      "Jurnal Refleksi Mandiri"
+    ],
+    "suggested_asesmen_sumatif": [
+      "Pilihan Ganda Kontekstual (HOTS)",
+      "Esai Studi Kasus (SOLO Taxonomy)"
+    ],
+    "suggested_profil": [
+      "Kewargaan",
+      "Penalaran Kritis",
+      "Kolaborasi",
+      "Komunikasi"
+    ]
+  },
+  "PAN-02": {
+    "buku": {
+      "Kasus Pelanggaran Hak dan Pengingkaran Kewajiban Warga Negara serta Solusinya sebagai Upaya Perlindungan Hukum": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 3 — Kesadaran Warga Negara dalam Menghadapi Kasus Pelanggaran Hak dan Pengingkaran Kewajiban",
+          "Buku XII Bab 4 — Generasi Solutif Mengatasi Pelanggaran Hak dan Pengingkaran Kewajiban"
+        ]
+      },
+      "Makna Kedudukan Pancasila sebagai Sumber dari Segala Sumber Hukum Negara": {
+        "X": [
+          "Buku X Bab 2 — Membangun Budaya Taat Hukum (§D.3 Hubungan Pancasila dengan Peraturan Perundang-Undangan)"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Makna Kesatuan Pancasila dengan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Perilaku Taat Hukum berdasarkan Peraturan yang Berlaku": {
+        "X": [
+          "Buku X Bab 2 — Membangun Budaya Taat Hukum (§A Membangun Kesadaran Hukum; §B Menerapkan Perilaku Taat Hukum)"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Periodisasi Pemberlakuan Undang-Undang Dasar di Indonesia": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab 2 — Demokrasi Berdasarkan UUD NRI Tahun 1945 (§A Periodisasi Pemberlakuan UUD di Indonesia)"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Perubahan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab 2 — Demokrasi Berdasarkan UUD NRI Tahun 1945 (§B Perubahan UUD NRI Tahun 1945)"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Sikap Demokratis berdasarkan UUD NRI Tahun 1945 dalam Era Keterbukaan Informasi": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab 2 — Demokrasi Berdasarkan UUD NRI Tahun 1945 (§C Perilaku Demokratis Berdasarkan UUD NRI Tahun 1945 pada Era Keterbukaan Informasi)"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Tata Urutan Peraturan Perundang-Undangan di Indonesia": {
+        "X": [
+          "Buku X Bab 2 — Membangun Budaya Taat Hukum (§D Produk dan Hierarki Peraturan Perundang-Undangan)"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "cp_target": "Murid menerapkan perilaku taat hukum berdasarkan peraturan yang berlaku; menganalisis tata urutan peraturan perundang-undangan dan makna kedudukan Pancasila sebagai sumber dari segala sumber hukum negara; menganalisis dinamika pemberlakuan dan perubahan UUD NRI Tahun 1945; menunjukkan sikap demokratis dalam era keterbukaan informasi; serta menganalisis kasus pelanggaran hak dan pengingkaran kewajiban warga negara dan merumuskan solusinya sebagai upaya perlindungan hukum.",
+    "nama": "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945",
+    "sub_materi": {
+      "Kasus Pelanggaran Hak dan Pengingkaran Kewajiban Warga Negara serta Solusinya sebagai Upaya Perlindungan Hukum": [
+        "Murid menganalisis kasus pelanggaran hak warga negara yang bertentangan dengan UUD NRI Tahun 1945 melalui kajian berita dan dokumen kasus.",
+        "Murid menganalisis faktor penyebab pengingkaran kewajiban warga negara melalui penyelidikan kasus di lingkungan sekitar dan wawancara sederhana.",
+        "Murid merumuskan solusi atas permasalahan pelanggaran hak dan pengingkaran kewajiban warga negara sebagai upaya perlindungan hukum melalui perancangan kampanye antipelanggaran hak.",
+        "Murid mendemonstrasikan upaya pencegahan pelanggaran hak dan pengingkaran kewajiban di lingkungan sekitar melalui pelaksanaan proyek kampanye dan evaluasi dampaknya."
+      ],
+      "Makna Kedudukan Pancasila sebagai Sumber dari Segala Sumber Hukum Negara": [
+        "Murid menganalisis hubungan Pancasila dengan peraturan perundang-undangan melalui kajian hierarki peraturan dan contoh pasal yang bersumber pada nilai Pancasila.",
+        "Murid menjelaskan makna kedudukan Pancasila sebagai sumber dari segala sumber hukum negara melalui penyusunan peta konsep dan presentasi kelompok.",
+        "Murid mengevaluasi peraturan di lingkungan sekolah berdasarkan kesesuaiannya dengan nilai-nilai Pancasila melalui analisis tata tertib dan perumusan perbaikan."
+      ],
+      "Makna Kesatuan Pancasila dengan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945": [
+        "Murid menganalisis makna kesatuan Pancasila dengan UUD NRI Tahun 1945 melalui kajian Pembukaan UUD NRI Tahun 1945 dan nilai-nilai Pancasila yang menjiwainya.",
+        "Murid menjelaskan Pancasila sebagai sumber dari segala sumber hukum yang menjiwai batang tubuh UUD NRI Tahun 1945 melalui penyusunan peta keterkaitan dan diskusi kelompok.",
+        "Murid mengevaluasi praktik penyelenggaraan negara berdasarkan kesesuaian dengan Pancasila dan UUD NRI Tahun 1945 melalui analisis berita aktual dan perumusan pendapat."
+      ],
+      "Perilaku Taat Hukum berdasarkan Peraturan yang Berlaku": [
+        "Murid menganalisis makna kesadaran hukum dan tujuan hukum melalui kajian norma dan peraturan di lingkungan sekolah serta diskusi kelompok.",
+        "Murid membedakan hubungan hukum dan norma serta pembagian hukum melalui analisis contoh kasus pelanggaran norma di masyarakat.",
+        "Murid menerapkan perilaku taat hukum berdasarkan peraturan yang berlaku melalui simulasi penegakan aturan sekolah dan penyusunan tata tertib kelas.",
+        "Murid mengevaluasi dampak perilaku taat hukum terhadap terwujudnya harmoni dengan sesama manusia dan lingkungan melalui studi kasus dan refleksi."
+      ],
+      "Periodisasi Pemberlakuan Undang-Undang Dasar di Indonesia": [
+        "Murid mendeskripsikan periodisasi pemberlakuan undang-undang dasar di Indonesia melalui penyusunan lini masa konstitusi dari UUD 1945 hingga amandemen.",
+        "Murid menganalisis latar belakang berlakunya tiap undang-undang dasar melalui kajian peristiwa sejarah dan diskusi kelompok.",
+        "Murid membandingkan isi dan semangat tiap periode konstitusi melalui analisis dokumen dan presentasi hasil penyelidikan."
+      ],
+      "Perubahan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945": [
+        "Murid menganalisis latar belakang perubahan UUD NRI Tahun 1945 melalui kajian tuntutan reformasi dan diskusi kelompok.",
+        "Murid mendeskripsikan proses dan hasil perubahan UUD NRI Tahun 1945 melalui penelusuran amandemen dan penyusunan ringkasan perubahan.",
+        "Murid mengevaluasi dampak perubahan UUD NRI Tahun 1945 terhadap kehidupan demokrasi melalui analisis kasus dan perumusan pendapat."
+      ],
+      "Sikap Demokratis berdasarkan UUD NRI Tahun 1945 dalam Era Keterbukaan Informasi": [
+        "Murid menganalisis makna sikap demokratis berdasarkan UUD NRI Tahun 1945 melalui kajian prinsip demokrasi dan contoh perilaku demokratis.",
+        "Murid menunjukkan sikap demokratis dalam era keterbukaan informasi melalui simulasi musyawarah dan praktik menyampaikan pendapat secara santun di media digital.",
+        "Murid mengevaluasi perilaku bermedia sosial berdasarkan prinsip demokrasi dan keterbukaan informasi melalui analisis kasus hoaks dan perumusan etika bermedia."
+      ],
+      "Tata Urutan Peraturan Perundang-Undangan di Indonesia": [
+        "Murid mengidentifikasi produk hukum dan hierarki peraturan perundang-undangan di Indonesia melalui penyusunan bagan tata urutan peraturan.",
+        "Murid menganalisis hubungan hierarki antarperaturan perundang-undangan melalui studi kasus peraturan yang bertentangan dan asas penyelesaiannya.",
+        "Murid mengevaluasi pentingnya harmonisasi dan sinkronisasi peraturan perundang-undangan melalui analisis kasus dan perumusan rekomendasi."
+      ]
+    },
+    "suggested_asesmen_formatif": [
+      "LKPD",
+      "Jurnal Refleksi Mandiri"
+    ],
+    "suggested_asesmen_sumatif": [
+      "Pilihan Ganda Kontekstual (HOTS)",
+      "Esai Studi Kasus (SOLO Taxonomy)"
+    ],
+    "suggested_profil": [
+      "Kewargaan",
+      "Penalaran Kritis",
+      "Komunikasi",
+      "Kemandirian"
+    ]
+  },
+  "PAN-03": {
+    "buku": {
+      "Kegiatan Bersama dengan Prinsip Gotong Royong dalam Praktik Hidup Sehari-Hari": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 5 — Praktik Gotong Royong dalam Kehidupan Masyarakat Indonesia"
+        ]
+      },
+      "Makna Semboyan Bhinneka Tunggal Ika sebagai Modal Sosial": {
+        "X": [
+          "Buku X Bab 3 — Mengelola Kebinekaan sebagai Modal Sosial Pembangunan Nasional (§A Asal-usul dan Makna Semboyan Bhinneka Tunggal Ika)"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Potensi Konflik dan Solusi yang Berkeadilan terhadap Permasalahan Keberagaman di Masyarakat": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab 3 — Harmoni dalam Keberagaman (§B Identifikasi Potensi Konflik dalam Masyarakat yang Beragam; §C Strategi Mengatasi Konflik dalam Masyarakat Beragam; §D Peran Serta Warga Negara dan Gagasan Solutif dalam Penyelesaian Konflik)"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Prinsip Gotong Royong sebagai Perwujudan Sistem Ekonomi Pancasila yang Inklusif dan Berkeadilan": {
+        "X": [
+          "Buku X Bab 3 — Mengelola Kebinekaan sebagai Modal Sosial Pembangunan Nasional (§B Perwujudan Gotong Royong dalam Ekonomi Pancasila; §C Prinsip Gotong Royong untuk Membangun Harmoni dalam Keragaman)"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "cp_target": "Murid menyajikan makna semboyan Bhinneka Tunggal Ika sebagai modal sosial dan memahami prinsip gotong royong sebagai perwujudan sistem ekonomi Pancasila yang inklusif dan berkeadilan; serta menganalisis potensi konflik dan memberi solusi yang berkeadilan terhadap permasalahan keberagaman di masyarakat dan merancang kegiatan bersama dengan prinsip gotong royong dalam praktik hidup sehari-hari.",
+    "nama": "Bhinneka Tunggal Ika",
+    "sub_materi": {
+      "Kegiatan Bersama dengan Prinsip Gotong Royong dalam Praktik Hidup Sehari-Hari": [
+        "Murid menganalisis nilai gotong royong dalam kehidupan masyarakat Indonesia melalui kajian praktik gotong royong dan diskusi kelompok.",
+        "Murid merancang kegiatan bersama dengan prinsip gotong royong dalam praktik hidup sehari-hari melalui penyusunan rencana kerja bakti dan pembagian peran.",
+        "Murid melaksanakan dan mengevaluasi kegiatan gotong royong di lingkungan sekolah atau masyarakat melalui dokumentasi kegiatan dan refleksi atas kerja sama yang terjalin."
+      ],
+      "Makna Semboyan Bhinneka Tunggal Ika sebagai Modal Sosial": [
+        "Murid menganalisis asal-usul dan makna semboyan Bhinneka Tunggal Ika melalui kajian teks dan diskusi kelompok.",
+        "Murid menyajikan makna semboyan Bhinneka Tunggal Ika sebagai modal sosial melalui pembuatan infografis dan presentasi hasil penyelidikan.",
+        "Murid mengevaluasi peran semboyan Bhinneka Tunggal Ika dalam membangun harmoni di lingkungan sekolah melalui observasi keberagaman dan refleksi."
+      ],
+      "Potensi Konflik dan Solusi yang Berkeadilan terhadap Permasalahan Keberagaman di Masyarakat": [
+        "Murid mengidentifikasi potensi konflik dalam masyarakat yang beragam melalui pemetaan keragaman dan faktor pemicunya di lingkungan sekitar.",
+        "Murid menganalisis faktor penyebab konflik dalam kelompok masyarakat melalui studi kasus konflik sosial dan diskusi kelompok.",
+        "Murid merumuskan solusi yang berkeadilan terhadap permasalahan keberagaman di masyarakat melalui simulasi mediasi dan penyusunan kesepakatan bersama.",
+        "Murid mengevaluasi strategi penyelesaian konflik dalam masyarakat beragam melalui analisis kasus nyata dan perancangan gagasan solutif."
+      ],
+      "Prinsip Gotong Royong sebagai Perwujudan Sistem Ekonomi Pancasila yang Inklusif dan Berkeadilan": [
+        "Murid menganalisis prinsip gotong royong sebagai perwujudan sistem ekonomi Pancasila melalui kajian usaha mikro dan kecil di lingkungan sekitar.",
+        "Murid menjelaskan wujud gotong royong dalam ekonomi Pancasila yang inklusif dan berkeadilan melalui studi kasus koperasi dan usaha bersama.",
+        "Murid merancang kegiatan kewirausahaan sederhana berbasis gotong royong melalui proyek kelompok dan evaluasi keberlanjutannya."
+      ]
+    },
+    "suggested_asesmen_formatif": [
+      "LKPD",
+      "Rubrik Observasi Kinerja Kelompok"
+    ],
+    "suggested_asesmen_sumatif": [
+      "Pilihan Ganda Kontekstual (HOTS)",
+      "Esai Studi Kasus (SOLO Taxonomy)"
+    ],
+    "suggested_profil": [
+      "Kewargaan",
+      "Kolaborasi",
+      "Komunikasi",
+      "Kreativitas"
+    ]
+  },
+  "PAN-04": {
+    "buku": {
+      "Ancaman, Tantangan, Hambatan, dan Gangguan (ATHG) yang Dihadapi Indonesia": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab 4 — Menjaga Keutuhan NKRI (§B Ancaman, Tantangan, Hambatan, dan Gangguan terhadap Ideologi Pancasila dan NKRI)"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Nilai-Nilai Pancasila dalam Konteks Pembangunan Nasional": {
+        "X": [
+          "Buku X Bab 4 — Menjadi Warga Negara yang Baik (§F Nilai-nilai Pancasila dalam Pembangunan Nasional)"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Peran Indonesia dalam Hubungan Antarnegara": {
+        "X": [
+          "Buku X Bab 4 — Menjadi Warga Negara yang Baik (§E Peran Indonesia dalam Hubungan Antarnegara)"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Peran Lembaga-Lembaga Negara dalam Bidang Politik, Ekonomi, Sosial, Budaya, Pertahanan dan Keamanan": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 6 — Menelusur Lembaga Negara"
+        ]
+      },
+      "Peran dan Kedudukan sebagai Warga Negara Indonesia": {
+        "X": [
+          "Buku X Bab 4 — Menjadi Warga Negara yang Baik (§A Hak dan Kewajiban sebagai Warga Sekolah dan Masyarakat; §B Hak dan Kewajiban sebagai Warga Negara; §C Posisi, Tugas, dan Tanggung Jawab sebagai Warga Negara)"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Praktik Demokrasi Berlandaskan Pancasila dalam Kehidupan Berbangsa dan Bernegara": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab 2 — Demokrasi Berdasarkan UUD NRI Tahun 1945 (§C Perilaku Demokratis Berdasarkan UUD NRI Tahun 1945 pada Era Keterbukaan Informasi)"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Sistem Pemerintahan Indonesia": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab 4 — Menjaga Keutuhan NKRI (§D Bentuk Negara, Bentuk Pemerintahan, dan Sistem Pemerintahan; §E Sikap Warga Negara terhadap Pelaksanaan Sistem Pemerintahan Republik Indonesia)"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Sistem Pertahanan dan Keamanan Negara": {
+        "X": [
+          "Buku X Bab 4 — Menjadi Warga Negara yang Baik (§D Sistem Pertahanan dan Keamanan Negara Indonesia)"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Solusi terkait ATHG yang Dihadapi Indonesia": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab 4 — Menjaga Keutuhan NKRI (§C Peran Serta Warga Negara dalam Menjaga Keutuhan Ideologi Pancasila dan NKRI)"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "cp_target": "Murid memahami peran dan kedudukannya sebagai warga negara Indonesia, sistem pertahanan dan keamanan negara, peran Indonesia dalam hubungan antarnegara, serta nilai-nilai Pancasila dalam konteks pembangunan nasional; mendemonstrasikan praktik demokrasi berlandaskan Pancasila dalam kehidupan berbangsa dan bernegara; menganalisis dan merumuskan solusi terkait ancaman, tantangan, hambatan, dan gangguan (ATHG) yang dihadapi Indonesia; serta menganalisis sistem pemerintahan Indonesia dan peran lembaga-lembaga negara dalam bidang politik, ekonomi, sosial, budaya, pertahanan dan keamanan.",
+    "nama": "Negara Kesatuan Republik Indonesia",
+    "sub_materi": {
+      "Ancaman, Tantangan, Hambatan, dan Gangguan (ATHG) yang Dihadapi Indonesia": [
+        "Murid menganalisis ancaman, tantangan, hambatan, dan gangguan terhadap ideologi Pancasila melalui kajian kasus aktual dan diskusi kelompok.",
+        "Murid menganalisis ancaman, tantangan, hambatan, dan gangguan terhadap NKRI melalui pemetaan ancaman dari dalam dan luar negeri.",
+        "Murid membedakan bentuk ATHG di bidang ideologi, politik, ekonomi, sosial budaya, serta pertahanan dan keamanan melalui analisis berita aktual.",
+        "Murid mengevaluasi kesiapan bangsa Indonesia dalam menghadapi ATHG melalui studi kasus dan perumusan rekomendasi penguatan ketahanan nasional."
+      ],
+      "Nilai-Nilai Pancasila dalam Konteks Pembangunan Nasional": [
+        "Murid menganalisis nilai-nilai Pancasila yang harus diwujudkan dalam pembangunan nasional melalui kajian contoh pembangunan di berbagai bidang.",
+        "Murid menjelaskan keterkaitan nilai Pancasila dengan pembangunan nasional yang berkeadilan melalui studi kasus pembangunan di daerah.",
+        "Murid merumuskan gagasan pembangunan yang berlandaskan nilai Pancasila melalui perancangan proyek sederhana dan presentasi kelompok."
+      ],
+      "Peran Indonesia dalam Hubungan Antarnegara": [
+        "Murid menganalisis arti, faktor penyebab, dan tujuan hubungan internasional melalui kajian contoh kerja sama Indonesia dengan negara lain.",
+        "Murid menjelaskan peran Indonesia dalam organisasi internasional melalui penelusuran kontribusi Indonesia dan presentasi kelompok.",
+        "Murid mengevaluasi peran Indonesia dalam menciptakan perdamaian dunia melalui analisis kasus dan perumusan pendapat."
+      ],
+      "Peran Lembaga-Lembaga Negara dalam Bidang Politik, Ekonomi, Sosial, Budaya, Pertahanan dan Keamanan": [
+        "Murid menganalisis pengertian, kedudukan, dan fungsi lembaga negara melalui kajian UUD NRI Tahun 1945 dan diskusi kelompok.",
+        "Murid menjelaskan peran lembaga negara dalam bidang politik, ekonomi, sosial, dan budaya melalui penelusuran tugas tiap lembaga dan penyusunan peta peran.",
+        "Murid menganalisis peran lembaga negara dalam bidang pertahanan dan keamanan melalui studi kasus kebijakan pertahanan dan presentasi kelompok.",
+        "Murid mengevaluasi kinerja lembaga negara berdasarkan prinsip demokrasi dan supremasi hukum melalui analisis berita aktual dan perumusan rekomendasi."
+      ],
+      "Peran dan Kedudukan sebagai Warga Negara Indonesia": [
+        "Murid menganalisis hak dan kewajiban sebagai warga sekolah dan masyarakat melalui kajian peraturan sekolah dan diskusi kelompok.",
+        "Murid membedakan hak dan kewajiban sebagai warga negara melalui analisis contoh kasus pemenuhan hak dan kewajiban dalam kehidupan sehari-hari.",
+        "Murid menjelaskan posisi, tugas, dan tanggung jawab sebagai warga negara melalui penyusunan peta peran dan presentasi kelompok.",
+        "Murid menerapkan perilaku sesuai dengan hak dan kewajiban sebagai warga sekolah, warga masyarakat, dan warga negara melalui penyusunan komitmen dan aksi nyata."
+      ],
+      "Praktik Demokrasi Berlandaskan Pancasila dalam Kehidupan Berbangsa dan Bernegara": [
+        "Murid menganalisis praktik demokrasi berlandaskan Pancasila dalam kehidupan berbangsa dan bernegara melalui kajian pemilihan umum dan musyawarah di lingkungan sekolah.",
+        "Murid mendemonstrasikan praktik demokrasi berlandaskan Pancasila melalui simulasi pemilihan ketua kelas atau pemilihan umum mini di sekolah.",
+        "Murid mengevaluasi praktik demokrasi di lingkungan sekolah dan masyarakat berdasarkan nilai-nilai Pancasila melalui observasi dan perumusan rekomendasi perbaikan."
+      ],
+      "Sistem Pemerintahan Indonesia": [
+        "Murid menganalisis bentuk negara dan bentuk pemerintahan Indonesia melalui kajian UUD NRI Tahun 1945 dan diskusi kelompok.",
+        "Murid membedakan sistem pemerintahan presidensial Indonesia dengan sistem pemerintahan lain melalui analisis perbandingan dan penyusunan tabel.",
+        "Murid menjelaskan pelaksanaan sistem pemerintahan Republik Indonesia melalui simulasi sidang dan studi kasus kebijakan pemerintah.",
+        "Murid mengevaluasi sikap warga negara terhadap pelaksanaan sistem pemerintahan melalui analisis berita aktual dan perumusan pendapat kritis."
+      ],
+      "Sistem Pertahanan dan Keamanan Negara": [
+        "Murid menganalisis arti dan dasar hukum sistem pertahanan dan keamanan negara melalui kajian peraturan perundang-undangan dan diskusi kelompok.",
+        "Murid menjelaskan sistem pertahanan dan keamanan negara yang bersifat semesta melalui penyusunan bagan komponen pertahanan dan presentasi.",
+        "Murid mengevaluasi peran warga negara dalam pembangunan nasional di bidang pertahanan dan keamanan melalui studi kasus bela negara dan perumusan aksi nyata."
+      ],
+      "Solusi terkait ATHG yang Dihadapi Indonesia": [
+        "Murid menganalisis peran serta warga negara dalam menjaga keutuhan ideologi Pancasila dan NKRI melalui kajian contoh aksi bela negara di masyarakat.",
+        "Murid merumuskan solusi terkait ATHG yang dihadapi Indonesia melalui perancangan kampanye digital menjaga keutuhan NKRI dan presentasi kelompok.",
+        "Murid mengevaluasi efektivitas solusi menjaga keutuhan NKRI di era digital melalui analisis kasus hoaks dan radikalisme serta penyusunan rekomendasi."
+      ]
+    },
+    "suggested_asesmen_formatif": [
+      "LKPD",
+      "Rubrik Observasi Kinerja Kelompok"
+    ],
+    "suggested_asesmen_sumatif": [
+      "Pilihan Ganda Kontekstual (HOTS)",
+      "Esai Studi Kasus (SOLO Taxonomy)"
+    ],
+    "suggested_profil": [
+      "Kewargaan",
+      "Penalaran Kritis",
+      "Kolaborasi",
+      "Komunikasi"
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+name: local_rpm_generator_ipa_fase_e_sma
+title: Local RPM Generator IPA SMA Fase E
+description: Panduan pembuatan Rencana Pembelajaran Mendalam (RPM) IPA SMA Fase E (Kelas X) lewat chat, mengikuti pola skill RPM yang sudah ada — 12 materi CP Fase E, 37 sub-materi esensial, 111 TP (3 TP per sub-materi).
+category: Work and knowledge
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false

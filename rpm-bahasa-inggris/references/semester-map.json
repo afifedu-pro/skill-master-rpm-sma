@@ -1,0 +1,63 @@
+{
+  "ENG-01": {
+    "Mendeskripsikan Atlet": "Ganjil",
+    "Mendeskripsikan Tempat": "Ganjil"
+  },
+  "ENG-02": {
+    "Menceritakan Pengalaman Menonton Acara Olahraga": "Ganjil"
+  },
+  "ENG-03": {
+    "Prosedur Makan Sehat": "Ganjil",
+    "Prosedur Mengelola Keuangan Pribadi": "Genap",
+    "Prosedur Menjaga Kesehatan": "Ganjil"
+  },
+  "ENG-04": {
+    "Fractured Stories": "Genap",
+    "Narasi tentang Energi Terbarukan": "Ganjil",
+    "Narasi tentang Tokoh Lingkungan": "Genap"
+  },
+  "ENG-05": {
+    "Eksposisi Analitis tentang Grafiti": "Genap",
+    "Eksposisi Analitis tentang Hidup Sehat": "Ganjil",
+    "Eksposisi Hortatori tentang Netiket": "Genap"
+  },
+  "ENG-06": {
+    "Teks Argumentatif tentang Uang Elektronik": "Ganjil",
+    "Teks Diskusi tentang Jejak Karbon": "Genap"
+  },
+  "ENG-07": {
+    "Teks News Item": "Genap",
+    "Teks Report": "Genap"
+  },
+  "ENG-08": {
+    "Advertisement": "Ganjil",
+    "Announcement": "Ganjil",
+    "Invitation": "Ganjil",
+    "Personal Letter": "Ganjil",
+    "Poster Kampanye Kesehatan": "Ganjil"
+  },
+  "ENG-09": {
+    "Agreement & Disagreement": "Ganjil",
+    "Asking & Giving Opinion": "Genap",
+    "Asking Questions to Clarify Information": "Ganjil",
+    "Comparing & Contrasting": "Genap",
+    "Congratulating & Complimenting": "Ganjil",
+    "Giving & Defending Opinion": "Ganjil",
+    "Justifying Personal Preferences": "Ganjil",
+    "Opening & Closing Conversation": "Ganjil",
+    "Starting, Continuing & Ending a Transactional Conversation": "Genap",
+    "Thanking & Responding": "Ganjil"
+  },
+  "_catatan": "Pemetaan semester Kelas X mengikuti pembagian eksplisit Buku Siswa X (Semester 1 = Bab 1–4, Semester 2 = Bab 5–6, tercantum di buku hlm. xii–xiv); sub-materi X tanpa bab khusus ditempatkan mengikuti urutan Pemetaan Materi Esensial Panduan (teks fungsional dan ungkapan dasar di Ganjil, Report dan Asking & Giving Opinion di Genap) dan tercantum di _tidak_pasti. Pemetaan Kelas XI mengikuti urutan unit (Unit 1–3 Ganjil / Unit 4–5 Genap); Kelas XII mengikuti urutan unit (Unit 1–2 Ganjil / Unit 3–4 Genap) — kedua buku XI/XII tidak menyatakan pembagian semester secara eksplisit, jadi seluruh pemetaan XI/XII tercantum di _tidak_pasti untuk dikoreksi guru bila ATP sekolahnya berbeda.",
+  "_tidak_pasti": [
+    "ENG-08 | Announcement; Personal Letter; Advertisement; Invitation | keempat teks fungsional pendek ini tidak punya bab khusus di Buku Siswa X (0 kemunculan kata announcement/invitation/advertisement/letter di ketiga buku) — TP dari CP/Panduan; penempatan semester Ganjil mengikuti urutan Pemetaan Materi Esensial Panduan Fase E, konfirmasi ke ATP sekolah",
+    "ENG-09 | Opening & Closing Conversation; Congratulating & Complimenting; Thanking & Responding; Justifying Personal Preferences | keempat ungkapan ini tidak punya bab khusus di Buku Siswa X — TP dari CP/Panduan (bagian Fase E Panduan); penempatan semester Ganjil mengikuti urutan Pemetaan, konfirmasi ke ATP sekolah",
+    "ENG-07 | Teks Report | tidak ada bab khusus di ketiga Buku Siswa (0 kemunculan frasa 'report text') — TP dari CP/Panduan (bagian Fase E Panduan); penempatan semester Genap (teks report lebih kompleks, diajarkan setelah teks deskriptif dan prosedur) adalah asumsi, konfirmasi ke ATP sekolah",
+    "ENG-07 | Teks News Item | tidak ada bab khusus di ketiga Buku Siswa (0 kemunculan frasa 'news item'/'news story') — TP dari CP/Panduan (bagian Fase F Panduan); kelas XII dan semester Genap mengikuti contoh ATP Fase F Panduan (XII = teks nonfiksi/isu terkini), konfirmasi ke ATP sekolah",
+    "ENG-01 s.d. ENG-09 | seluruh sub-materi Kelas XI | pembagian semester XI (Unit 1–3 Ganjil / Unit 4–5 Genap) — Buku Siswa XI tidak menyatakan pembagian semester secara eksplisit; pemetaan mengikuti urutan unit; konfirmasi ke ATP sekolah",
+    "ENG-01 s.d. ENG-09 | seluruh sub-materi Kelas XII | pembagian semester XII (Unit 1–2 Ganjil / Unit 3–4 Genap) — Buku Siswa XII tidak menyatakan pembagian semester secara eksplisit; pemetaan mengikuti urutan unit; konfirmasi ke ATP sekolah",
+    "ENG-04 | Fractured Stories | Buku X Bab 6: tujuan pembelajaran (Instructional Objectives) butir 3 di buku tertulis 'write an expository text about fractured stories' padahal genre bab ini adalah narrative text (Do You Know? hlm. 130) — kemungkinan salah tulis di buku; TP memakai narrative text sesuai genre bab",
+    "ENG-09 | Asking & Giving Opinion | dipetakan ke Buku X Bab 5 — Graffiti karena Scope and Sequence buku X mencantumkan 'Expressions for giving opinions' pada Bab 5; ungkapan ini tidak punya bagian khusus yang berdiri sendiri di bab itu (menyatu dengan teks ekspositori tentang grafiti)",
+    "ENG-08 | Poster Kampanye Kesehatan | dipetakan ke Buku X Bab 3 — Sports and Health karena proyek bab itu adalah 'Poster of health campaign'; poster tidak punya bab khusus yang berdiri sendiri (menyatu dengan teks prosedur Bab 3)"
+  ]
+}

@@ -1,0 +1,431 @@
+{
+  "GEO-01": {
+    "buku": {
+      "Energi Terbarukan dan Pariwisata Berkelanjutan": {
+        "XI": [
+          "Buku XI Bab 1 — Posisi Strategis Indonesia, Potensi Sumber Daya Alam, dan Pengaruhnya Terhadap Kehidupan (§B: energi terbarukan dan pariwisata berkelanjutan)"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Komoditas Unggulan dan Geopolitik Perbatasan": {
+        "XI": [
+          "Buku XI Bab 1 — Posisi Strategis Indonesia, Potensi Sumber Daya Alam, dan Pengaruhnya Terhadap Kehidupan (§B: komoditas ekspor disebut sepintas; geopolitik perbatasan tidak ada bagian khusus — dari CP/Panduan)"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Letak Astronomis, Geografis, dan Geologis Indonesia": {
+        "XI": [
+          "Buku XI Bab 1 — Posisi Strategis Indonesia, Potensi Sumber Daya Alam, dan Pengaruhnya Terhadap Kehidupan (§A Letak Indonesia Secara Astronomis, Geografis, dan Geologis)"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Persebaran dan Potensi Sumber Daya Alam Indonesia": {
+        "XI": [
+          "Buku XI Bab 1 — Posisi Strategis Indonesia, Potensi Sumber Daya Alam, dan Pengaruhnya Terhadap Kehidupan (§B Potensi Sumber Daya Alam Indonesia dan Pengaruhnya terhadap Kehidupan)"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Poros Maritim Dunia dan Jalur Perdagangan Dunia": {
+        "XI": [
+          "Buku XI Bab 1 — Posisi Strategis Indonesia, Potensi Sumber Daya Alam, dan Pengaruhnya Terhadap Kehidupan (§A; Poros Maritim disebut di §A dan glosarium; jalur perdagangan dibahas singkat — pendalaman dari CP/Panduan)"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Potensi Sumber Daya Perikanan Indonesia": {
+        "XI": [
+          "Buku XI Bab 1 — Posisi Strategis Indonesia, Potensi Sumber Daya Alam, dan Pengaruhnya Terhadap Kehidupan (§B: potensi perikanan)"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "cp_target": "Menganalisis keuntungan dari posisi strategis wilayah Indonesia dari sisi astronomis, geografis, geologis dan pemanfaatan sumber daya alam yang ada",
+    "nama": "Keuntungan Posisi Strategis Wilayah Indonesia dalam Aspek Keruangan dan SDA",
+    "sub_materi": {
+      "Energi Terbarukan dan Pariwisata Berkelanjutan": [
+        "Murid mengidentifikasi potensi energi terbarukan Indonesia (panas bumi, air, surya, angin) melalui pemetaan persebaran sumber energi berbasis data geospasial.",
+        "Murid menganalisis peluang dan tantangan pengembangan energi terbarukan di Indonesia melalui studi kasus pembangkit listrik tenaga panas bumi dan surya.",
+        "Murid menganalisis konsep pariwisata berkelanjutan berdasarkan potensi geografis wilayah melalui kajian contoh destinasi wisata di Indonesia.",
+        "Murid merancang konsep pariwisata berkelanjutan untuk destinasi di lingkungan sekitar melalui pembuatan proposal dan presentasi kelompok."
+      ],
+      "Komoditas Unggulan dan Geopolitik Perbatasan": [
+        "Murid mengidentifikasi komoditas unggulan Indonesia dalam perdagangan global melalui analisis data ekspor dan peta persebaran komoditas.",
+        "Murid menganalisis peran komoditas unggulan dalam memperkuat posisi tawar Indonesia di pasar dunia melalui studi kasus komoditas perkebunan dan tambang.",
+        "Murid menganalisis permasalahan geopolitik di wilayah perbatasan Indonesia melalui pembuatan peta perbatasan darat dan laut dengan negara tetangga.",
+        "Murid merumuskan solusi atas permasalahan masyarakat di wilayah perbatasan melalui diskusi kelompok dan penyusunan rekomendasi kebijakan sederhana."
+      ],
+      "Letak Astronomis, Geografis, dan Geologis Indonesia": [
+        "Murid mendeskripsikan letak astronomis, geografis, dan geologis Indonesia melalui analisis peta dan data koordinat wilayah.",
+        "Murid menganalisis pengaruh letak astronomis Indonesia terhadap iklim dan pembagian waktu melalui kajian peta zona waktu dan pola curah hujan.",
+        "Murid menganalisis pengaruh letak geografis Indonesia terhadap jalur perdagangan dan interaksi antarwilayah melalui penelusuran peta pelayaran dunia.",
+        "Murid mengevaluasi pengaruh letak geologis Indonesia di pertemuan tiga lempeng tektonik terhadap potensi bencana dan kekayaan sumber daya alam melalui studi kasus wilayah rawan bencana."
+      ],
+      "Persebaran dan Potensi Sumber Daya Alam Indonesia": [
+        "Murid mengidentifikasi jenis dan persebaran sumber daya alam Indonesia melalui pembuatan peta tematik berbasis data geospasial.",
+        "Murid menganalisis hubungan antara kondisi geologis dan iklim dengan persebaran sumber daya alam melalui kajian peta geologi dan iklim wilayah Indonesia.",
+        "Murid mengevaluasi pemanfaatan sumber daya alam yang dapat diperbarui dan tidak dapat diperbarui melalui studi kasus pengelolaan tambang dan hutan.",
+        "Murid merumuskan strategi pemanfaatan sumber daya alam secara berkelanjutan melalui perancangan proyek pemetaan potensi wilayah setempat."
+      ],
+      "Poros Maritim Dunia dan Jalur Perdagangan Dunia": [
+        "Murid menjelaskan konsep Poros Maritim Dunia sebagai strategi pemanfaatan posisi geografis Indonesia melalui kajian dokumen kebijakan dan peta maritim.",
+        "Murid menganalisis keuntungan dan kerugian posisi Indonesia pada jalur perdagangan dunia melalui pemetaan alur pelayaran internasional yang melintasi perairan Indonesia.",
+        "Murid mengevaluasi peran Selat Malaka dan ALKI dalam perdagangan global melalui analisis data lalu lintas kapal dan komoditas.",
+        "Murid merancang jalur pelayaran alternatif yang memanfaatkan posisi strategis Indonesia melalui pembuatan peta dan presentasi argumentasi kelompok."
+      ],
+      "Potensi Sumber Daya Perikanan Indonesia": [
+        "Murid mendeskripsikan potensi sumber daya perikanan Indonesia berdasarkan sebaran wilayah perairan melalui analisis peta dan data produksi perikanan.",
+        "Murid menganalisis faktor yang memengaruhi melimpahnya potensi perikanan Indonesia melalui kajian arus laut, upwelling, dan kondisi perairan.",
+        "Murid mengevaluasi permasalahan pengelolaan perikanan seperti penangkapan berlebih dan pencurian ikan melalui studi kasus wilayah perairan Indonesia.",
+        "Murid merancang upaya pengelolaan perikanan berkelanjutan melalui pembuatan rencana aksi berbasis data wilayah setempat."
+      ]
+    }
+  },
+  "GEO-02": {
+    "buku": {
+      "Faktor-Faktor yang Mempengaruhi Sebaran Flora dan Fauna": {
+        "XI": [
+          "Buku XI Bab 2 — Keragaman Hayati Indonesia dan Dunia (§D Faktor-Faktor yang Mempengaruhi Sebaran Flora dan Fauna)"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Keragaman Flora dan Fauna Indonesia": {
+        "XI": [
+          "Buku XI Bab 2 — Keragaman Hayati Indonesia dan Dunia (§A Keragaman Flora dan Fauna Indonesia)"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Manfaat Flora dan Fauna dan Konsep Rantai Makanan": {
+        "XI": [
+          "Buku XI Bab 2 — Keragaman Hayati Indonesia dan Dunia (§E Manfaat Flora dan Fauna untuk Kesejahteraan; konsep rantai makanan hanya disebut sepintas — dari CP/Panduan)"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Pelestarian Flora dan Fauna dan Kawasan Lindung": {
+        "XI": [
+          "Buku XI Bab 2 — Keragaman Hayati Indonesia dan Dunia (§F Pelestarian Flora dan Fauna untuk Kesejahteraan Manusia; §G Metode Pelestarian Flora dan Fauna; kawasan lindung hanya disebut sepintas — dari CP/Panduan)"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Sebaran Flora dan Fauna Dunia dan Indonesia": {
+        "XI": [
+          "Buku XI Bab 2 — Keragaman Hayati Indonesia dan Dunia (§B Sebaran Flora Fauna Dunia dan Indonesia; §C Sebaran Flora dan Fauna di Indonesia)"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "cp_target": "Memahami pola keanekaragaman hayati Indonesia dan dunia",
+    "nama": "Pola Keanekaragaman Hayati di Indonesia dan Dunia",
+    "sub_materi": {
+      "Faktor-Faktor yang Mempengaruhi Sebaran Flora dan Fauna": [
+        "Murid mengidentifikasi faktor iklim, topografi, dan jenis tanah yang memengaruhi sebaran flora dan fauna melalui analisis data curah hujan dan peta vegetasi.",
+        "Murid menganalisis korelasi antara intensitas curah hujan dan pola sebaran vegetasi di Indonesia melalui pembuatan peta overlay curah hujan dan vegetasi.",
+        "Murid menganalisis pengaruh aktivitas manusia terhadap perubahan sebaran flora dan fauna melalui studi kasus alih fungsi lahan di wilayah setempat.",
+        "Murid merumuskan upaya menjaga keseimbangan sebaran flora dan fauna melalui perancangan aksi konservasi berbasis data lingkungan setempat."
+      ],
+      "Keragaman Flora dan Fauna Indonesia": [
+        "Murid mendeskripsikan keragaman flora dan fauna Indonesia berdasarkan pembagian wilayah barat, tengah, dan timur melalui analisis peta persebaran dan data spesies.",
+        "Murid mengidentifikasi flora dan fauna endemik Indonesia melalui kajian contoh spesies khas tiap wilayah dan status perlindungannya.",
+        "Murid menganalisis faktor penyebab tingginya keragaman hayati Indonesia melalui kajian letak geografis, iklim, dan sejarah geologi kepulauan.",
+        "Murid mengomunikasikan kekayaan keragaman hayati Indonesia melalui pembuatan infografis persebaran flora dan fauna endemik."
+      ],
+      "Manfaat Flora dan Fauna dan Konsep Rantai Makanan": [
+        "Murid menjelaskan manfaat flora dan fauna bagi kesejahteraan manusia melalui kajian contoh pemanfaatan sebagai sumber pangan, obat, dan bahan industri.",
+        "Murid menganalisis peran rantai makanan dalam menjaga keseimbangan ekosistem melalui pembuatan bagan rantai makanan dari kasus lingkungan sekitar.",
+        "Murid mengevaluasi dampak terganggunya rantai makanan terhadap keberlangsungan ekosistem melalui studi kasus kepunahan spesies kunci."
+      ],
+      "Pelestarian Flora dan Fauna dan Kawasan Lindung": [
+        "Murid menjelaskan upaya pelestarian flora dan fauna secara in situ dan ex situ melalui kajian contoh taman nasional, suaka margasatwa, dan kebun binatang.",
+        "Murid menganalisis ancaman terhadap spesies langka dan endemik Indonesia melalui studi kasus perdagangan satwa dan perusakan habitat.",
+        "Murid mengevaluasi penetapan kawasan lindung sebagai upaya mempertahankan ekosistem alami melalui analisis peta kawasan konservasi Indonesia.",
+        "Murid merancang kampanye perlindungan spesies langka melalui pembuatan poster digital dan presentasi ajakan pelestarian."
+      ],
+      "Sebaran Flora dan Fauna Dunia dan Indonesia": [
+        "Murid menjelaskan pola sebaran flora dan fauna dunia berdasarkan pembagian zona biogeografi melalui analisis peta sebaran global.",
+        "Murid membandingkan pola sebaran flora dan fauna Indonesia dengan dunia melalui pembuatan peta overlay dan tabel perbandingan.",
+        "Murid menganalisis garis Wallace dan garis Weber sebagai batas persebaran fauna di Indonesia melalui kajian peta dan contoh spesies.",
+        "Murid mengevaluasi pengaruh perbedaan sebaran flora dan fauna terhadap kehidupan masyarakat melalui studi kasus pemanfaatan hayati di tiap wilayah."
+      ]
+    }
+  },
+  "GEO-03": {
+    "buku": {
+      "Bonus Demografi dan Transisi Demografi": {
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Lingkungan sebagai Habitat Hidup Berkelanjutan": {
+        "XI": [
+          "Buku XI Bab 3 — Lingkungan dan Kependudukan (§A Lingkungan sebagai Habitat Hidup Berkelanjutan)"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Sebaran dan Dinamika Penduduk Indonesia": {
+        "XI": [
+          "Buku XI Bab 3 — Lingkungan dan Kependudukan (§B Penduduk sebagai Sumberdaya Manusia: dinamika dan pertumbuhan penduduk)"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Struktur Penduduk dan Piramida Penduduk": {
+        "XI": [
+          "Buku XI Bab 3 — Lingkungan dan Kependudukan (§B: komposisi dan piramida penduduk)"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Tata Kota, Permukiman Kumuh, dan Peningkatan Kualitas Penduduk": {
+        "XI": [
+          "Buku XI Bab 3 — Lingkungan dan Kependudukan (§B: kualitas penduduk; permukiman kumuh dan tata kota tidak ada bagian khusus — dari CP/Panduan)"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "cp_target": "Memahami karakteristik geografi penduduk di wilayah Indonesia",
+    "nama": "Dinamika Kependudukan",
+    "sub_materi": {
+      "Bonus Demografi dan Transisi Demografi": [
+        "Murid menjelaskan konsep bonus demografi dan transisi demografi melalui analisis grafik perubahan struktur umur penduduk Indonesia.",
+        "Murid menganalisis dampak bonus demografi terhadap pembangunan nasional melalui kajian peluang dan tantangan angkatan kerja produktif.",
+        "Murid merancang simulasi terjadinya bonus demografi melalui pembuatan grafik proyeksi penduduk dan presentasi rekomendasi kebijakan."
+      ],
+      "Lingkungan sebagai Habitat Hidup Berkelanjutan": [
+        "Murid menjelaskan pengertian lingkungan hidup, ekosistem, dan etika lingkungan melalui kajian contoh interaksi makhluk hidup dengan lingkungannya.",
+        "Murid mengklasifikasikan jenis-jenis lingkungan hidup (biotik dan abiotik) melalui observasi lingkungan sekitar satuan pendidikan.",
+        "Murid menganalisis peran daya dukung lingkungan dalam keberlanjutan kehidupan melalui studi kasus kerusakan lingkungan akibat aktivitas manusia.",
+        "Murid merumuskan perilaku ramah lingkungan berdasarkan etika lingkungan melalui penyusunan komitmen aksi nyata di lingkungan sekolah."
+      ],
+      "Sebaran dan Dinamika Penduduk Indonesia": [
+        "Murid mendeskripsikan dinamika penduduk Indonesia berdasarkan data jumlah, pertumbuhan, dan persebaran melalui analisis tabel dan grafik kependudukan.",
+        "Murid menganalisis faktor kelahiran, kematian, dan migrasi yang memengaruhi pertumbuhan penduduk melalui pengolahan data demografi.",
+        "Murid menghitung pertumbuhan penduduk alami, nonalami, dan total melalui penerapan rumus demografi pada data wilayah setempat.",
+        "Murid mengevaluasi dampak pertumbuhan penduduk yang cepat terhadap penyediaan pangan, pendidikan, dan lapangan kerja melalui studi kasus wilayah padat penduduk."
+      ],
+      "Struktur Penduduk dan Piramida Penduduk": [
+        "Murid menjelaskan struktur penduduk berdasarkan umur, jenis kelamin, dan mata pencaharian melalui analisis data komposisi penduduk Indonesia.",
+        "Murid membuat piramida penduduk berdasarkan data kependudukan melalui pengolahan data kelompok umur dan jenis kelamin.",
+        "Murid menganalisis implikasi bentuk piramida penduduk (muda, tua, stasioner) terhadap perencanaan pembangunan melalui kajian contoh negara dan wilayah.",
+        "Murid mengevaluasi angka ketergantungan dan rasio jenis kelamin sebagai dasar perencanaan pendidikan, kesehatan, dan ekonomi melalui analisis data wilayah setempat."
+      ],
+      "Tata Kota, Permukiman Kumuh, dan Peningkatan Kualitas Penduduk": [
+        "Murid menganalisis pola persebaran permukiman dan permasalahan permukiman kumuh di perkotaan melalui pembuatan peta persebaran permukiman berbasis peta rupabumi.",
+        "Murid mengevaluasi penyebab munculnya permukiman padat dan kumuh melalui studi kasus kota besar di Indonesia.",
+        "Murid membandingkan kualitas penduduk Indonesia dengan negara Asia lain berdasarkan tingkat pendidikan, pendapatan, dan angka harapan hidup melalui analisis tabel dan grafik.",
+        "Murid merumuskan cara meningkatkan kualitas penduduk di wilayah setempat melalui penyusunan rencana aksi berbasis data kependudukan."
+      ]
+    }
+  },
+  "GEO-04": {
+    "buku": {
+      "Adaptasi Perubahan Iklim, Green City, dan Kampanye Lingkungan": {
+        "XI": [
+          "Buku XI Bab 4 — Perubahan Iklim dan Kebencanaan (§D: adaptasi bencana; konsep green city dan kampanye tidak ada bagian khusus — dari CP/Panduan)"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Dampak Perubahan Iklim terhadap Wilayah Indonesia": {
+        "XI": [
+          "Buku XI Bab 4 — Perubahan Iklim dan Kebencanaan (§C Pengaruh Perubahan Iklim Global terhadap Wilayah Indonesia)"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Jenis Bencana dan Peta Rawan Bencana": {
+        "XI": [
+          "Buku XI Bab 4 — Perubahan Iklim dan Kebencanaan (§D Kebencanaan, Mitigasi, dan Adaptasi Bencana: jenis-jenis bencana)"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Mitigasi Bencana, Sistem Peringatan Dini, dan Simulasi Evakuasi": {
+        "XI": [
+          "Buku XI Bab 4 — Perubahan Iklim dan Kebencanaan (§D: mitigasi bencana, sistem peringatan dini, evakuasi)"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Permasalahan Lingkungan Hidup dan Pemantauan Polusi": {
+        "XI": [
+          "Buku XI Bab 4 — Perubahan Iklim dan Kebencanaan (dampak terhadap lingkungan di §C; pemantauan polusi dan pengukuran kualitas lingkungan tidak ada bagian khusus — dari CP/Panduan)"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Perubahan Iklim dan Pemanasan Global": {
+        "XI": [
+          "Buku XI Bab 4 — Perubahan Iklim dan Kebencanaan (§A Perubahan Iklim; §B Pemanasan Global sebagai Penyebab Perubahan Iklim)"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "cp_target": "Memahami perubahan iklim, kebencanaan, dan lingkungan hidup sebagai bagian yang tak terpisahkan dari kondisi alam Indonesia",
+    "nama": "Perubahan Iklim, Kebencanaan, dan Lingkungan Hidup",
+    "sub_materi": {
+      "Adaptasi Perubahan Iklim, Green City, dan Kampanye Lingkungan": [
+        "Murid menjelaskan strategi mitigasi dan adaptasi terhadap perubahan iklim pada sektor pertanian, perikanan, dan permukiman melalui kajian contoh kebijakan.",
+        "Murid merancang desain permukiman berkelanjutan (green city) melalui pembuatan rencana ruang terbuka hijau, transportasi ramah lingkungan, dan manajemen sampah.",
+        "Murid membuat materi kampanye kesadaran lingkungan melalui pembuatan poster, infografis, atau video edukatif tentang perubahan iklim dan mitigasi bencana.",
+        "Murid mengevaluasi efektivitas kampanye lingkungan dalam mengubah perilaku masyarakat melalui presentasi dan umpan balik kelompok."
+      ],
+      "Dampak Perubahan Iklim terhadap Wilayah Indonesia": [
+        "Murid menganalisis dampak perubahan iklim terhadap sektor pertanian di Indonesia melalui studi kasus perubahan pola tanam dan gagal panen.",
+        "Murid menganalisis dampak perubahan iklim terhadap kehidupan nelayan dan wilayah pesisir melalui kajian kenaikan permukaan air laut dan banjir rob.",
+        "Murid mengevaluasi dampak perubahan iklim terhadap ketersediaan air dan kesehatan masyarakat melalui analisis data wilayah rawan kekeringan.",
+        "Murid merumuskan strategi adaptasi petani dan nelayan menghadapi perubahan pola curah hujan melalui diskusi kelompok dan penyusunan rekomendasi."
+      ],
+      "Jenis Bencana dan Peta Rawan Bencana": [
+        "Murid mengidentifikasi jenis-jenis bencana alam di Indonesia dan proses terjadinya melalui analisis peta sebaran bencana dan data kejadian.",
+        "Murid menginterpretasi peta wilayah rawan bencana melalui penggunaan Sistem Informasi Geografis (SIG) dan Google Earth.",
+        "Murid membuat peta rawan bencana (banjir, tanah longsor, atau gempa) untuk wilayah setempat melalui pemetaan berbasis aplikasi geospasial.",
+        "Murid mengevaluasi tingkat kerentanan wilayah terhadap bencana melalui analisis faktor fisik dan sosial wilayah setempat."
+      ],
+      "Mitigasi Bencana, Sistem Peringatan Dini, dan Simulasi Evakuasi": [
+        "Murid menjelaskan konsep mitigasi struktural dan nonstruktural dalam pengurangan risiko bencana melalui kajian contoh mitigasi tsunami dan banjir.",
+        "Murid membuat model sederhana sistem peringatan dini untuk mitigasi banjir, tanah longsor, atau gempa melalui perancangan alat atau media sederhana.",
+        "Murid melakukan simulasi evakuasi bencana gempa bumi dan banjir melalui pelaksanaan prosedur keselamatan sesuai ketentuan BPBD setempat.",
+        "Murid mengevaluasi kesiapsiagaan satuan pendidikan menghadapi bencana melalui penyusunan rencana evakuasi dan jalur penyelamatan."
+      ],
+      "Permasalahan Lingkungan Hidup dan Pemantauan Polusi": [
+        "Murid mengidentifikasi permasalahan lingkungan hidup di Indonesia melalui analisis data deforestasi, degradasi lahan, dan pencemaran.",
+        "Murid mengukur kualitas air dan udara di lingkungan satuan pendidikan melalui penggunaan alat sederhana dan pencatatan data hasil pengukuran.",
+        "Murid merancang langkah sederhana untuk mengatasi permasalahan lingkungan hidup di Indonesia melalui penyusunan rencana aksi berbasis data hasil pengukuran."
+      ],
+      "Perubahan Iklim dan Pemanasan Global": [
+        "Murid menjelaskan perbedaan cuaca dan iklim serta konsep perubahan iklim melalui analisis data suhu dan curah hujan jangka panjang.",
+        "Murid menganalisis pemanasan global sebagai penyebab perubahan iklim melalui kajian data peningkatan suhu bumi dan konsentrasi gas rumah kaca.",
+        "Murid membuat grafik tren peningkatan temperatur udara dari data dunia selama 30 tahun terakhir melalui pengolahan data iklim dan presentasi temuannya.",
+        "Murid mengevaluasi bukti-bukti perubahan iklim di Indonesia dan dunia melalui analisis citra satelit dan laporan ilmiah."
+      ]
+    }
+  },
+  "GEO-05": {
+    "buku": {
+      "Kerja Sama Antarnegara dan Geopolitik Indonesia": {
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 3 — Dinamika Kerja Sama Antarnegara dan Pengaruhnya terhadap Ketahanan Wilayah Indonesia (§A Kerja Sama Antarnegara; §B Geopolitik Indonesia sebagai Potensi Menjalin Kerja Sama Internasional)"
+        ]
+      },
+      "Kerja Sama Indonesia di Kancah Internasional dan Ketahanan Wilayah": {
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 3 — Dinamika Kerja Sama Antarnegara dan Pengaruhnya terhadap Ketahanan Wilayah Indonesia (§C Kerja Sama Indonesia dalam Kancah Internasional; §D Pengaruh Kerja Sama Antarnegara terhadap Ketahanan Wilayah)"
+        ]
+      },
+      "Ketimpangan Pembangunan dan Kesejahteraan Penduduk": {
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 2 — Pembangunan Wilayah, Revolusi Industri, dan Pengaruhnya terhadap Ruang Muka Bumi dan Kesejahteraan (§C Kesejahteraan Penduduk sebagai Hasil Pembangunan; §D Pengaruh Pembangunan Wilayah dan Revolusi Industri terhadap Kesejahteraan; ketimpangan dibahas di §A dan §D)"
+        ]
+      },
+      "Konsep Wilayah dan Teori Pengembangan Wilayah": {
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 1 — Pengembangan Wilayah, Tata Ruang, dan Pengaruhnya terhadap Kebahagiaan (§A Pengembangan Wilayah: teori kutub pertumbuhan, teori lokasi, teori agropolitan)"
+        ]
+      },
+      "Pembangunan Wilayah dan Revolusi Industri 4.0": {
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 2 — Pembangunan Wilayah, Revolusi Industri, dan Pengaruhnya terhadap Ruang Muka Bumi dan Kesejahteraan (§A Pengertian, Paradigma, Pendekatan, dan Indikator Pembangunan; §B Revolusi Industri 4.0 dan Masyarakat 5.0)"
+        ]
+      },
+      "Pengembangan Desa dan Kota serta Tata Ruang": {
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 1 — Pengembangan Wilayah, Tata Ruang, dan Pengaruhnya terhadap Kebahagiaan (§B Pengembangan Desa dan Kota; §C Tata Ruang dan Dinamikanya dalam Pembangunan Wilayah)"
+        ]
+      }
+    },
+    "cp_target": "Memahami kewilayahan dan pembangunan serta kerja sama antarnegara",
+    "nama": "Kewilayahan dan Pembangunan serta Kerja Sama Antarnegara",
+    "sub_materi": {
+      "Kerja Sama Antarnegara dan Geopolitik Indonesia": [
+        "Murid menjelaskan bentuk-bentuk kerja sama antarnegara di bidang ekonomi, sosial, dan budaya melalui kajian contoh organisasi regional dan internasional.",
+        "Murid menganalisis geopolitik Indonesia sebagai potensi menjalin kerja sama internasional melalui kajian posisi strategis dan sumber daya Indonesia.",
+        "Murid mengevaluasi peran kerja sama antarnegara dalam memperkuat ketahanan wilayah Indonesia melalui analisis contoh kerja sama bilateral dan multilateral.",
+        "Murid merancang strategi kerja sama antarnegara yang menguntungkan Indonesia melalui simulasi negosiasi dan presentasi argumentasi kelompok."
+      ],
+      "Kerja Sama Indonesia di Kancah Internasional dan Ketahanan Wilayah": [
+        "Murid mendeskripsikan kerja sama Indonesia dalam kancah internasional (ASEAN, AFTA, BRI) melalui analisis contoh perjanjian dan proyek kerja sama.",
+        "Murid menganalisis dampak positif dan negatif investasi asing dan proyek Belt and Road Initiative (BRI) terhadap pembangunan infrastruktur Indonesia melalui studi kasus.",
+        "Murid mengevaluasi pengaruh perdagangan bebas ASEAN (AFTA) terhadap sektor industri dan tenaga kerja di Indonesia melalui pembuatan tabel dampak positif dan negatif.",
+        "Murid mengelaborasi hubungan antara pembangunan wilayah dan kerja sama antarnegara melalui perumusan rekomendasi kebijakan pembangunan berkelanjutan."
+      ],
+      "Ketimpangan Pembangunan dan Kesejahteraan Penduduk": [
+        "Murid mengidentifikasi ketimpangan pembangunan antarwilayah di Indonesia bagian barat, tengah, dan timur melalui analisis data indikator pembangunan.",
+        "Murid menganalisis ketimpangan pembangunan perkotaan dan pedesaan berdasarkan faktor pendidikan, kesehatan, transportasi, dan ekonomi melalui kajian data wilayah.",
+        "Murid mengevaluasi ketimpangan pembangunan sebagai dampak kebijakan ekonomi global, perdagangan bebas, dan investasi asing melalui studi kasus wilayah Indonesia.",
+        "Murid merancang solusi untuk mengurangi ketimpangan wilayah melalui penyusunan proposal pembangunan berbasis teori pusat-pinggiran dan pembangunan berkelanjutan."
+      ],
+      "Konsep Wilayah dan Teori Pengembangan Wilayah": [
+        "Murid menjelaskan konsep dasar wilayah dan perwilayahan melalui analisis contoh wilayah formal dan fungsional di Indonesia.",
+        "Murid menganalisis teori kutub pertumbuhan (Perroux) dalam pengembangan wilayah melalui studi kasus kota Makassar sebagai kutub pembangunan di Timur Indonesia.",
+        "Murid membandingkan teori lokasi (von Thunen, Weber, Christaller) dan teori agropolitan melalui kajian penerapan tiap teori pada pengembangan wilayah.",
+        "Murid mengevaluasi penerapan teori pengembangan wilayah dalam pembangunan nasional melalui analisis contoh kawasan pertumbuhan di Indonesia."
+      ],
+      "Pembangunan Wilayah dan Revolusi Industri 4.0": [
+        "Murid menjelaskan pengertian, paradigma, pendekatan, dan indikator pembangunan melalui kajian contoh pembangunan wilayah di Indonesia.",
+        "Murid menganalisis pengaruh Revolusi Industri 4.0 dan Masyarakat 5.0 terhadap ruang muka bumi melalui studi kasus transformasi digital wilayah.",
+        "Murid mengevaluasi dampak pembangunan wilayah dan revolusi industri terhadap kesejahteraan penduduk melalui analisis data indikator kesejahteraan.",
+        "Murid merumuskan strategi pembangunan wilayah yang berkelanjutan di era industri 4.0 melalui penyusunan rekomendasi berbasis teori daya dukung wilayah dan ekoregion."
+      ],
+      "Pengembangan Desa dan Kota serta Tata Ruang": [
+        "Murid menjelaskan konsep pengembangan desa dan kota berdasarkan fungsi dan hierarkinya melalui analisis struktur keruangan kota.",
+        "Murid menganalisis dinamika tata ruang dalam pembangunan wilayah melalui kajian contoh perubahan guna lahan di wilayah perkotaan.",
+        "Murid mengevaluasi pengaruh pengembangan wilayah dan tata ruang terhadap kebahagiaan penduduk melalui analisis data indeks kebahagiaan.",
+        "Murid mendesain model tata ruang wilayah yang optimal melalui perancangan tata ruang berbasis aspek ekonomi, sosial, dan lingkungan."
+      ]
+    }
+  }
+}

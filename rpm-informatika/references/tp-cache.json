@@ -1,0 +1,1161 @@
+{
+  "INF-01": {
+    "buku": {
+      "Model komputer Von Neumann dan dinamika Input-Proses-Output": {
+        "X": [
+          "Buku X Bab 3 — Teknologi dan Budaya Digital"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Simulasi alur Input-Proses-Output dan tugas sistem operasi": {
+        "X": [
+          "Buku X Bab 3 — Teknologi dan Budaya Digital"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Sistem operasi: fungsi dan peran": {
+        "X": [
+          "Buku X Bab 3 — Teknologi dan Budaya Digital"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "cp_target": "Murid mampu memahami model dan menyimulasikan dinamika Input-Process-Output dalam sebuah komputer Von Neumann, serta memahami peran sistem operasi.",
+    "nama": "Pemodelan dan Simulasi",
+    "sub_materi": {
+      "Model komputer Von Neumann dan dinamika Input-Proses-Output": [
+        "Murid mampu menjelaskan model komputer Von Neumann beserta komponen input, CPU, memori, dan output melalui pengamatan diagram arsitektur dan diskusi kelompok.",
+        "Murid mampu menjelaskan dinamika Input-Proses-Output dalam komputer Von Neumann melalui simulasi alur data dan diskusi kelompok.",
+        "Murid mampu menganalisis peran CPU, memori, dan unit output dalam menjalankan program melalui simulasi dan kerja kelompok.",
+        "Murid mampu menyimulasikan alur eksekusi program sederhana dalam sistem Input-Proses-Output melalui diagram blok dan praktik unplugged."
+      ],
+      "Simulasi alur Input-Proses-Output dan tugas sistem operasi": [
+        "Murid mampu mensimulasikan alur Input-Proses-Output sederhana melalui permainan peran unplugged dan kerja kelompok.",
+        "Murid mampu mensimulasikan tugas pengelolaan proses sistem operasi seperti multitasking melalui simulasi round robin dan diskusi kelompok.",
+        "Murid mampu mengevaluasi kinerja sistem operasi dalam mengelola sumber daya komputer melalui pengamatan dan analisis kasus."
+      ],
+      "Sistem operasi: fungsi dan peran": [
+        "Murid mampu menjelaskan pengertian dan jenis sistem operasi desktop, mobile, embedded, dan server melalui pengamatan perangkat dan diskusi kelompok.",
+        "Murid mampu menjelaskan fungsi sistem operasi dalam pengelolaan memori, proses, dan antarmuka pengguna melalui demonstrasi dan diskusi kelompok.",
+        "Murid mampu menjelaskan model lapisan bawang sistem komputer melalui penggambaran diagram lapisan dan kerja kelompok.",
+        "Murid mampu mendemonstrasikan pengelolaan proses dan memori oleh sistem operasi melalui pengamatan penggunaan CPU/RAM dan praktik terbimbing."
+      ]
+    },
+    "suggested_asesmen_formatif": [
+      "LKPD",
+      "Rubrik Observasi Kinerja Kelompok"
+    ],
+    "suggested_asesmen_sumatif": [
+      "Pilihan Ganda Kontekstual (HOTS)",
+      "Esai Studi Kasus (SOLO Taxonomy)"
+    ],
+    "suggested_profil": [
+      "Penalaran Kritis",
+      "Kemandirian",
+      "Kolaborasi"
+    ]
+  },
+  "INF-02": {
+    "buku": {
+      "Algoritma pencarian: sekuensial dan biner": {
+        "X": [
+          "Buku X Bab 2 — Algoritma dan Struktur Data"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Algoritma pengurutan: bubble sort dan insertion sort": {
+        "X": [
+          "Buku X Bab 2 — Algoritma dan Struktur Data"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Konsep struktur data: list, tumpukan, dan antrian": {
+        "X": [
+          "Buku X Bab 2 — Algoritma dan Struktur Data"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Merancang program sederhana dengan pseudocode": {
+        "X": [
+          "Buku X Bab 2 — Algoritma dan Struktur Data"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "cp_target": "Murid mampu memahami konsep struktur data dan algoritma standar; menerapkan proses komputasi yang dilakukan manusia secara mandiri atau berkelompok untuk mendapatkan data yang berkualitas; menerapkan algoritma dan struktur data standar untuk menghasilkan berbagai solusi dalam menyelesaikan persoalan; serta menuliskan solusi rancangan program sederhana dalam format pseudocode yang dekat dengan bahasa komputer.",
+    "nama": "Konsep dan Implementasi Struktur Data Dasar",
+    "sub_materi": {
+      "Algoritma pencarian: sekuensial dan biner": [
+        "Murid mampu menjelaskan algoritma pencarian sekuensial dan pencarian biner melalui demonstrasi dan diskusi kelompok.",
+        "Murid mampu membandingkan efisiensi pencarian sekuensial dan pencarian biner melalui analisis langkah dan kerja kelompok.",
+        "Murid mampu menerapkan algoritma pencarian sekuensial dan biner untuk menemukan data melalui latihan soal berjenjang dan praktik pemrograman."
+      ],
+      "Algoritma pengurutan: bubble sort dan insertion sort": [
+        "Murid mampu menjelaskan algoritma pengurutan bubble sort dan insertion sort melalui demonstrasi dan diskusi kelompok.",
+        "Murid mampu membandingkan langkah dan efisiensi bubble sort dan insertion sort melalui simulasi dan kerja kelompok.",
+        "Murid mampu menerapkan algoritma bubble sort dan insertion sort untuk mengurutkan data melalui latihan soal berjenjang dan praktik pemrograman.",
+        "Murid mampu menyelesaikan permasalahan kontekstual yang melibatkan pengurutan data melalui pemodelan masalah dan presentasi solusi."
+      ],
+      "Konsep struktur data: list, tumpukan, dan antrian": [
+        "Murid mampu menjelaskan pengertian struktur data list, tumpukan (stack), dan antrian (queue) melalui analisis contoh kehidupan sehari-hari dan diskusi kelompok.",
+        "Murid mampu membedakan penggunaan list, tumpukan, dan antrian pada berbagai persoalan melalui analisis kasus dan kerja kelompok.",
+        "Murid mampu menerapkan struktur data list, tumpukan, dan antrian untuk menyelesaikan persoalan melalui pemodelan masalah dan latihan terbimbing."
+      ],
+      "Merancang program sederhana dengan pseudocode": [
+        "Murid mampu menjelaskan pengertian pseudocode dan algoritma sebagai rancangan program melalui analisis contoh dan diskusi kelompok.",
+        "Murid mampu menuliskan rancangan program sederhana dalam format pseudocode yang dekat dengan bahasa komputer melalui latihan terbimbing dan kerja kelompok.",
+        "Murid mampu menguji rancangan program sederhana dan memperbaiki kesalahannya melalui uji coba dan diskusi kelompok.",
+        "Murid mampu mengimplementasikan rancangan pseudocode menjadi program dalam bahasa komputer melalui praktik pemrograman dan kerja kelompok."
+      ]
+    },
+    "suggested_asesmen_formatif": [
+      "LKPD",
+      "Jurnal Refleksi Mandiri"
+    ],
+    "suggested_asesmen_sumatif": [
+      "Pilihan Ganda Kontekstual (HOTS)",
+      "Esai Studi Kasus (SOLO Taxonomy)"
+    ],
+    "suggested_profil": [
+      "Penalaran Kritis",
+      "Kreativitas",
+      "Kemandirian"
+    ]
+  },
+  "INF-03": {
+    "buku": {
+      "Keamanan jaringan dasar dan konfigurasi privasi akun": {
+        "X": [
+          "Buku X Bab 4 — Keamanan dan Manajemen Informasi"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Literasi informasi: mesin pencari dan ekosistem periksa fakta": {
+        "X": [
+          "Buku X Bab 1 — Data, Informasi, dan Validasinya"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Membaca lateral untuk mengevaluasi informasi digital": {
+        "X": [
+          "Buku X Bab 1 — Data, Informasi, dan Validasinya"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Perangkat teknologi digital untuk pengolah dokumen, lembar kerja, dan presentasi": {
+        "X": [
+          "Buku X Bab 3 — Teknologi dan Budaya Digital"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Produksi dan diseminasi konten digital": {
+        "X": [
+          "Buku X Bab 3 — Teknologi dan Budaya Digital"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "cp_target": "Murid mampu memahami penggunaan mesin pencari dengan variabel yang lebih banyak; mengetahui ekosistem periksa fakta untuk memilah fakta dan bukan; menggunakan cara membaca lateral untuk mengevaluasi berbagai informasi digital; memahami pemanfaatan perangkat teknologi yang lebih beragam untuk pengolah dokumen, lembar kerja, dan presentasi; memahami konsep dan penerapan serta konfigurasi keamanan dasar untuk konektivitas jaringan data lokal dan internet baik kabel maupun nirkabel; memahami pemanfaatan media digital untuk produksi dan diseminasi konten, partisipasi dan kolaborasi; menerapkan pengelolaan kata sandi dengan manajer kata sandi, dan menerapkan autentikasi dua langkah secara sederhana, serta menerapkan konfigurasi privasi dan keamanan pada akun platform digital.",
+    "nama": "Komunikasi, Kolaborasi dan Keamanan Digital",
+    "sub_materi": {
+      "Keamanan jaringan dasar dan konfigurasi privasi akun": [
+        "Murid mampu menjelaskan konsep dan penerapan keamanan dasar konektivitas jaringan data lokal dan internet baik kabel maupun nirkabel melalui pengamatan dan diskusi kelompok.",
+        "Murid mampu menerapkan pengelolaan kata sandi dengan manajer kata sandi dan autentikasi dua langkah secara sederhana melalui praktik dan kerja kelompok.",
+        "Murid mampu menerapkan konfigurasi privasi dan keamanan pada akun platform digital melalui praktik terbimbing dan diskusi kelompok.",
+        "Murid mampu mengevaluasi keamanan perangkat dan akun digitalnya dari berbagai jenis ancaman melalui analisis kasus dan refleksi."
+      ],
+      "Literasi informasi: mesin pencari dan ekosistem periksa fakta": [
+        "Murid mampu menjelaskan cara kerja mesin pencari di internet melalui eksplorasi dan diskusi kelompok.",
+        "Murid mampu menggunakan mesin pencari dengan variabel yang lebih banyak untuk menemukan informasi melalui praktik pencarian dan kerja kelompok.",
+        "Murid mampu menjelaskan ekosistem periksa fakta untuk memilah fakta dan bukan melalui analisis contoh dan diskusi kelompok.",
+        "Murid mampu mengevaluasi kualitas informasi dan kredibilitas sumber informasi digital melalui analisis kasus dan kerja kelompok."
+      ],
+      "Membaca lateral untuk mengevaluasi informasi digital": [
+        "Murid mampu menjelaskan strategi membaca lateral untuk mengevaluasi informasi digital melalui analisis contoh dan diskusi kelompok.",
+        "Murid mampu menerapkan cara membaca lateral dengan mencari sumber asli dan mempelajari pemberi informasi melalui praktik penelusuran dan kerja kelompok.",
+        "Murid mampu mengevaluasi kebenaran suatu klaim digital dengan membandingkan berbagai sumber melalui proyek cek fakta dan presentasi."
+      ],
+      "Perangkat teknologi digital untuk pengolah dokumen, lembar kerja, dan presentasi": [
+        "Murid mampu menjelaskan fungsi perangkat teknologi pengolah dokumen, lembar kerja, dan presentasi melalui eksplorasi fitur dan diskusi kelompok.",
+        "Murid mampu menggunakan perangkat lunak perkantoran untuk mengolah dokumen dan lembar kerja melalui praktik terbimbing dan kerja kelompok.",
+        "Murid mampu membuat presentasi digital yang efektif dengan perangkat lunak presentasi melalui proyek dan kerja kelompok."
+      ],
+      "Produksi dan diseminasi konten digital": [
+        "Murid mampu menjelaskan pemanfaatan media digital untuk produksi dan diseminasi konten melalui analisis contoh dan diskusi kelompok.",
+        "Murid mampu memproduksi konten digital yang informatif dan bertanggung jawab melalui proyek dan kerja kelompok.",
+        "Murid mampu mendiseminasikan konten digital melalui berbagai platform dengan memperhatikan etika melalui praktik dan diskusi kelompok."
+      ]
+    },
+    "suggested_asesmen_formatif": [
+      "LKPD",
+      "Rubrik Observasi Kinerja Kelompok"
+    ],
+    "suggested_asesmen_sumatif": [
+      "Pilihan Ganda Kontekstual (HOTS)",
+      "Esai Studi Kasus (SOLO Taxonomy)"
+    ],
+    "suggested_profil": [
+      "Penalaran Kritis",
+      "Kewargaan",
+      "Komunikasi"
+    ]
+  },
+  "INF-04": {
+    "buku": {
+      "Koleksi data dari berbagai sumber": {
+        "X": [
+          "Buku X Bab 1 — Data, Informasi, dan Validasinya"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Pembersihan data dan penyajian data berkualitas": {
+        "X": [
+          "Buku X Bab 1 — Data, Informasi, dan Validasinya"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Validasi dan verifikasi data": {
+        "X": [
+          "Buku X Bab 1 — Data, Informasi, dan Validasinya"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "cp_target": "Murid mampu menerapkan proses komputasi yang dilakukan manusia secara mandiri atau berkelompok untuk mendapatkan data yang berkualitas.",
+    "nama": "Pengolahan Data",
+    "sub_materi": {
+      "Koleksi data dari berbagai sumber": [
+        "Murid mampu menjelaskan berbagai cara mengoleksi data secara manual dan otomatis melalui analisis contoh dan diskusi kelompok.",
+        "Murid mampu mengoleksi data dari berbagai sumber dengan kuesioner, wawancara, dan penelusuran data terbuka melalui praktik dan kerja kelompok.",
+        "Murid mampu menilai kesesuaian sumber data yang dikumpulkan dengan tujuan pengolahan melalui analisis kasus dan diskusi kelompok."
+      ],
+      "Pembersihan data dan penyajian data berkualitas": [
+        "Murid mampu menjelaskan prinsip data berkualitas dan dampak data yang tidak berkualitas melalui analisis contoh dan diskusi kelompok.",
+        "Murid mampu membersihkan data terstruktur dengan menyaring, mengurutkan, dan memperbaiki anomali melalui praktik lembar kerja dan kerja kelompok.",
+        "Murid mampu menyajikan data yang telah diolah dalam bentuk tabel, diagram, dan infografis melalui proyek dan presentasi."
+      ],
+      "Validasi dan verifikasi data": [
+        "Murid mampu menjelaskan perbedaan proses validasi dan verifikasi data melalui analisis contoh dan diskusi kelompok.",
+        "Murid mampu menerapkan proses validasi format dan logika isi data melalui latihan dan kerja kelompok.",
+        "Murid mampu memverifikasi kebenaran data dan sumbernya melalui penelusuran fakta dan diskusi kelompok."
+      ]
+    },
+    "suggested_asesmen_formatif": [
+      "LKPD",
+      "Jurnal Refleksi Mandiri"
+    ],
+    "suggested_asesmen_sumatif": [
+      "Pilihan Ganda Kontekstual (HOTS)",
+      "Esai Studi Kasus (SOLO Taxonomy)"
+    ],
+    "suggested_profil": [
+      "Penalaran Kritis",
+      "Kemandirian",
+      "Komunikasi"
+    ]
+  },
+  "INF-05": {
+    "buku": {
+      "Digitalisasi budaya Indonesia dan menyaring konten negatif": {
+        "X": [
+          "Buku X Bab 3 — Teknologi dan Budaya Digital"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Hak atas kekayaan intelektual": {
+        "X": [
+          "Buku X Bab 3 — Teknologi dan Budaya Digital"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Profesi bidang Informatika dan sertifikasi": {
+        "X": [
+          "Buku X Bab 3 — Teknologi dan Budaya Digital"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "cp_target": "Murid mampu menghargai hak atas kekayaan intelektual, mengenal profesi bidang Informatika, memahami penerapan digitalisasi budaya Indonesia, dan menyaring konten negatif di dunia digital.",
+    "nama": "Aspek Hukum dan Profesi",
+    "sub_materi": {
+      "Digitalisasi budaya Indonesia dan menyaring konten negatif": [
+        "Murid mampu menjelaskan penerapan digitalisasi budaya Indonesia melalui analisis contoh dan diskusi kelompok.",
+        "Murid mampu menyaring konten negatif di dunia digital melalui analisis kasus dan diskusi kelompok.",
+        "Murid mampu berkontribusi melestarikan budaya Indonesia melalui karya digital melalui proyek dan presentasi."
+      ],
+      "Hak atas kekayaan intelektual": [
+        "Murid mampu menjelaskan pengertian hak atas kekayaan intelektual dan hak cipta melalui analisis contoh dan diskusi kelompok.",
+        "Murid mampu menjelaskan perlindungan hukum atas karya digital berdasarkan Undang-Undang Hak Cipta melalui studi kasus dan diskusi kelompok.",
+        "Murid mampu menerapkan penghargaan terhadap hak atas kekayaan intelektual dalam berkarya digital melalui proyek dan refleksi."
+      ],
+      "Profesi bidang Informatika dan sertifikasi": [
+        "Murid mampu mengidentifikasi berbagai profesi bidang Informatika melalui penelusuran dan diskusi kelompok.",
+        "Murid mampu menjelaskan peran dan kompetensi berbagai profesi bidang Informatika serta sertifikasinya melalui analisis contoh dan kerja kelompok.",
+        "Murid mampu merencanakan pengembangan diri menuju profesi bidang Informatika melalui refleksi dan diskusi kelompok."
+      ]
+    },
+    "suggested_asesmen_formatif": [
+      "LKPD",
+      "Rubrik Observasi Kinerja Kelompok"
+    ],
+    "suggested_asesmen_sumatif": [
+      "Pilihan Ganda Kontekstual (HOTS)",
+      "Esai Studi Kasus (SOLO Taxonomy)"
+    ],
+    "suggested_profil": [
+      "Kewargaan",
+      "Komunikasi",
+      "Penalaran Kritis"
+    ]
+  },
+  "INF-06": {
+    "buku": {
+      "Alur proses pengembangan program dan produk teknologi digital": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab 3 — Strategi Algoritmik, Desain Struktur Data, dan Analisis Solusi"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Peluncuran dan penyempurnaan produk digital": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 6 — Praktik Lintas Bidang"
+        ]
+      },
+      "Pengembangan, pengujian, dan debugging program": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab 3 — Strategi Algoritmik, Desain Struktur Data, dan Analisis Solusi"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Perencanaan dan desain solusi": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab 3 — Strategi Algoritmik, Desain Struktur Data, dan Analisis Solusi"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "cp_target": "Murid mampu memahami alur proses pengembangan program atau produk teknologi digital.",
+    "nama": "Proses Rekayasa",
+    "sub_materi": {
+      "Alur proses pengembangan program dan produk teknologi digital": [
+        "Murid mampu menjelaskan alur proses pengembangan program atau produk teknologi digital melalui analisis contoh produk dan diskusi kelompok.",
+        "Murid mampu mengurutkan tahapan proses rekayasa dari perencanaan hingga penyempurnaan melalui pemetaan alur dan kerja kelompok.",
+        "Murid mampu menjelaskan siklus kehidupan produk teknologi digital melalui analisis kasus dan diskusi kelompok."
+      ],
+      "Peluncuran dan penyempurnaan produk digital": [
+        "Murid mampu menjelaskan tahapan peluncuran produk digital kepada pengguna melalui analisis contoh dan diskusi kelompok.",
+        "Murid mampu menyempurnakan produk digital berdasarkan umpan balik pengguna melalui proyek dan kerja kelompok.",
+        "Murid mampu mempresentasikan produk digital beserta alur pengembangannya melalui presentasi proyek dan refleksi."
+      ],
+      "Pengembangan, pengujian, dan debugging program": [
+        "Murid mampu mengimplementasikan rancangan solusi menjadi program melalui praktik pemrograman dan kerja kelompok.",
+        "Murid mampu menguji program dan menemukan kesalahan (debugging) secara sistematis melalui uji coba dan diskusi kelompok.",
+        "Murid mampu memperbaiki program berdasarkan hasil pengujian melalui praktik dan refleksi."
+      ],
+      "Perencanaan dan desain solusi": [
+        "Murid mampu menganalisis kebutuhan pengguna sebagai dasar perencanaan produk digital melalui wawancara dan kerja kelompok.",
+        "Murid mampu merancang solusi dalam bentuk spesifikasi kebutuhan dan desain program melalui proyek dan diskusi kelompok.",
+        "Murid mampu menyusun rencana pengembangan produk digital secara berkelompok melalui kerja proyek dan presentasi."
+      ]
+    },
+    "suggested_asesmen_formatif": [
+      "Rubrik Produk Kreatif (Poster/Video)",
+      "Rubrik Observasi Kinerja Kelompok"
+    ],
+    "suggested_asesmen_sumatif": [
+      "Pilihan Ganda Kontekstual (HOTS)",
+      "Esai Studi Kasus (SOLO Taxonomy)"
+    ],
+    "suggested_profil": [
+      "Kreativitas",
+      "Kolaborasi",
+      "Kemandirian"
+    ]
+  },
+  "INF-07": {
+    "buku": {
+      "Membandingkan dan memilih strategi algoritmik yang optimal": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab 3 — Strategi Algoritmik, Desain Struktur Data, dan Analisis Solusi"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Menerapkan strategi algoritmik pada masalah nyata": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab 4 — Pengembangan Kemampuan Berpikir Komputasional dan Implementasi Algoritma"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Strategi algoritmik: greedy": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab 3 — Strategi Algoritmik, Desain Struktur Data, dan Analisis Solusi"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Strategi algoritmik: pemrograman dinamis dan knapsack": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab 3 — Strategi Algoritmik, Desain Struktur Data, dan Analisis Solusi"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Strategi algoritmik: rekursi": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab 3 — Strategi Algoritmik, Desain Struktur Data, dan Analisis Solusi"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "cp_target": "Murid mampu menganalisis persoalan yang bisa menghasilkan lebih dari satu solusi dengan pemahamannya terhadap beberapa strategi algoritmik untuk menghasilkan beberapa alternatif solusi dari satu persoalan dengan memberikan justifikasi efisiensi, kelebihan, dan keterbatasan dari setiap alternatif solusi; serta mampu memilih dan menerapkan solusi terbaik, paling efisien, dan optimal.",
+    "nama": "Strategi Algoritmik",
+    "sub_materi": {
+      "Membandingkan dan memilih strategi algoritmik yang optimal": [
+        "Murid mampu menganalisis suatu persoalan untuk menghasilkan beberapa alternatif solusi dengan berbagai strategi algoritmik melalui studi kasus dan kerja kelompok.",
+        "Murid mampu memberikan justifikasi efisiensi, kelebihan, dan keterbatasan setiap alternatif solusi melalui analisis dan diskusi kelompok.",
+        "Murid mampu memilih dan menerapkan solusi terbaik, paling efisien, dan optimal melalui perbandingan dan presentasi."
+      ],
+      "Menerapkan strategi algoritmik pada masalah nyata": [
+        "Murid mampu menerapkan strategi algoritmik untuk menyelesaikan masalah simulasi dan pengelolaan melalui pemodelan dan kerja kelompok.",
+        "Murid mampu menerapkan strategi algoritmik pada masalah persilangan tanaman dan stoikiometri melalui analisis kasus dan kerja kelompok.",
+        "Murid mampu mengevaluasi solusi algoritmik yang diterapkan pada masalah nyata melalui presentasi dan refleksi."
+      ],
+      "Strategi algoritmik: greedy": [
+        "Murid mampu menjelaskan konsep strategi algoritmik greedy melalui analisis contoh dan diskusi kelompok.",
+        "Murid mampu merancang algoritma greedy untuk menyelesaikan persoalan melalui latihan dan kerja kelompok.",
+        "Murid mampu mengevaluasi kelebihan dan keterbatasan solusi greedy melalui analisis kasus dan diskusi kelompok."
+      ],
+      "Strategi algoritmik: pemrograman dinamis dan knapsack": [
+        "Murid mampu menjelaskan konsep pemrograman dinamis dan masalah knapsack melalui analisis contoh dan diskusi kelompok.",
+        "Murid mampu merancang algoritma pemrograman dinamis untuk persoalan optimasi melalui latihan dan kerja kelompok.",
+        "Murid mampu mengimplementasikan solusi knapsack dan pemrograman dinamis dalam pseudocode atau program melalui praktik pemrograman dan diskusi kelompok."
+      ],
+      "Strategi algoritmik: rekursi": [
+        "Murid mampu menjelaskan konsep rekursi melalui pengamatan pola rekursif di alam dan diskusi kelompok.",
+        "Murid mampu merancang algoritma rekursif untuk menyelesaikan persoalan melalui latihan dan kerja kelompok.",
+        "Murid mampu mengimplementasikan algoritma rekursif dalam pseudocode atau program melalui praktik pemrograman dan diskusi kelompok."
+      ]
+    },
+    "suggested_asesmen_formatif": [
+      "LKPD",
+      "Jurnal Refleksi Mandiri"
+    ],
+    "suggested_asesmen_sumatif": [
+      "Pilihan Ganda Kontekstual (HOTS)",
+      "Esai Studi Kasus (SOLO Taxonomy)"
+    ],
+    "suggested_profil": [
+      "Penalaran Kritis",
+      "Kreativitas",
+      "Kemandirian"
+    ]
+  },
+  "INF-08": {
+    "buku": {
+      "Desain struktur data kompleks: larik, karakter, dan string": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab 3 — Strategi Algoritmik, Desain Struktur Data, dan Analisis Solusi"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Kualitas, pemeliharaan, dan penyempurnaan program": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Pemrograman perangkat IoT dengan Arduino": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 3 — Berpikir Komputasional dan Algoritma Pemrograman"
+        ]
+      },
+      "Pengembangan aplikasi kecerdasan buatan dengan App Inventor": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab 4 — Pengembangan Kemampuan Berpikir Komputasional dan Implementasi Algoritma"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Pengembangan aplikasi mobile dengan App Inventor": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab 4 — Pengembangan Kemampuan Berpikir Komputasional dan Implementasi Algoritma"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Program terstruktur dan modular": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab 4 — Pengembangan Kemampuan Berpikir Komputasional dan Implementasi Algoritma"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "cp_target": "Murid mampu merancang struktur data yang lebih kompleks dan abstrak; memahami konsep strategi algoritmik; mengembangkan program komputer terstruktur dalam notasi algoritma atau notasi lain berdasarkan strategi algoritmik yang tepat; mengembangkan, melakukan pemeliharaan, dan penyempurnaan algoritma standar ke dalam kode sumber program dengan memperhatikan kualitasnya; serta merancang dan mengimplementasikan sebuah program yang menggunakan struktur data kompleks dan tepat menggunakan library atau perangkat yang tersedia.",
+    "nama": "Struktur Data dan Pemrograman Lanjut",
+    "sub_materi": {
+      "Desain struktur data kompleks: larik, karakter, dan string": [
+        "Murid mampu menjelaskan struktur data larik, karakter, dan string melalui analisis contoh dan diskusi kelompok.",
+        "Murid mampu merancang struktur data yang lebih kompleks dan abstrak untuk menyelesaikan persoalan melalui pemodelan dan kerja kelompok.",
+        "Murid mampu menerapkan struktur data larik dan string dalam program melalui praktik pemrograman dan diskusi kelompok."
+      ],
+      "Kualitas, pemeliharaan, dan penyempurnaan program": [
+        "Murid mampu menjelaskan kriteria kualitas program yang baik melalui analisis contoh dan diskusi kelompok.",
+        "Murid mampu melakukan pemeliharaan dan penyempurnaan algoritma standar ke dalam kode sumber program dengan memperhatikan kualitasnya melalui praktik dan kerja kelompok.",
+        "Murid mampu mengevaluasi kualitas program berdasarkan keterbacaan, efisiensi, dan kemudahan pemeliharaan melalui telaah kode dan diskusi kelompok."
+      ],
+      "Pemrograman perangkat IoT dengan Arduino": [
+        "Murid mampu menjelaskan konsep single board computer dan single board controller melalui pengamatan perangkat dan diskusi kelompok.",
+        "Murid mampu menulis program Arduino dalam bahasa C untuk mengendalikan perangkat input dan output melalui praktik dan kerja kelompok.",
+        "Murid mampu merancang dan mengimplementasikan program Arduino yang menggunakan struktur data dan library melalui proyek IoT dan presentasi."
+      ],
+      "Pengembangan aplikasi kecerdasan buatan dengan App Inventor": [
+        "Murid mampu menjelaskan konsep aplikasi kecerdasan buatan melalui analisis contoh dan diskusi kelompok.",
+        "Murid mampu mengembangkan aplikasi kecerdasan buatan sederhana dengan App Inventor melalui proyek dan kerja kelompok.",
+        "Murid mampu mengevaluasi kinerja aplikasi kecerdasan buatan yang dikembangkan melalui uji coba dan refleksi."
+      ],
+      "Pengembangan aplikasi mobile dengan App Inventor": [
+        "Murid mampu menjelaskan tahapan pengembangan aplikasi mobile dengan App Inventor melalui demonstrasi dan diskusi kelompok.",
+        "Murid mampu mengembangkan aplikasi mobile sederhana dengan App Inventor melalui proyek dan kerja kelompok.",
+        "Murid mampu menguji dan memperbaiki aplikasi mobile yang dikembangkan melalui uji coba dan presentasi."
+      ],
+      "Program terstruktur dan modular": [
+        "Murid mampu menjelaskan prinsip program terstruktur dan modular melalui analisis contoh program dan diskusi kelompok.",
+        "Murid mampu mengembangkan program komputer terstruktur dalam notasi algoritma atau notasi lain berdasarkan strategi algoritmik yang tepat melalui praktik pemrograman dan kerja kelompok.",
+        "Murid mampu membagi program besar menjadi modul-modul yang saling terkait melalui proyek dan diskusi kelompok."
+      ]
+    },
+    "suggested_asesmen_formatif": [
+      "Rubrik Produk Kreatif (Poster/Video)",
+      "LKPD"
+    ],
+    "suggested_asesmen_sumatif": [
+      "Pilihan Ganda Kontekstual (HOTS)",
+      "Esai Studi Kasus (SOLO Taxonomy)"
+    ],
+    "suggested_profil": [
+      "Kreativitas",
+      "Penalaran Kritis",
+      "Kolaborasi"
+    ]
+  },
+  "INF-09": {
+    "buku": {
+      "Instalasi dan konfigurasi jaringan komputer": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab 5 — Merancang Jaringan Komputer dan Konfigurasi Keamanannya"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Keamanan jaringan komputer": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab 5 — Merancang Jaringan Komputer dan Konfigurasi Keamanannya"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Merancang kebutuhan sistem komputer": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Model dan topologi jaringan komputer": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab 5 — Merancang Jaringan Komputer dan Konfigurasi Keamanannya"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Transmisi data antar perangkat dalam jaringan": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab 5 — Merancang Jaringan Komputer dan Konfigurasi Keamanannya"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Troubleshooting permasalahan jaringan komputer": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab 5 — Merancang Jaringan Komputer dan Konfigurasi Keamanannya"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "cp_target": "Murid mampu mengenali berbagai model jaringan komputer serta mampu melakukan pengiriman data antar perangkat dalam jaringan komputer dan troubleshooting permasalahan jaringan komputer; memahami konsep dan penerapan serta konfigurasi keamanan lanjut untuk konektivitas jaringan data lokal dan internet baik kabel maupun nirkabel; serta merancang kebutuhan sistem komputer sesuai kebutuhan pengguna.",
+    "nama": "Sistem dan Keamanan Jaringan Komputer",
+    "sub_materi": {
+      "Instalasi dan konfigurasi jaringan komputer": [
+        "Murid mampu menjelaskan tahapan instalasi jaringan komputer melalui demonstrasi dan diskusi kelompok.",
+        "Murid mampu melakukan konfigurasi jaringan komputer sederhana melalui praktik dan kerja kelompok.",
+        "Murid mampu menyiapkan media transmisi seperti kabel UTP untuk jaringan komputer melalui praktik terbimbing."
+      ],
+      "Keamanan jaringan komputer": [
+        "Murid mampu menjelaskan faktor-faktor keamanan jaringan komputer melalui analisis kasus dan diskusi kelompok.",
+        "Murid mampu menerapkan konfigurasi keamanan jaringan komputer melalui praktik dan kerja kelompok.",
+        "Murid mampu mengevaluasi keamanan suatu jaringan komputer melalui audit sederhana dan diskusi kelompok."
+      ],
+      "Merancang kebutuhan sistem komputer": [
+        "Murid mampu menganalisis kebutuhan pengguna untuk merancang sistem komputer melalui wawancara dan kerja kelompok.",
+        "Murid mampu merancang kebutuhan sistem komputer sesuai kebutuhan pengguna melalui proyek dan diskusi kelompok.",
+        "Murid mampu mengevaluasi rancangan sistem komputer berdasarkan keamanan dan kebutuhan pengguna melalui presentasi dan refleksi."
+      ],
+      "Model dan topologi jaringan komputer": [
+        "Murid mampu menjelaskan berbagai model jaringan komputer melalui analisis diagram dan diskusi kelompok.",
+        "Murid mampu membandingkan topologi jaringan star, ring, tree, dan mesh melalui simulasi dan kerja kelompok.",
+        "Murid mampu menjelaskan lapisan model OSI dan protokol TCP/IP melalui analisis diagram lapisan dan diskusi kelompok."
+      ],
+      "Transmisi data antar perangkat dalam jaringan": [
+        "Murid mampu menjelaskan mekanisme pengiriman data antar perangkat dalam jaringan komputer melalui simulasi dan diskusi kelompok.",
+        "Murid mampu menjelaskan media transmisi data dan paket data melalui pengamatan dan analisis contoh.",
+        "Murid mampu menganalisis proses pertukaran data dalam jaringan komputer melalui studi kasus dan kerja kelompok."
+      ],
+      "Troubleshooting permasalahan jaringan komputer": [
+        "Murid mampu menjelaskan langkah troubleshooting permasalahan jaringan komputer melalui analisis kasus dan diskusi kelompok.",
+        "Murid mampu mendiagnosis dan memperbaiki permasalahan konektivitas jaringan melalui praktik dan kerja kelompok.",
+        "Murid mampu mengevaluasi hasil perbaikan jaringan komputer melalui pengujian dan refleksi."
+      ]
+    },
+    "suggested_asesmen_formatif": [
+      "LKPD",
+      "Rubrik Observasi Kinerja Kelompok"
+    ],
+    "suggested_asesmen_sumatif": [
+      "Pilihan Ganda Kontekstual (HOTS)",
+      "Esai Studi Kasus (SOLO Taxonomy)"
+    ],
+    "suggested_profil": [
+      "Penalaran Kritis",
+      "Kolaborasi",
+      "Kemandirian"
+    ]
+  },
+  "INF-10": {
+    "buku": {
+      "Keamanan siber: ancaman dan pencegahan cyber crime": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 4 — Jaringan Komputer dan Internet"
+        ]
+      },
+      "Komputasi awan (cloud computing)": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 1 — Informatika Sekarang dan Masa Depan"
+        ]
+      },
+      "Tata kelola data dan keamanan database": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 4 — Jaringan Komputer dan Internet"
+        ]
+      }
+    },
+    "cp_target": "Murid mampu memahami konsep dan penerapan serta konfigurasi keamanan lanjut untuk konektivitas jaringan data lokal dan internet baik kabel maupun nirkabel, termasuk keamanan siber, tata kelola data, dan komputasi awan.",
+    "nama": "Keamanan Siber dan Tata Kelola Data",
+    "sub_materi": {
+      "Keamanan siber: ancaman dan pencegahan cyber crime": [
+        "Murid mampu menjelaskan jenis-jenis ancaman siber melalui analisis kasus dan diskusi kelompok.",
+        "Murid mampu menjelaskan metode ancaman siber dan cara kerja keamanan siber melalui studi kasus dan diskusi kelompok.",
+        "Murid mampu menerapkan langkah pencegahan cyber crime pada perangkat dan akun digital melalui praktik dan refleksi."
+      ],
+      "Komputasi awan (cloud computing)": [
+        "Murid mampu menjelaskan konsep komputasi awan dan jenis layanannya melalui analisis contoh dan diskusi kelompok.",
+        "Murid mampu menjelaskan pemanfaatan komputasi awan dalam kehidupan sehari-hari melalui studi kasus dan kerja kelompok.",
+        "Murid mampu mengevaluasi kelebihan dan risiko penggunaan komputasi awan melalui diskusi dan refleksi."
+      ],
+      "Tata kelola data dan keamanan database": [
+        "Murid mampu menjelaskan prinsip tata kelola data melalui analisis contoh dan diskusi kelompok.",
+        "Murid mampu menjelaskan penguatan dan keamanan database melalui studi kasus dan diskusi kelompok.",
+        "Murid mampu menerapkan tata kelola akses data yang aman melalui simulasi dan kerja kelompok."
+      ]
+    },
+    "suggested_asesmen_formatif": [
+      "LKPD",
+      "Jurnal Refleksi Mandiri"
+    ],
+    "suggested_asesmen_sumatif": [
+      "Pilihan Ganda Kontekstual (HOTS)",
+      "Esai Studi Kasus (SOLO Taxonomy)"
+    ],
+    "suggested_profil": [
+      "Penalaran Kritis",
+      "Kewargaan",
+      "Kemandirian"
+    ]
+  },
+  "INF-11": {
+    "buku": {
+      "Membaca lateral informasi digital yang kompleks": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab 1 — Informasi Digital"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Mengkreasi konten digital dengan peralatan dan metode yang bervariasi": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Riset dengan mesin pencari termasuk kecerdasan artifisial": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab 1 — Informasi Digital"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Verifikasi kebenaran konten teks, gambar, dan video": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab 1 — Informasi Digital"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "cp_target": "Murid mampu memahami penggunaan mesin pencari untuk melakukan riset; mengevaluasi kebenaran konten menggunakan verifikasi teks, gambar, dan video; menggunakan cara membaca lateral untuk mengevaluasi informasi digital yang kompleks; serta mengkreasi konten digital dengan peralatan dan metode yang bervariasi.",
+    "nama": "Literasi Informasi Lanjut",
+    "sub_materi": {
+      "Membaca lateral informasi digital yang kompleks": [
+        "Murid mampu menjelaskan strategi membaca lateral untuk mengevaluasi informasi digital yang kompleks melalui analisis contoh dan diskusi kelompok.",
+        "Murid mampu menerapkan cara membaca lateral dengan triangulasi berbagai sumber melalui praktik penelusuran dan kerja kelompok.",
+        "Murid mampu mengevaluasi kredibilitas sumber konten yang kompleks melalui analisis kasus dan diskusi kelompok."
+      ],
+      "Mengkreasi konten digital dengan peralatan dan metode yang bervariasi": [
+        "Murid mampu menjelaskan berbagai peralatan dan metode untuk mengkreasi konten digital melalui eksplorasi dan diskusi kelompok.",
+        "Murid mampu mengkreasi konten digital dengan peralatan dan metode yang bervariasi melalui proyek dan kerja kelompok.",
+        "Murid mampu mengevaluasi kualitas konten digital yang dikreasikan melalui presentasi dan refleksi."
+      ],
+      "Riset dengan mesin pencari termasuk kecerdasan artifisial": [
+        "Murid mampu menggunakan mesin pencari untuk melakukan riset melalui praktik pencarian dan kerja kelompok.",
+        "Murid mampu memanfaatkan kecerdasan artifisial untuk mendukung riset melalui praktik dan diskusi kelompok.",
+        "Murid mampu mengevaluasi hasil riset dari mesin pencari dan kecerdasan artifisial melalui analisis kritis dan refleksi."
+      ],
+      "Verifikasi kebenaran konten teks, gambar, dan video": [
+        "Murid mampu menjelaskan teknik verifikasi kebenaran konten teks, gambar, dan video melalui analisis contoh dan diskusi kelompok.",
+        "Murid mampu mengevaluasi kebenaran konten menggunakan verifikasi teks, gambar, dan video melalui praktik dan kerja kelompok.",
+        "Murid mampu menyusun laporan hasil verifikasi konten digital melalui proyek dan presentasi."
+      ]
+    },
+    "suggested_asesmen_formatif": [
+      "LKPD",
+      "Rubrik Observasi Kinerja Kelompok"
+    ],
+    "suggested_asesmen_sumatif": [
+      "Pilihan Ganda Kontekstual (HOTS)",
+      "Esai Studi Kasus (SOLO Taxonomy)"
+    ],
+    "suggested_profil": [
+      "Penalaran Kritis",
+      "Kewargaan",
+      "Komunikasi"
+    ]
+  },
+  "INF-12": {
+    "buku": {
+      "Dampak sosial informatika dan media sosial": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 5 — Dampak Sosial Informatika"
+        ]
+      },
+      "Hukum dan perundang-undangan digital: UU ITE dan UU PDP": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab 1 — Informasi Digital"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Pengelolaan kata sandi dan autentikasi dua langkah beragam moda": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Platform lokapasar, perbankan digital, dan dompet digital": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Teknologi digital dalam demokrasi": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "cp_target": "Murid mampu memahami hukum dan perundang-undangan terkait isu digital di Indonesia; memahami pemanfaatan teknologi digital dalam demokrasi; menerapkan pengelolaan kata sandi dengan manajer kata sandi dan autentikasi dua langkah dengan beragam moda; serta memahami pemanfaatan platform loka pasar, perbankan digital, dompet digital beserta aspek keamanannya.",
+    "nama": "Keamanan, Hukum, dan Demokrasi Digital",
+    "sub_materi": {
+      "Dampak sosial informatika dan media sosial": [
+        "Murid mampu menjelaskan dampak sosial informatika pada berbagai bidang kehidupan melalui analisis contoh dan diskusi kelompok.",
+        "Murid mampu menganalisis manfaat positif dan dampak negatif media sosial melalui studi kasus dan kerja kelompok.",
+        "Murid mampu menggunakan media sosial secara bijak dan kreatif melalui proyek dan refleksi."
+      ],
+      "Hukum dan perundang-undangan digital: UU ITE dan UU PDP": [
+        "Murid mampu menjelaskan hukum dan perundang-undangan terkait isu digital di Indonesia melalui studi kasus dan diskusi kelompok.",
+        "Murid mampu menjelaskan ketentuan utama UU ITE dan UU PDP melalui analisis pasal dan diskusi kelompok.",
+        "Murid mampu menganalisis kasus pelanggaran hukum digital berdasarkan UU ITE melalui studi kasus dan presentasi."
+      ],
+      "Pengelolaan kata sandi dan autentikasi dua langkah beragam moda": [
+        "Murid mampu menjelaskan pengelolaan kata sandi dengan manajer kata sandi melalui demonstrasi dan diskusi kelompok.",
+        "Murid mampu menerapkan autentikasi dua langkah dengan beragam moda pada akun digital melalui praktik dan kerja kelompok.",
+        "Murid mampu mengevaluasi keamanan akun digitalnya melalui audit sederhana dan refleksi."
+      ],
+      "Platform lokapasar, perbankan digital, dan dompet digital": [
+        "Murid mampu menjelaskan pemanfaatan platform lokapasar, perbankan digital, dan dompet digital melalui analisis contoh dan diskusi kelompok.",
+        "Murid mampu menjelaskan aspek keamanan transaksi pada platform digital melalui studi kasus dan diskusi kelompok.",
+        "Murid mampu menggunakan platform digital secara aman dan bertanggung jawab melalui simulasi dan refleksi."
+      ],
+      "Teknologi digital dalam demokrasi": [
+        "Murid mampu menjelaskan pemanfaatan teknologi digital dalam demokrasi melalui analisis contoh dan diskusi kelompok.",
+        "Murid mampu menganalisis peran teknologi digital dalam proses demokrasi melalui studi kasus dan diskusi kelompok.",
+        "Murid mampu berpartisipasi secara bertanggung jawab dalam demokrasi digital melalui simulasi dan refleksi."
+      ]
+    },
+    "suggested_asesmen_formatif": [
+      "LKPD",
+      "Rubrik Observasi Kinerja Kelompok"
+    ],
+    "suggested_asesmen_sumatif": [
+      "Pilihan Ganda Kontekstual (HOTS)",
+      "Esai Studi Kasus (SOLO Taxonomy)"
+    ],
+    "suggested_profil": [
+      "Kewargaan",
+      "Penalaran Kritis",
+      "Komunikasi"
+    ]
+  },
+  "INF-13": {
+    "buku": {
+      "Mengolah data bervolume besar dengan komputer": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab 2 — Analisis Data"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Pengambilan keputusan dan prediksi berbasis data": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab 2 — Analisis Data"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Sumber data terbuka, terpercaya, dan legal": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab 2 — Analisis Data"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Teknologi data saat ini: big data dan kecerdasan artifisial": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 1 — Informatika Sekarang dan Masa Depan"
+        ]
+      }
+    },
+    "cp_target": "Murid mampu memanfaatkan sumber data yang terbuka, terpercaya, dan legal untuk mengolah data untuk pengambilan keputusan dan prediksi secara efektif, efisien, dan optimal tanpa atau dengan komputer.",
+    "nama": "Pengolahan Data Bervolume Besar",
+    "sub_materi": {
+      "Mengolah data bervolume besar dengan komputer": [
+        "Murid mampu menjelaskan proses pengolahan data bervolume besar dengan komputer melalui analisis contoh dan diskusi kelompok.",
+        "Murid mampu mengolah data bervolume besar dengan aplikasi lembar kerja atau program melalui praktik dan kerja kelompok.",
+        "Murid mampu menyajikan hasil pengolahan data bervolume besar dalam berbagai bentuk representasi melalui proyek dan presentasi."
+      ],
+      "Pengambilan keputusan dan prediksi berbasis data": [
+        "Murid mampu menjelaskan proses pengambilan keputusan dan prediksi berbasis data melalui analisis contoh dan diskusi kelompok.",
+        "Murid mampu memanfaatkan data hasil olahan untuk pengambilan keputusan dan prediksi secara efektif, efisien, dan optimal melalui studi kasus dan kerja kelompok.",
+        "Murid mampu mengevaluasi keputusan dan prediksi yang diambil berdasarkan data melalui analisis kasus dan refleksi."
+      ],
+      "Sumber data terbuka, terpercaya, dan legal": [
+        "Murid mampu menjelaskan pengertian sumber data terbuka, terpercaya, dan legal melalui analisis contoh dan diskusi kelompok.",
+        "Murid mampu memanfaatkan sumber data yang terbuka, terpercaya, dan legal untuk mengolah data melalui praktik dan kerja kelompok.",
+        "Murid mampu mengevaluasi kelayakan suatu sumber data melalui analisis kasus dan diskusi kelompok."
+      ],
+      "Teknologi data saat ini: big data dan kecerdasan artifisial": [
+        "Murid mampu menjelaskan konsep big data dan kecerdasan artifisial melalui analisis contoh dan diskusi kelompok.",
+        "Murid mampu menjelaskan penerapan big data dan kecerdasan artifisial dalam kehidupan sehari-hari melalui studi kasus dan kerja kelompok.",
+        "Murid mampu mengevaluasi dampak big data dan kecerdasan artifisial bagi masyarakat melalui diskusi dan refleksi."
+      ]
+    },
+    "suggested_asesmen_formatif": [
+      "LKPD",
+      "Rubrik Observasi Kinerja Kelompok"
+    ],
+    "suggested_asesmen_sumatif": [
+      "Pilihan Ganda Kontekstual (HOTS)",
+      "Esai Studi Kasus (SOLO Taxonomy)"
+    ],
+    "suggested_profil": [
+      "Penalaran Kritis",
+      "Kolaborasi",
+      "Komunikasi"
+    ]
+  }
+}

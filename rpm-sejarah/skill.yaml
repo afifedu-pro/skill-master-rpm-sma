@@ -1,0 +1,8 @@
+name: local_rpm_generator_sejarah_sma
+title: Local RPM Generator Sejarah SMA
+description: Panduan pembuatan Rencana Pembelajaran Mendalam (RPM) Sejarah SMA Fase F (Kelas XI–XII) lewat chat, mengikuti pola skill RPM yang sudah ada — 9 materi CP Fase F, 34 sub-materi esensial, 117 TP (3–5 TP per sub-materi).
+category: Work and knowledge
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false

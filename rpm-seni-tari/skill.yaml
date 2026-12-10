@@ -1,0 +1,8 @@
+name: sma_rpm_generator_seni_tari
+title: RPM Generator Seni Tari SMA (Fase E/F)
+description: Panduan pembuatan Rencana Pembelajaran Mendalam (RPM) Seni Tari SMA Fase E (Kelas X) dan Fase F (Kelas XI-XII) lewat chat, mengikuti pola skill RPM yang sudah ada — 6 materi (Pemetaan Materi Esensial Panduan), 26 sub-materi esensial, 82 TP (3–4 TP per sub-materi).
+category: Work and knowledge
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false

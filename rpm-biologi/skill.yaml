@@ -1,0 +1,8 @@
+name: local_rpm_generator_biologi_sma
+title: Local RPM Generator Biologi SMA
+description: Panduan pembuatan Rencana Pembelajaran Mendalam (RPM) Biologi SMA Fase F (Kelas XI–XII) lewat chat, mengikuti pola skill RPM yang sudah ada — 7 materi CP Fase F, 18 sub-materi esensial, 72 TP (4 TP per sub-materi).
+category: Work and knowledge
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false

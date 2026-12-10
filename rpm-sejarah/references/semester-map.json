@@ -1,0 +1,63 @@
+{
+  "SEJ-01": {
+    "Dampak Penjajahan bagi Kehidupan Bangsa Indonesia": "Ganjil",
+    "Kedatangan Bangsa Barat dan Jalur Rempah": "Ganjil",
+    "Perebutan Kekuasaan dan Monopoli Perdagangan": "Ganjil"
+  },
+  "SEJ-02": {
+    "Perlawanan Rakyat Daerah setelah Abad ke-19": "Ganjil",
+    "Perlawanan Saudagar dan Penguasa Lokal Nusantara": "Ganjil",
+    "Perlawanan terhadap Kuasa Negara Kolonial sebelum Abad ke-19": "Ganjil"
+  },
+  "SEJ-03": {
+    "Kebangkitan Nasionalisme Asia dan Interkoneksi": "Ganjil",
+    "Organisasi Pergerakan Nasional": "Ganjil",
+    "Sumpah Pemuda dan Akhir Masa Kolonial Belanda": "Ganjil"
+  },
+  "SEJ-04": {
+    "Dampak Pendudukan Jepang": "Genap",
+    "Masuknya Jepang dan Jatuhnya Hindia Belanda": "Genap",
+    "Strategi Bangsa Indonesia Menghadapi Tirani Jepang": "Genap",
+    "Transformasi Pemerintahan di Bawah Jepang": "Genap"
+  },
+  "SEJ-05": {
+    "Kekalahan Jepang dan Janji Kemerdekaan": "Genap",
+    "Penyebaran Berita dan Sambutan terhadap Proklamasi": "Genap",
+    "Rengasdengklok dan Detik-Detik Proklamasi": "Genap"
+  },
+  "SEJ-06": {
+    "Pembentukan Negara dan Pemerintahan Republik Indonesia": "Ganjil",
+    "Peran Rakyat dalam Revolusi Nasional": "Ganjil",
+    "Pergolakan di Awal Revolusi": "Ganjil",
+    "Perjuangan Diplomasi dan Gerilya": "Ganjil",
+    "Perubahan dari RIS Menuju NKRI": "Ganjil"
+  },
+  "SEJ-07": {
+    "Ancaman Disintegrasi Bangsa": "Ganjil",
+    "Indonesia di Tengah Konstelasi Perang Dingin": "Ganjil",
+    "Kekuatan Politik dan Identitas Nasional Baru": "Ganjil",
+    "Kemelut Pergantian Kekuasaan": "Ganjil",
+    "Perkembangan Sosial, Ekonomi, dan Budaya Masa Sukarno": "Ganjil"
+  },
+  "SEJ-08": {
+    "Kebijakan Politik dan Ekonomi Orde Baru": "Genap",
+    "Masa Akhir Pemerintahan Orde Baru": "Genap",
+    "Masa Transisi Menuju Orde Baru": "Genap",
+    "Respons dan Resistensi terhadap Orde Baru": "Genap"
+  },
+  "SEJ-09": {
+    "Kebebasan Politik dan Berekspresi": "Genap",
+    "Latar Belakang dan Detik-Detik Reformasi 1998": "Genap",
+    "Reformasi Birokrasi, Pendidikan, dan Pemerintahan": "Genap",
+    "Reformasi Ekonomi, Infrastruktur, dan Penanganan Bencana": "Genap"
+  },
+  "_catatan": "Pemetaan semester mengikuti urutan bab Buku Siswa: Kelas XI Bab 1–2 Ganjil (SEJ-01, SEJ-02, SEJ-03), Bab 3–4 Genap (SEJ-04, SEJ-05); Kelas XII Bab 1–2 Ganjil (SEJ-06, SEJ-07), Bab 3–4 Genap (SEJ-08, SEJ-09). Tidak satu pun buku menyatakan pembagian semester secara eksplisit; pemetaan mengikuti urutan bab. Urutan materi mengikuti Pemetaan Materi Esensial Panduan Sejarah 2025 (hlm. 29) dan ATP Panduan (hlm. 68): XI = penjajahan, perlawanan, pergerakan, Jepang, proklamasi; XII = mempertahankan kemerdekaan, Sukarno, Suharto, reformasi.",
+  "_tidak_pasti": [
+    "SEJ-01 s.d. SEJ-05 | seluruh sub-materi Kelas XI | pembagian semester XI (Bab 1–2 Ganjil / Bab 3–4 Genap) — prakata dan isi Buku Siswa XI tidak menyatakan pembagian semester secara eksplisit; pemetaan mengikuti urutan bab; konfirmasi ke ATP sekolah",
+    "SEJ-06 s.d. SEJ-09 | seluruh sub-materi Kelas XII | pembagian semester XII (Bab 1–2 Ganjil / Bab 3–4 Genap) — prakata dan isi Buku Siswa XII tidak menyatakan pembagian semester secara eksplisit; pemetaan mengikuti urutan bab; konfirmasi ke ATP sekolah",
+    "SEJ-05 | Penyebaran Berita dan Sambutan terhadap Proklamasi | sidang PPKI I–III — Panduan (hlm. 34) menempatkan sidang PPKI pada materi Proklamasi, tetapi Buku XI Bab 4 hanya menyinggung PPKI sepintas ('belajar lebih jauh mengenai PPKI pada bab selanjutnya'); pembahasan sidang PPKI yang lengkap ada di Buku XII Bab 1 §A (SEJ-06); TP tentang sidang PPKI diajarkan dengan rujukan silang itu, bukan dari Bab 4 XI",
+    "SEJ-02 | Perlawanan Rakyat Daerah setelah Abad ke-19 | perlawanan Aceh — Teuku Umar dan Cut Nyak Meutia tidak disebut namanya di Buku XI (Aceh hanya dibahas sebagai rival Portugis abad ke-16 dan dalam konteks monopoli); bila guru memakai contoh perlawanan Aceh, materinya diambil dari CP/Panduan dan sejarah lokal, bukan dari buku",
+    "SEJ-04 | Dampak Pendudukan Jepang | istilah 'romusha' tidak muncul sama sekali di Buku XI maupun XII — buku memakai frasa 'mobilisasi dan pengerahan tenaga kerja secara paksa' (Bab 3 §C.6); TP memakai frasa buku, bukan 'romusha'",
+    "SEJ-09 | Latar Belakang dan Detik-Detik Reformasi 1998 | Tragedi Trisakti tidak disebut namanya di Buku XII Bab 4 §A.2 — buku hanya menulis 'serangkaian peristiwa penting terjadi setiap hari sejak awal Mei' 1998; TP menyebut 'rangkaian peristiwa Mei 1998' mengikuti redaksi buku"
+  ]
+}

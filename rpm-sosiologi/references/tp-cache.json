@@ -1,0 +1,267 @@
+{
+  "SOS-01": {
+    "buku": {
+      "Konsep Masalah Sosial": {
+        "XI": [
+          "Buku XI Bab 1 — Masalah Sosial (§A Mengenal Masalah Sosial)"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Pemberdayaan Masyarakat sebagai Pendekatan Pemecahan Masalah Sosial": {
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6 (pemberdayaan hanya disebut sepintas di Buku XI; diperdalam di Buku XII Bab 4 — Pemberdayaan Komunitas Berbasis Kearifan Lokal)"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Penelitian Sosial untuk Pemecahan Masalah Sosial": {
+        "XI": [
+          "Buku XI Bab 1 — Masalah Sosial (§C Penelitian Berbasis Pemecahan Masalah Sosial)"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Ragam Masalah Sosial": {
+        "XI": [
+          "Buku XI Bab 1 — Masalah Sosial (§B Ragam Masalah Sosial)"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "cp_target": "Murid menganalisis berbagai permasalahan sosial yang terjadi di masyarakat dan menyusun pemecahan masalah sosial dalam perspektif pemberdayaan.",
+    "nama": "Masalah Sosial dan Upaya Pemecahan Masalah Sosial berdasarkan Perspektif Pemberdayaan Masyarakat",
+    "sub_materi": {
+      "Konsep Masalah Sosial": [
+        "Murid menganalisis konsep masalah sosial (definisi, karakteristik, serta faktor penyebab dan dampaknya) melalui pengamatan fenomena sosial di lingkungan sekitar dan kajian literatur.",
+        "Murid membedakan perspektif fungsionalis, konflik, dan interaksionisme simbolik dalam memandang masalah sosial melalui analisis kasus perundungan dan diskusi kelompok.",
+        "Murid mengevaluasi faktor-faktor penyebab masalah sosial (kemiskinan, ketimpangan, eksklusi, dan segregasi sosial) melalui analisis data dan studi kasus di masyarakat.",
+        "Murid merumuskan gagasan awal pemecahan masalah sosial berdasarkan perspektif sosiologi melalui penyusunan peta konsep dan presentasi kelompok."
+      ],
+      "Pemberdayaan Masyarakat sebagai Pendekatan Pemecahan Masalah Sosial": [
+        "Murid menganalisis konsep dan prinsip pemberdayaan masyarakat sebagai pendekatan pemecahan masalah sosial melalui kajian literatur dan studi kasus program pemberdayaan.",
+        "Murid membedakan strategi pemberdayaan masyarakat (edukasi dan pelatihan, penguatan ekonomi berbasis komunitas, dan advokasi kebijakan sosial) melalui analisis contoh program di masyarakat.",
+        "Murid merancang strategi pemberdayaan masyarakat berbasis partisipasi untuk mengatasi masalah sosial di lingkungan sekitar melalui penyusunan proposal projek kolaboratif.",
+        "Murid mengevaluasi keberlanjutan program pemberdayaan masyarakat dengan memanfaatkan kearifan lokal (gotong royong, musyawarah, dan subak) melalui diskusi reflektif dan penyusunan rekomendasi."
+      ],
+      "Penelitian Sosial untuk Pemecahan Masalah Sosial": [
+        "Murid merancang penelitian sosial sederhana untuk mengkaji masalah sosial di lingkungan sekitar melalui penyusunan rumusan masalah dan instrumen pengumpulan data.",
+        "Murid mengumpulkan dan mengolah data penelitian sosial (observasi dan wawancara) melalui kerja lapangan kelompok secara sistematis.",
+        "Murid menyajikan dan mengomunikasikan hasil penelitian berbasis pemecahan masalah sosial melalui laporan tertulis dan presentasi kelompok."
+      ],
+      "Ragam Masalah Sosial": [
+        "Murid mengidentifikasi ragam masalah sosial (kemiskinan, pengangguran, ketimpangan gender, kriminalitas, intoleransi, penyalahgunaan narkoba, dan pencemaran lingkungan) melalui pengamatan data dan infografik.",
+        "Murid menganalisis ketimpangan sosial serta eksklusi dan segregasi sosial sebagai akar masalah sosial melalui kajian kasus dan diskusi kelompok.",
+        "Murid membandingkan dampak berbagai masalah sosial terhadap individu dan kelompok masyarakat melalui analisis berita dan studi kasus.",
+        "Murid mengevaluasi upaya pencegahan masalah sosial di lingkungan sekolah dan masyarakat melalui perancangan kampanye sosial sederhana."
+      ]
+    }
+  },
+  "SOS-02": {
+    "buku": {
+      "Faktor Penyebab dan Dampak Konflik Sosial": {
+        "XI": [
+          "Buku XI Bab 2 — Konflik Sosial (§A Mengenal Konflik Sosial; Tabel 2.2 Jenis, Potensi, dan Dampak Konflik Sosial)"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Integrasi Sosial": {
+        "XI": [
+          "Buku XI Bab 3 — Membangun Harmoni Sosial (§A Prinsip-Prinsip Membangun Harmoni Sosial; bagian Integrasi Sosial)"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Konsep dan Jenis-Jenis Konflik Sosial": {
+        "XI": [
+          "Buku XI Bab 2 — Konflik Sosial (§A Mengenal Konflik Sosial)"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Penanganan Konflik Sosial untuk Menciptakan Perdamaian": {
+        "XI": [
+          "Buku XI Bab 2 — Konflik Sosial (§B Penanganan Konflik Sosial untuk Menciptakan Perdamaian)"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Penelitian Berbasis Pemecahan Konflik": {
+        "XI": [
+          "Buku XI Bab 2 — Konflik Sosial (§C Penelitian Berbasis Pemecahan Konflik)"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "cp_target": "Murid menganalisis berbagai permasalahan sosial, konflik, dan integrasi sosial yang terjadi di masyarakat.",
+    "nama": "Konflik dan Integrasi Sosial",
+    "sub_materi": {
+      "Faktor Penyebab dan Dampak Konflik Sosial": [
+        "Murid menganalisis faktor-faktor penyebab konflik sosial (perbedaan budaya, ketimpangan ekonomi, perebutan sumber daya, dan kepentingan politik) melalui kajian kasus dan diskusi kelompok.",
+        "Murid membedakan dampak positif dan dampak negatif konflik sosial bagi individu, kelompok, dan masyarakat melalui analisis data dan studi kasus.",
+        "Murid mengevaluasi potensi konflik sosial di lingkungan sekitar melalui pemetaan faktor penyebab dan penyusunan rekomendasi pencegahan."
+      ],
+      "Integrasi Sosial": [
+        "Murid menganalisis konsep integrasi sosial (asimilasi, akulturasi, dan kerja sama) melalui kajian literatur dan pengamatan kehidupan masyarakat majemuk.",
+        "Murid membedakan integrasi, inklusi, dan kohesi sosial sebagai wujud harmoni sosial melalui analisis contoh di lingkungan sekitar.",
+        "Murid mengevaluasi peran nilai dan norma bersama dalam memelihara integrasi sosial di tengah keberagaman melalui diskusi kasus dan refleksi kelompok.",
+        "Murid merancang aksi sederhana untuk memperkuat integrasi sosial di lingkungan sekolah melalui penyusunan rencana aksi kolaboratif."
+      ],
+      "Konsep dan Jenis-Jenis Konflik Sosial": [
+        "Murid menganalisis konsep konflik sosial (definisi, unsur, dan dinamika) melalui pengamatan fenomena konflik di lingkungan sekitar dan kajian literatur.",
+        "Murid mengklasifikasikan jenis-jenis konflik sosial (antarkelompok, vertikal dan horizontal, rasial, kelas sosial, serta konflik akibat perubahan sosial) melalui analisis kasus dan diskusi kelompok.",
+        "Murid membedakan jenis-jenis kekerasan yang menyertai konflik sosial melalui analisis tabel jenis kekerasan dan studi kasus.",
+        "Murid mengevaluasi peran konflik sosial sebagai pemicu perubahan sosial dan kesadaran kolektif melalui analisis kasus konflik yang berdampak konstruktif dan destruktif."
+      ],
+      "Penanganan Konflik Sosial untuk Menciptakan Perdamaian": [
+        "Murid menganalisis strategi penanganan konflik sosial (dialog, negosiasi, mediasi, arbitrase, dan adjudikasi) melalui kajian literatur dan simulasi kasus konflik.",
+        "Murid membedakan peran pihak ketiga (mediator dan arbiter) dalam penyelesaian konflik sosial melalui simulasi mediasi dan diskusi kelompok.",
+        "Murid merancang langkah-langkah penyelesaian konflik sosial di lingkungan sekolah melalui penyusunan rencana mediasi dan praktik negosiasi.",
+        "Murid mengevaluasi efektivitas upaya membangun perdamaian sosial pascakonflik melalui analisis studi kasus dan refleksi kelompok."
+      ],
+      "Penelitian Berbasis Pemecahan Konflik": [
+        "Murid merancang penelitian berbasis pemecahan konflik (analisis konflik, peta konflik, pohon konflik, dan segitiga SPK) melalui penyusunan instrumen kajian kasus konflik di masyarakat.",
+        "Murid mengumpulkan dan mengolah data tentang konflik sosial melalui observasi, wawancara, dan diskusi kelompok terarah secara sistematis.",
+        "Murid menyajikan hasil penelitian berbasis pemecahan konflik beserta rekomendasi penyelesaiannya melalui laporan tertulis dan presentasi kelompok."
+      ]
+    }
+  },
+  "SOS-03": {
+    "buku": {
+      "Kelompok Sosial sebagai Realitas Empiris dalam Masyarakat Majemuk": {
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6 (kelompok sosial hanya disebut sepintas di Buku XII, mis. Bab 4 tentang komunitas sebagai kelompok sosial)"
+        ]
+      },
+      "Membangun Harmoni Sosial untuk Mewujudkan Masyarakat Multikultural": {
+        "XI": [
+          "Buku XI Bab 3 — Membangun Harmoni Sosial (§A Prinsip-Prinsip, §B Upaya, §C Merancang Aksi; diajarkan di Kelas XII mengikuti ATP Panduan — bab ini ada di Buku XI)"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Prinsip Kesetaraan dalam Perbedaan Sosial": {
+        "XI": [
+          "Buku XI Bab 3 — Membangun Harmoni Sosial (§A: integrasi, inklusi, dan kesetaraan sosial; diajarkan di Kelas XII mengikuti ATP Panduan — tidak ada bab khusus di Buku XII)"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "cp_target": "Murid menerapkan prinsip kesetaraan dalam perbedaan sosial yang digunakan untuk mewujudkan masyarakat multikultural.",
+    "nama": "Prinsip Kesetaraan dalam Perbedaan Sosial yang Digunakan untuk Mewujudkan Masyarakat Multikultural",
+    "sub_materi": {
+      "Kelompok Sosial sebagai Realitas Empiris dalam Masyarakat Majemuk": [
+        "Murid mengidentifikasi kelompok-kelompok sosial sebagai realitas empiris dalam masyarakat majemuk melalui pengamatan keragaman suku, agama, ras, dan golongan di lingkungan sekitar.",
+        "Murid menganalisis karakteristik kelompok sosial (kesamaan tujuan, nilai, norma, dan identitas) melalui kajian literatur dan diskusi kelompok.",
+        "Murid mengevaluasi dinamika hubungan antarkelompok sosial dalam masyarakat majemuk melalui analisis kasus dan penyusunan rekomendasi penguatan solidaritas sosial."
+      ],
+      "Membangun Harmoni Sosial untuk Mewujudkan Masyarakat Multikultural": [
+        "Murid menganalisis prinsip-prinsip membangun harmoni sosial (integrasi, inklusi, dan kohesi sosial) melalui kajian literatur dan pengamatan kehidupan masyarakat majemuk.",
+        "Murid membedakan ragam upaya membangun harmoni sosial (kampanye, partisipasi pemuda, aksi sosial, dan public hearing) melalui analisis contoh aksi di masyarakat.",
+        "Murid merancang aksi untuk membangun harmoni sosial di lingkungan sekolah dan masyarakat melalui penyusunan proposal aksi kolaboratif.",
+        "Murid mengevaluasi aksi membangun harmoni sosial berdasarkan prinsip kesetaraan dan multikulturalisme melalui presentasi, umpan balik, dan refleksi kelompok."
+      ],
+      "Prinsip Kesetaraan dalam Perbedaan Sosial": [
+        "Murid menganalisis prinsip kesetaraan dalam perbedaan sosial (pendidikan, ekonomi, gender, hukum, ras, suku bangsa, dan disabilitas) melalui kajian kasus dan diskusi kelompok.",
+        "Murid membedakan perlakuan setara dan tidak setara terhadap kelompok sosial melalui analisis contoh diskriminasi dan marginalisasi di masyarakat.",
+        "Murid mengevaluasi penerapan prinsip kesetaraan dalam mewujudkan masyarakat multikultural melalui analisis kebijakan dan penyusunan rekomendasi.",
+        "Murid merumuskan sikap toleran dan empati terhadap perbedaan sosial melalui refleksi pengalaman pribadi dan penyusunan komitmen tindakan."
+      ]
+    }
+  },
+  "SOS-04": {
+    "buku": {
+      "Bentuk dan Dampak Perubahan Sosial": {
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 1 — Perubahan Sosial (§B Teori dan Bentuk Perubahan Sosial; §C Dampak Perubahan Sosial)"
+        ]
+      },
+      "Globalisasi dan Masyarakat Digital": {
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 2 — Globalisasi dan Masyarakat Digital (§A Memahami Globalisasi; §B Perkembangan Masyarakat Digital; §C Respons Masyarakat Terhadap Globalisasi dan Era Digital)"
+        ]
+      },
+      "Konsep dan Teori Perubahan Sosial": {
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 1 — Perubahan Sosial (§A Memahami Perubahan Sosial; §B Teori dan Bentuk Perubahan Sosial)"
+        ]
+      },
+      "Masalah Sosial Akibat Globalisasi dan Era Digital": {
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 3 — Masalah Sosial Akibat Globalisasi dan Era Digital (§A Penyebab; §B Ragam; §C Upaya Mengatasi Masalah)"
+        ]
+      },
+      "Pemberdayaan Komunitas Berbasis Kearifan Lokal": {
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Bab 4 — Pemberdayaan Komunitas Berbasis Kearifan Lokal (§A Pemberdayaan dan Potensi Kearifan Lokal; §B Berbagai Aksi Pemberdayaan Komunitas; §C Tahapan Pemberdayaan Komunitas Lokal)"
+        ]
+      }
+    },
+    "cp_target": "Murid menganalisis hubungan perubahan sosial pada kelompok atau komunitas dan globalisasi.",
+    "nama": "Hubungan Perubahan Sosial pada Kelompok atau Komunitas dan Globalisasi",
+    "sub_materi": {
+      "Bentuk dan Dampak Perubahan Sosial": [
+        "Murid mengklasifikasikan bentuk-bentuk perubahan sosial (cepat dan lambat, kecil dan besar, linier, multilinier, dan siklus) melalui analisis contoh perubahan di masyarakat.",
+        "Murid menganalisis dampak positif dan dampak negatif perubahan sosial bagi kelompok dan komunitas melalui kajian kasus dan diskusi kelompok.",
+        "Murid mengevaluasi perubahan mata pencaharian dan gaya hidup akibat perubahan sosial melalui observasi lingkungan sekitar dan penyusunan rekomendasi adaptif."
+      ],
+      "Globalisasi dan Masyarakat Digital": [
+        "Murid menganalisis konsep globalisasi (definisi, faktor pendorong, serta keterkaitannya dengan modernisasi dan perdagangan internasional) melalui kajian literatur dan diskusi kelompok.",
+        "Murid membedakan dampak globalisasi di bidang ekonomi, politik, sosial budaya, dan lingkungan melalui analisis data dan studi kasus.",
+        "Murid menganalisis perkembangan masyarakat digital (perubahan aktivitas komunikasi, e-commerce, dan budaya digital) melalui pengamatan perilaku generasi muda dan survei sederhana.",
+        "Murid mengevaluasi respons masyarakat terhadap globalisasi dan era digital (proglobalisasi dan antiglobalisasi) melalui diskusi kasus dan penyusunan sikap bijak."
+      ],
+      "Konsep dan Teori Perubahan Sosial": [
+        "Murid menganalisis konsep perubahan sosial (definisi, ciri, dan faktor pendorong) melalui pengamatan fenomena perubahan di lingkungan sekitar dan kajian literatur.",
+        "Murid membedakan teori-teori perubahan sosial (evolusionis, fungsionalis, dan konflik) melalui analisis perbandingan dan diskusi kelompok.",
+        "Murid mengevaluasi peran revolusi industri dalam mendorong perubahan sosial melalui analisis data perkembangan teknologi dan diskusi kelompok.",
+        "Murid merumuskan sikap adaptif terhadap perubahan sosial melalui refleksi perubahan nilai dan norma di lingkungan sekitar."
+      ],
+      "Masalah Sosial Akibat Globalisasi dan Era Digital": [
+        "Murid menganalisis penyebab masalah sosial akibat globalisasi dan era digital melalui kajian kasus dan diskusi kelompok.",
+        "Murid mengidentifikasi ragam masalah sosial akibat globalisasi (kejahatan siber, kecanduan gawai, terancamnya bahasa daerah, dan perubahan iklim) melalui pengamatan fenomena digital di lingkungan sekitar.",
+        "Murid mengevaluasi dampak masalah sosial akibat globalisasi terhadap individu dan masyarakat melalui analisis data dan studi kasus.",
+        "Murid merumuskan upaya mengatasi masalah sosial akibat globalisasi dan era digital melalui perancangan aksi literasi digital dan kampanye bijak bermedia."
+      ],
+      "Pemberdayaan Komunitas Berbasis Kearifan Lokal": [
+        "Murid menganalisis konsep pemberdayaan komunitas dan potensi kearifan lokal (subak, gotong royong, dan praktik adat setempat) melalui kajian literatur dan observasi lingkungan sekitar.",
+        "Murid membedakan berbagai aksi pemberdayaan komunitas (kampanye sosial, sanggar seni budaya, inovasi produk lokal, dan advokasi) melalui analisis contoh aksi di masyarakat.",
+        "Murid merancang tahapan pemberdayaan komunitas lokal (perencanaan, pelaksanaan, dan evaluasi) melalui penyusunan proposal projek berbasis kearifan lokal.",
+        "Murid mengevaluasi program pemberdayaan komunitas berbasis kearifan lokal melalui praktik lapangan, presentasi hasil, dan refleksi kelompok."
+      ]
+    }
+  }
+}

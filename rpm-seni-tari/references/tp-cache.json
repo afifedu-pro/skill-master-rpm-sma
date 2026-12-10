@@ -1,0 +1,548 @@
+{
+  "MAT-01": {
+    "buku": {
+      "Makna Tari Tradisi": {
+        "X": [
+          "Buku X Bab I — Makna dan Simbol pada Tari Tradisi"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Membandingkan Makna dan Simbol Tari Tradisi dan Kreasi": {
+        "X": [
+          "Buku X Bab II — Apresiasi Tari Tradisi"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Mengapresiasi Makna dan Simbol Tari Tradisi": {
+        "X": [
+          "Buku X Bab II — Apresiasi Tari Tradisi"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Simbol Tari Tradisi": {
+        "X": [
+          "Buku X Bab I — Makna dan Simbol pada Tari Tradisi"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "cp_target": "Murid mampu menginterpretasi makna dan simbol pada tari tradisi/tari kreasi dalam bentuk karya seni pertunjukan serta membandingkan makna dan simbol dengan mengapresiasi tari tradisi/tari kreasi.",
+    "nama": "Makna dan Simbol Tari",
+    "sub_materi": {
+      "Makna Tari Tradisi": [
+        "Murid mampu menjelaskan pengertian makna tari tradisi serta pesan, gagasan, dan emosi yang disampaikannya melalui pengamatan pertunjukan tari tradisi dan diskusi kelompok.",
+        "Murid mampu mengidentifikasi makna gerak, ekspresi, dan elemen tari tradisi melalui analisis video pertunjukan tari dan diskusi kelompok.",
+        "Murid mampu menginterpretasi makna tari tradisi dalam bentuk karya seni pertunjukan melalui pengamatan langsung dan presentasi hasil analisis."
+      ],
+      "Membandingkan Makna dan Simbol Tari Tradisi dan Kreasi": [
+        "Murid mampu membandingkan makna tari tradisi dan tari kreasi berdasarkan latar belakang budayanya melalui analisis pertunjukan dan diskusi kelompok.",
+        "Murid mampu membandingkan simbol tari tradisi dan tari kreasi berdasarkan gerak, busana, dan properti melalui pengamatan video dan kerja kelompok.",
+        "Murid mampu menyimpulkan persamaan dan perbedaan makna dan simbol tari tradisi dan tari kreasi melalui analisis perbandingan dan presentasi hasil."
+      ],
+      "Mengapresiasi Makna dan Simbol Tari Tradisi": [
+        "Murid mampu menjelaskan konsep apresiasi tari tradisi beserta fungsi dan tujuannya melalui studi pustaka dan diskusi kelompok.",
+        "Murid mampu mengapresiasi makna dan simbol tari tradisi dengan tahapan deskripsi, interpretasi, analisis, dan evaluasi melalui pengamatan pertunjukan dan jurnal refleksi.",
+        "Murid mampu menyampaikan hasil apresiasi makna dan simbol tari tradisi secara lisan dan tertulis melalui presentasi dan penulisan esai apresiasi."
+      ],
+      "Simbol Tari Tradisi": [
+        "Murid mampu menjelaskan pengertian simbol tari serta unsur-unsur yang menyampaikannya melalui pengamatan pertunjukan tari tradisi dan diskusi kelompok.",
+        "Murid mampu mengidentifikasi simbol pada gerak, rias, busana, musik, dan properti tari tradisi melalui analisis video pertunjukan dan kerja kelompok.",
+        "Murid mampu membandingkan simbol tari tradisi dari berbagai daerah melalui analisis perbandingan dan presentasi kelompok."
+      ]
+    },
+    "suggested_asesmen_formatif": [
+      "LKPD",
+      "Jurnal Refleksi Mandiri"
+    ],
+    "suggested_asesmen_sumatif": [
+      "Pilihan Ganda Kontekstual (HOTS)",
+      "Esai Studi Kasus (SOLO Taxonomy)"
+    ],
+    "suggested_profil": [
+      "Penalaran Kritis",
+      "Komunikasi",
+      "Kemandirian"
+    ]
+  },
+  "MAT-02": {
+    "buku": {
+      "Membuat Gerak Tari Kreasi Berdasarkan Makna dan Simbol Tari Tradisi": {
+        "X": [
+          "Buku X Bab IV — Membuat Tari Kreasi Berdasarkan Makna dan Simbol Tari Tradisi"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Menemukan Ide dan Menentukan Tema Karya Tari Tradisi": {
+        "X": [
+          "Buku X Bab III — Rancangan Karya Tari Tradisi Individu dan Kelompok"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Mengeksplorasi dan Mengimprovisasi Gerak Tari Tradisi": {
+        "X": [
+          "Buku X Bab III — Rancangan Karya Tari Tradisi Individu dan Kelompok"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Mengomposisikan Gerak Tari Kreasi dengan Unsur Pendukung Tari": {
+        "X": [
+          "Buku X Bab IV — Membuat Tari Kreasi Berdasarkan Makna dan Simbol Tari Tradisi"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Merancang Karya Tari Tradisi Individu dan Kelompok": {
+        "X": [
+          "Buku X Bab III — Rancangan Karya Tari Tradisi Individu dan Kelompok"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "cp_target": "Murid mampu merancang karya tari tradisi/tari kreasi secara individu maupun berkelompok serta menata gerak tari berdasarkan makna dan simbol dari tari tradisi/tari kreasi dalam bentuk karya seni pertunjukan.",
+    "nama": "Karya Tari berdasarkan Pola Garapan",
+    "sub_materi": {
+      "Membuat Gerak Tari Kreasi Berdasarkan Makna dan Simbol Tari Tradisi": [
+        "Murid mampu menjelaskan langkah membuat gerak tari kreasi berdasarkan makna dan simbol tari tradisi melalui pengamatan contoh karya dan diskusi kelompok.",
+        "Murid mampu membuat gerak tari kreasi berdasarkan makna dan simbol tari tradisi melalui eksplorasi gerak dan latihan berkelompok.",
+        "Murid mampu menampilkan gerak tari kreasi berdasarkan makna dan simbol tari tradisi dalam bentuk karya seni pertunjukan melalui latihan dan penyajian kelompok."
+      ],
+      "Menemukan Ide dan Menentukan Tema Karya Tari Tradisi": [
+        "Murid mampu menemukan ide atau gagasan karya tari tradisi dari kehidupan sehari-hari melalui pengamatan lingkungan dan diskusi kelompok.",
+        "Murid mampu menentukan tema tari tradisi secara individu maupun berkelompok melalui curah pendapat dan diskusi kelompok.",
+        "Murid mampu menyusun gagasan awal karya tari tradisi berdasarkan tema yang dipilih melalui penulisan kerangka ide dan presentasi kelompok."
+      ],
+      "Mengeksplorasi dan Mengimprovisasi Gerak Tari Tradisi": [
+        "Murid mampu mengeksplorasi gerak tari tradisi berdasarkan unsur ruang, waktu, dan tenaga melalui latihan gerak dan kerja kelompok.",
+        "Murid mampu mengimprovisasi gerak tari tradisi berdasarkan hasil eksplorasi melalui latihan gerak dan diskusi kelompok.",
+        "Murid mampu mengevaluasi gerak hasil eksplorasi dan improvisasi berdasarkan kesesuaian dengan tema melalui pengamatan dan refleksi kelompok."
+      ],
+      "Mengomposisikan Gerak Tari Kreasi dengan Unsur Pendukung Tari": [
+        "Murid mampu menjelaskan komposisi gerak tari kreasi beserta unsur pendukungnya melalui analisis contoh karya tari dan diskusi kelompok.",
+        "Murid mampu mengomposisikan gerak tari kreasi dengan memperhatikan desain lantai, desain level, musik, dan properti melalui latihan penyusunan gerak dan kerja kelompok.",
+        "Murid mampu menyajikan komposisi gerak tari kreasi berdasarkan makna dan simbol tari tradisi melalui penyajian kelompok dan refleksi."
+      ],
+      "Merancang Karya Tari Tradisi Individu dan Kelompok": [
+        "Murid mampu menjelaskan tahapan merancang karya tari tradisi secara individu maupun berkelompok melalui studi contoh rancangan dan diskusi kelompok.",
+        "Murid mampu merancang karya tari tradisi secara individu berdasarkan makna dan simbol tari tradisi melalui penyusunan rancangan tertulis dan kerja mandiri.",
+        "Murid mampu merancang karya tari tradisi secara berkelompok dengan memperhatikan unsur utama dan unsur pendukung tari melalui penyusunan rancangan kelompok dan presentasi.",
+        "Murid mampu menunjukkan rancangan karya tari tradisi secara individu maupun berkelompok melalui peragaan gerak dan umpan balik teman."
+      ]
+    },
+    "suggested_asesmen_formatif": [
+      "Rubrik Observasi Kinerja Kelompok",
+      "LKPD"
+    ],
+    "suggested_asesmen_sumatif": [
+      "Pilihan Ganda Kontekstual (HOTS)",
+      "Esai Studi Kasus (SOLO Taxonomy)"
+    ],
+    "suggested_profil": [
+      "Kreativitas",
+      "Kolaborasi",
+      "Kemandirian"
+    ]
+  },
+  "MAT-03": {
+    "buku": {
+      "Dekorasi, Setting, dan Tata Cahaya Pertunjukan Tari": {
+        "X": [
+          "Buku X Bab V — Membuat Pertunjukan Karya Tari"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Menentukan Tema Pertunjukan Tari": {
+        "X": [
+          "Buku X Bab V — Membuat Pertunjukan Karya Tari"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Menyajikan Pertunjukan Karya Tari": {
+        "X": [
+          "Buku X Bab V — Membuat Pertunjukan Karya Tari"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Menyusun Kepanitiaan dan Jadwal Pertunjukan Tari": {
+        "X": [
+          "Buku X Bab V — Membuat Pertunjukan Karya Tari"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "cp_target": "Murid mampu mengaktualisasikan diri melalui pertunjukan tari.",
+    "nama": "Pertunjukkan Tari",
+    "sub_materi": {
+      "Dekorasi, Setting, dan Tata Cahaya Pertunjukan Tari": [
+        "Murid mampu menjelaskan fungsi dekorasi, setting, dan tata cahaya dalam pertunjukan tari melalui pengamatan pertunjukan dan diskusi kelompok.",
+        "Murid mampu menentukan dekorasi dan setting panggung yang sesuai dengan tema pertunjukan tari melalui perancangan visual dan kerja kelompok.",
+        "Murid mampu merancang tata cahaya pendukung pertunjukan tari berdasarkan suasana yang ingin dibangun melalui simulasi sederhana dan diskusi kelompok."
+      ],
+      "Menentukan Tema Pertunjukan Tari": [
+        "Murid mampu menjelaskan pengertian dan fungsi pertunjukan tari beserta unsur-unsurnya melalui studi pustaka dan diskusi kelompok.",
+        "Murid mampu menentukan tema pertunjukan tari berdasarkan karya tari yang dibuat melalui curah pendapat dan diskusi kelompok.",
+        "Murid mampu menyusun konsep awal pertunjukan tari berdasarkan tema yang dipilih melalui penulisan konsep dan presentasi kelompok."
+      ],
+      "Menyajikan Pertunjukan Karya Tari": [
+        "Murid mampu menjelaskan tahapan penyajian pertunjukan karya tari beserta etika penampil dan penonton melalui studi pustaka dan diskusi kelompok.",
+        "Murid mampu melaksanakan pertunjukan karya tari secara berkelompok dengan memanfaatkan fasilitas sekolah melalui latihan dan penyajian.",
+        "Murid mampu mengaktualisasikan diri melalui pertunjukan tari di hadapan penonton melalui penyajian karya dan refleksi pengalaman."
+      ],
+      "Menyusun Kepanitiaan dan Jadwal Pertunjukan Tari": [
+        "Murid mampu menjelaskan susunan kepanitiaan pertunjukan tari beserta tugas tiap seksi melalui analisis contoh kepanitiaan dan diskusi kelompok.",
+        "Murid mampu menyusun kepanitiaan pertunjukan tari sesuai kompetensi anggota melalui pembagian peran dan kerja kelompok.",
+        "Murid mampu menyusun jadwal persiapan pertunjukan tari secara sistematis melalui penyusunan linimasa kegiatan dan diskusi kelompok."
+      ]
+    },
+    "suggested_asesmen_formatif": [
+      "Rubrik Observasi Kinerja Kelompok",
+      "Rubrik Produk Kreatif (Poster/Video)"
+    ],
+    "suggested_asesmen_sumatif": [
+      "Pilihan Ganda Kontekstual (HOTS)",
+      "Esai Studi Kasus (SOLO Taxonomy)"
+    ],
+    "suggested_profil": [
+      "Kreativitas",
+      "Kolaborasi",
+      "Komunikasi"
+    ]
+  },
+  "MAT-04": {
+    "buku": {
+      "Kritik Tari": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Unit 4 — Kritik Tari"
+        ]
+      },
+      "Membandingkan Makna, Simbol, dan Nilai Estetis Tari Tradisi dan Kreasi": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Unit 1 — Keunikan Karya Tari Tradisi dan Kreasi dari Perspektif Seni Lain (Rupa, Musik, Drama)"
+        ]
+      },
+      "Mengapresiasi Seni Pertunjukan Tari Kreasi": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab 5 — Mengapresiasi Seni Pertunjukan Tari Kreasi"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Mengevaluasi Hasil Penciptaan Karya Tari Tradisi": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab 2 — Evaluasi Hasil Penciptaan Karya Tari Tradisi"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "cp_target": "Murid mampu mengevaluasi hasil penciptaan karya tari dengan mengapresiasi nilai estetis tari tradisi/tari kreasi berdasarkan makna dan simbol serta memiliki karakter diri sehingga dapat mempengaruhi orang lain untuk memberikan apresiasi pertunjukan tari.",
+    "nama": "Apresiasi Nilai Estetis Tari",
+    "sub_materi": {
+      "Kritik Tari": [
+        "Murid mampu menjelaskan pengertian, tujuan, dan tahapan kritik tari melalui studi pustaka dan diskusi kelompok.",
+        "Murid mampu mengidentifikasi kelebihan dan kekurangan karya tari kreasi kelompok berdasarkan konsep yang dibuat melalui pengamatan pertunjukan dan kerja kelompok.",
+        "Murid mampu mengevaluasi kesesuaian karya tari kreasi dengan konsepnya dari elemen estetis melalui penulisan kritik tari berbentuk tabel dan diskusi kelompok.",
+        "Murid mampu membuat kritik tari yang menarik orang lain untuk mengapresiasi karya tari melalui penulisan kritik dan presentasi hasil."
+      ],
+      "Membandingkan Makna, Simbol, dan Nilai Estetis Tari Tradisi dan Kreasi": [
+        "Murid mampu menjelaskan keunikan karya tari tradisi dan kreasi dari perspektif seni lain (rupa, musik, drama) melalui pengamatan dan diskusi kelompok.",
+        "Murid mampu membandingkan makna, simbol, dan nilai estetis tari tradisi dan kreasi dalam berbagai aspek seni melalui analisis perbandingan dan kerja kelompok.",
+        "Murid mampu menyimpulkan keunikan tari tradisi dan kreasi berdasarkan makna, simbol, dan nilai estetis melalui presentasi hasil analisis kelompok."
+      ],
+      "Mengapresiasi Seni Pertunjukan Tari Kreasi": [
+        "Murid mampu menjelaskan konsep apresiasi seni pertunjukan tari beserta fungsi, tujuan, dan aspeknya melalui studi pustaka dan diskusi kelompok.",
+        "Murid mampu menganalisis fungsi, tujuan, dan aspek apresiasi seni pertunjukan tari kreasi melalui pengamatan pertunjukan dan kerja kelompok.",
+        "Murid mampu melakukan apresiasi seni pertunjukan tari kreasi untuk pengembangan karakter diri melalui penulisan karya tulis apresiasi dan presentasi."
+      ],
+      "Mengevaluasi Hasil Penciptaan Karya Tari Tradisi": [
+        "Murid mampu menjelaskan tahapan evaluasi karya tari, yaitu deskripsi, interpretasi, analisis, dan evaluasi, melalui studi contoh kritik tari dan diskusi kelompok.",
+        "Murid mampu mengidentifikasi kekuatan dan kelemahan karya tari tradisi berdasarkan nilai estetis, makna, dan simbol melalui pengamatan pertunjukan dan kerja kelompok.",
+        "Murid mampu mengevaluasi hasil penciptaan karya tari tradisi berdasarkan nilai estetis, makna, dan simbol melalui penulisan karya tulis evaluasi dan presentasi.",
+        "Murid mampu menyampaikan hasil evaluasi karya tari tradisi secara runtut dan objektif melalui presentasi dan diskusi kelas."
+      ]
+    },
+    "suggested_asesmen_formatif": [
+      "LKPD",
+      "Jurnal Refleksi Mandiri"
+    ],
+    "suggested_asesmen_sumatif": [
+      "Pilihan Ganda Kontekstual (HOTS)",
+      "Esai Studi Kasus (SOLO Taxonomy)"
+    ],
+    "suggested_profil": [
+      "Penalaran Kritis",
+      "Komunikasi",
+      "Kemandirian"
+    ]
+  },
+  "MAT-05": {
+    "buku": {
+      "Eksplorasi dan Improvisasi Gerak Tari Kreasi": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Unit 3 — Membuat Tari Kreasi dalam Bentuk Kelompok"
+        ]
+      },
+      "Konsep Tari Kreasi Baru dalam Bentuk Kelompok": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Unit 2 — Konsep Tari"
+        ]
+      },
+      "Membuat Tari Kreasi dari Hasil Membandingkan Berbagai Pertunjukan Tari Tradisi": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab 4 — Membuat Tari Kreasi dari Hasil Membandingkan Berbagai Pertunjukan Tari Tradisi"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Menyusun dan Menampilkan Tari Kreasi dalam Bentuk Kelompok": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XII": [
+          "Buku XII Unit 3 — Membuat Tari Kreasi dalam Bentuk Kelompok"
+        ]
+      }
+    },
+    "cp_target": "Murid mampu mengkomposisi tari yang terinspirasi dari hasil membandingkan berbagai pertunjukan tari tradisi/tari kreasi berdasarkan makna, simbol, nilai estetis serta mengelaborasi tari tradisi/tari kreasi berdasarkan makna, simbol, nilai estetis dari sudut pandang aspek seni sesuai dengan pengalaman dan wawasan.",
+    "nama": "Komposisi Tari",
+    "sub_materi": {
+      "Eksplorasi dan Improvisasi Gerak Tari Kreasi": [
+        "Murid mampu mengeksplorasi gerak tari kreasi baru berdasarkan makna, simbol, dan nilai estetis sesuai konsep tari kelompok melalui latihan gerak dan kerja kelompok.",
+        "Murid mampu mengimprovisasi gerak tari kreasi baru berdasarkan hasil imajinasi sesuai konsep tari kreasi melalui latihan gerak dan diskusi kelompok.",
+        "Murid mampu memilah dan menstilisasi ragam gerak hasil improvisasi berdasarkan konsep tari kreasi baru melalui evaluasi gerak dan kerja kelompok."
+      ],
+      "Konsep Tari Kreasi Baru dalam Bentuk Kelompok": [
+        "Murid mampu menjelaskan konsep karya tari tradisi dan kreasi berdasarkan makna, simbol, dan nilai estetis melalui studi pustaka dan diskusi kelompok.",
+        "Murid mampu merumuskan konsep tari kreasi baru dalam bentuk kelompok yang terinspirasi dari makna, simbol, dan nilai estetis melalui diskusi kelompok dan penulisan proposal.",
+        "Murid mampu menyusun proposal karya tari kreasi baru bentuk kelompok secara sistematis melalui penulisan proposal dan presentasi kelompok."
+      ],
+      "Membuat Tari Kreasi dari Hasil Membandingkan Berbagai Pertunjukan Tari Tradisi": [
+        "Murid mampu menganalisis elemen pertunjukan tari tradisi berdasarkan makna, simbol, dan nilai estetis melalui pengamatan berbagai pertunjukan dan diskusi kelompok.",
+        "Murid mampu membandingkan berbagai pertunjukan tari tradisi dan kreasi berdasarkan makna, simbol, dan nilai estetis melalui analisis perbandingan dan kerja kelompok.",
+        "Murid mampu membuat tari kreasi yang terinspirasi dari hasil membandingkan berbagai pertunjukan tari tradisi melalui tahapan observasi, eksplorasi, improvisasi, dan forming secara berkelompok.",
+        "Murid mampu menampilkan tari kreasi hasil membandingkan berbagai pertunjukan tari tradisi melalui penyajian kelompok dan refleksi."
+      ],
+      "Menyusun dan Menampilkan Tari Kreasi dalam Bentuk Kelompok": [
+        "Murid mampu menyusun ragam gerak tari berdasarkan makna, simbol, dan nilai estetis menjadi satu rangkaian tarian melalui latihan penyusunan gerak dan kerja kelompok.",
+        "Murid mampu menampilkan tari kreasi dalam bentuk kelompok yang dikelola sesuai sistem manajemen pertunjukan melalui latihan dan penyajian kelompok.",
+        "Murid mampu mengevaluasi penampilan tari kreasi kelompok berdasarkan konsep yang dibuat melalui pengamatan dan refleksi kelompok."
+      ]
+    },
+    "suggested_asesmen_formatif": [
+      "Rubrik Produk Kreatif (Poster/Video)",
+      "Rubrik Observasi Kinerja Kelompok"
+    ],
+    "suggested_asesmen_sumatif": [
+      "Pilihan Ganda Kontekstual (HOTS)",
+      "Esai Studi Kasus (SOLO Taxonomy)"
+    ],
+    "suggested_profil": [
+      "Kreativitas",
+      "Kolaborasi",
+      "Kemandirian"
+    ]
+  },
+  "MAT-06": {
+    "buku": {
+      "Konsep Pertunjukan Tari Tradisi dan Kreasi": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab 1 — Merancang Pertunjukan Tari Tradisi dan Kreasi"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Manajemen Pertunjukan Tari Kreasi": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab 3 — Menciptakan Ulang Tari Kreasi Individu dengan Manajemen Pertunjukan"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Menciptakan Ulang Tari Kreasi Individu": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab 3 — Menciptakan Ulang Tari Kreasi Individu dengan Manajemen Pertunjukan"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Merancang Proposal Pertunjukan Tari Tradisi dan Kreasi": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab 1 — Merancang Pertunjukan Tari Tradisi dan Kreasi"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      },
+      "Unsur dan Teknik Pertunjukan Tari": {
+        "X": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ],
+        "XI": [
+          "Buku XI Bab 1 — Merancang Pertunjukan Tari Tradisi dan Kreasi"
+        ],
+        "XII": [
+          "Tidak ada bab khusus — lihat §1.6"
+        ]
+      }
+    },
+    "cp_target": "Murid mampu mengembangkan penciptaan tari tradisi/kreasi secara individu ataupun kelompok dengan manajemen pertunjukan serta mengelaborasi tari tradisi/tari kreasi berdasarkan makna, simbol, nilai estetis dari sudut pandang aspek seni sesuai dengan pengalaman dan wawasan.",
+    "nama": "Manajemen Produksi",
+    "sub_materi": {
+      "Konsep Pertunjukan Tari Tradisi dan Kreasi": [
+        "Murid mampu menjelaskan pengertian konsep pertunjukan tari tradisi dan tari kreasi melalui pengamatan berbagai pertunjukan dan diskusi kelompok.",
+        "Murid mampu menganalisis unsur pertunjukan tari tradisi dan kreasi berdasarkan makna, simbol, dan nilai estetis melalui pengamatan video dan kerja kelompok.",
+        "Murid mampu mengklasifikasikan unsur pendukung pertunjukan tari tradisi dan kreasi melalui analisis contoh pertunjukan dan diskusi kelompok."
+      ],
+      "Manajemen Pertunjukan Tari Kreasi": [
+        "Murid mampu menjelaskan prinsip manajemen pertunjukan tari, yaitu perencanaan, pengorganisasian, pelaksanaan, dan evaluasi, melalui studi pustaka dan diskusi kelompok.",
+        "Murid mampu mengidentifikasi persiapan pengemasan pertunjukan tari kreasi secara individu melalui analisis kebutuhan pertunjukan dan kerja kelompok.",
+        "Murid mampu melaksanakan pertunjukan tari kreasi secara individu dengan manajemen pertunjukan melalui latihan, penyajian, dan evaluasi proses."
+      ],
+      "Menciptakan Ulang Tari Kreasi Individu": [
+        "Murid mampu mengamati tari kreasi yang telah ada beserta keunikannya melalui pengamatan video dan diskusi kelompok.",
+        "Murid mampu menirukan keunikan tari kreasi yang telah ada melalui latihan gerak dan kerja individu.",
+        "Murid mampu mengembangkan tari kreasi yang telah ada menjadi karya baru secara individu melalui eksplorasi gerak dan refleksi mandiri."
+      ],
+      "Merancang Proposal Pertunjukan Tari Tradisi dan Kreasi": [
+        "Murid mampu menjelaskan sistematika rancangan proposal pertunjukan tari melalui studi contoh proposal dan diskusi kelompok.",
+        "Murid mampu membuat rancangan proposal pertunjukan tari tradisi dan kreasi berdasarkan makna, simbol, dan nilai estetis melalui penulisan proposal dan kerja kelompok.",
+        "Murid mampu mempresentasikan rancangan proposal pertunjukan tari secara runtut melalui presentasi kelompok dan umpan balik teman."
+      ],
+      "Unsur dan Teknik Pertunjukan Tari": [
+        "Murid mampu menjelaskan komponen dan teknik pertunjukan tari tradisi dan kreasi melalui studi pustaka dan diskusi kelompok.",
+        "Murid mampu menganalisis teknik pertunjukan tari tradisi dan kreasi berdasarkan pengamatan langsung melalui pengamatan pertunjukan dan kerja kelompok.",
+        "Murid mampu menyimpulkan teknik pertunjukan tari yang sesuai dengan konsep pertunjukan melalui analisis contoh dan presentasi kelompok."
+      ]
+    },
+    "suggested_asesmen_formatif": [
+      "Rubrik Observasi Kinerja Kelompok",
+      "LKPD"
+    ],
+    "suggested_asesmen_sumatif": [
+      "Pilihan Ganda Kontekstual (HOTS)",
+      "Esai Studi Kasus (SOLO Taxonomy)"
+    ],
+    "suggested_profil": [
+      "Kolaborasi",
+      "Komunikasi",
+      "Kemandirian"
+    ]
+  }
+}
